@@ -1,0 +1,1339 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T07:50:00-05:00",
+ "headline": "Domingo de cierre de Black Days y primer domingo de Adviento: Homecenter puede empujar electrohogar hasta el Cyber Monday y abrir la decoración navideña; la política domina la conversación pero se evita",
+ "summary": [
+  "Hoy no había señales del día; el radar usa las del 28-nov y búsquedas web de hoy, sin publicaciones de TikTok, Instagram ni Facebook.",
+  "Black Friday sigue como tema masivo en X; Homecenter vigente hasta el 2-dic, Alkosto hasta el 4-dic y Cyber Monday el lunes 30.",
+  "La decoración navideña barata (D1, Dollarcity) es lo más visto en categoría hogar, con videos de hasta 59.883 vistas.",
+  "Adviento (hoy) impulsa \"corona de adviento\" y \"calendario adviento\" en Mercado Libre.",
+  "Los temas políticos (Caicedo, Lafaurie, Roa) están marcados como evitar."
+ ],
+ "national_trends": [
+  {
+   "id": "black-friday-colombia",
+   "title": "Black Friday y Cyber Monday (lunes 30-nov)",
+   "topic": "comercio",
+   "description": "Pasó el Black Friday (27-nov) pero las campañas siguen: Alkosto Black Days hasta el 4-dic (otra página dice 5-dic), Homecenter hasta el 2-dic o hasta agotar existencias, y el Cyber Monday cae el lunes 30-nov.",
+   "why_now": "\"Black Friday\" llevó 6 de 6 horas en el top de X Colombia con 552.704 tweets (señales del 28-nov); \"black friday\" y \"ofertas\" están entre las búsquedas que más crecen en Mercado Libre.",
+   "brand_angle": "Capitalizar el cierre de campaña con urgencia real (fechas) y comparativos de precio por categoría; evitar prometer precios que no se verificaron.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 5,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube",
+    "Web"
+   ],
+   "hashtags": [
+    "#BlackFriday"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 106331,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "X: 552.704 tweets sobre \"Black Friday\" (señal del 28-nov); video de D1 con 71.755 vistas",
+    "source": "Señales del 28-nov (X, Mercado Libre, YouTube) y búsqueda web de hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=2z4K4rTbZWE",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": null,
+     "description": "Recorrido por D1 con tecnología, electrodomésticos, hogar y Navidad",
+     "engagement": "71.755 vistas",
+     "reach": 71755,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=izkVnkIRuOg",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": null,
+     "description": "\"Lo que está arrasando en Ara\": proyector, Smart TV y electrodomésticos",
+     "engagement": "34.576 vistas",
+     "reach": 34576,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Alkosto Black Days: empotre y estufas",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/?cid=_lnd_1430017",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter Black Days, vigente del 28-oct al 2-dic",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "caicedo-captura-espana",
+   "title": "Captura en España del exgobernador Carlos Caicedo",
+   "topic": "política",
+   "description": "Carlos Caicedo fue detenido en España; la conversación gira en torno a los delitos por los que se le busca y a relatos de víctimas.",
+   "why_now": "Estuvo 6 de 6 horas en el top de X Colombia y los videos de prensa suman cientos de miles de vistas.",
+   "brand_angle": "Tema sensible (judicial y de violencia): no es insumo para marcas ni para Homecenter.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 2,
+    "potential_reach": 182045,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de Blu Radio con 133.472 vistas",
+    "source": "Videos de YouTube en las señales del 28-nov"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=S_kLrbqqbPw",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": null,
+     "description": "De La Espriella revela foto de la captura de Caicedo",
+     "engagement": "133.472 vistas",
+     "reach": 133472,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WpUauo3zADc",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": null,
+     "description": "Caicedo detenido en España: delitos por los que se le busca",
+     "engagement": "25.291 vistas",
+     "reach": 25291,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=biCdp32aVJs",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": null,
+     "description": "Felipe Zuleta sobre el caso",
+     "engagement": "23.282 vistas",
+     "reach": 23282,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "ruptura-lafaurie-de-la-espriella",
+   "title": "Pelea De la Espriella – Lafaurie por foto con Cepeda",
+   "topic": "política",
+   "description": "La foto de José Félix Lafaurie con Iván Cepeda abrió un cruce público con Abelardo de la Espriella y Cabal.",
+   "why_now": "Lafaurie y Cabal estuvieron 6 de 6 horas en el top de X; los videos de ayer pasan de 100 mil vistas.",
+   "brand_angle": "Política electoral: evitar por completo.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 3,
+    "potential_reach": 245546,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "LA FM con 105.246 vistas",
+    "source": "Videos de YouTube en las señales del 28-nov"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=Qgz0JZD8zXg",
+     "platform": "YouTube",
+     "author": "LA FM Colombia",
+     "date": null,
+     "description": "De la Espriella contra Lafaurie por su acercamiento a Cepeda",
+     "engagement": "105.246 vistas",
+     "reach": 105246,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qB6MSvmJryA",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": null,
+     "description": "De la Espriella se va contra Lafaurie por foto con Cepeda",
+     "engagement": "65.505 vistas",
+     "reach": 65505,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xJc-iCu5HCM",
+     "platform": "YouTube",
+     "author": "Julio Sánchez Cristo",
+     "date": null,
+     "description": "Lafaurie responde a De la Espriella",
+     "engagement": "47.103 vistas",
+     "reach": 47103,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5-hiYSG1gD4",
+     "platform": "YouTube",
+     "author": "LA FM Colombia",
+     "date": null,
+     "description": "Cabal responde a De la Espriella",
+     "engagement": "27.692 vistas",
+     "reach": 27692,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "ricardo-roa-ecopetrol",
+   "title": "Caso Ricardo Roa (expresidente de Ecopetrol)",
+   "topic": "política",
+   "description": "Escrito de acusación y declaraciones de Roa por presunto tráfico de influencias.",
+   "why_now": "Google Trends registra \"ricardo roa\" con 1000+ búsquedas.",
+   "brand_angle": "Judicial y político: evitar.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 2,
+    "potential_reach": 170352,
+    "basis": "muestra",
+    "search_volume": "1000+",
+    "visible_engagement": "RED MÁS con 137.261 vistas",
+    "source": "Google Trends y videos de YouTube en las señales del 28-nov"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=qasvcFy-CG8",
+     "platform": "YouTube",
+     "author": "RED MÁS Noticias",
+     "date": null,
+     "description": "Habla Roa sobre presunto tráfico de influencias",
+     "engagement": "137.261 vistas",
+     "reach": 137261,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=k3zsDiRDWO0",
+     "platform": "YouTube",
+     "author": "IMPACTO 24-7",
+     "date": null,
+     "description": "La Procuraduría y la pareja de Roa",
+     "engagement": "23.747 vistas",
+     "reach": 23747,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=P-7vm4fX5Ps",
+     "platform": "YouTube",
+     "author": "IMPACTO 24-7",
+     "date": null,
+     "description": "Ecopetrol y Hocol van a la justicia",
+     "engagement": "9.344 vistas",
+     "reach": 9344,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "loteria-de-medellin",
+   "title": "Resultados de la Lotería de Medellín",
+   "topic": "otro",
+   "description": "Búsqueda recurrente de resultados del sorteo del viernes 27-nov, con muchos canales de resultados.",
+   "why_now": "Es lo más buscado en Google Trends Colombia (2000+).",
+   "brand_angle": "Sin relación con el hogar; no es útil para Homecenter.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "precaución",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 74618,
+    "basis": "muestra",
+    "search_volume": "2000+",
+    "visible_engagement": "El Gato de la Suerte con 33.067 vistas",
+    "source": "Google Trends y YouTube (señales del 28-nov)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=PBi9gQS4_H8",
+     "platform": "YouTube",
+     "author": "El Gato de la Suerte",
+     "date": null,
+     "description": "Resultado Lotería de Medellín 27-nov",
+     "engagement": "33.067 vistas",
+     "reach": 33067,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=z-HoWapEdBA",
+     "platform": "YouTube",
+     "author": "SUERTE CHANEL",
+     "date": null,
+     "description": "Resultados de loterías del viernes",
+     "engagement": "27.302 vistas",
+     "reach": 27302,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=co9ns_kBi0k",
+     "platform": "YouTube",
+     "author": "El Gato de la Suerte",
+     "date": null,
+     "description": "Resultado Lotería de Risaralda",
+     "engagement": "14.249 vistas",
+     "reach": 14249,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "primer-domingo-adviento",
+   "title": "Primer domingo de Adviento y corona de adviento",
+   "topic": "cultura",
+   "description": "Hoy es el primer domingo de Adviento: la gente busca \"corona de adviento\" y la oración familiar; \"corona de adviento\" y \"calendario adviento\" suben en Mercado Libre.",
+   "why_now": "Arranque del Adviento (29-nov), previo a las novenas.",
+   "brand_angle": "Gancho de decoración: corona hecha en casa o comprada, y velas; sensible a lo religioso, con tono respetuoso.",
+   "homecenter_fit": "alto",
+   "brand_safety": "precaución",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Web",
+    "Mercado Libre"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": "100+",
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Google Trends (100+) y Mercado Libre (señales del 28-nov)"
+   },
+   "examples": [
+    {
+     "url": "https://www.eltiempo.com/vida/religion/primer-domingo-de-adviento-2026-oracion-familiar-para-preparar-el-corazon-y-vivir-este-tiempo-de-reflexion-3604947",
+     "platform": "Prensa",
+     "author": null,
+     "date": null,
+     "description": "El Tiempo: primer domingo de Adviento 2026",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/novena-navidena/oraciones-novena",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: novena navideña",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-2026",
+   "title": "Decoración navideña económica (D1, Dollarcity, centros de ciudad)",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "Los videos de compras navideñas en D1, Dollarcity y el centro de Cali lideran la categoría; se busca decorar barato (\"con solo $50.000\"). En autocompletar nuevo aparecen \"decoración navidad techo\" e \"ideas decoración navideña\".",
+   "why_now": "Primera semana de diciembre: arranque de la decoración.",
+   "opportunity": "Guía de decoración por presupuesto con precios de Homecenter frente a las tiendas de bajo costo.",
+   "strength": 4,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 87726,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "SoyDianis (Dollarcity) con 59.883 vistas",
+    "source": "Videos de YouTube en las señales del 28-nov; suma de vistas visibles"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=NXU2QJJ5EPA",
+     "platform": "YouTube",
+     "author": "SoyDianis",
+     "date": null,
+     "description": "Dollarcity lleno de Navidad 2026",
+     "engagement": "59.883 vistas",
+     "reach": 59883,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=-0Y7H2dqgPg",
+     "platform": "YouTube",
+     "author": "Mundo Duvan",
+     "date": null,
+     "description": "Precios de Navidad en el centro de Cali",
+     "engagement": "19.343 vistas",
+     "reach": 19343,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RT4s2bg6hFU",
+     "platform": "YouTube",
+     "author": "HOGAR LATINO",
+     "date": null,
+     "description": "Compras de Navidad en D1: decoración económica",
+     "engagement": "8.029 vistas",
+     "reach": 8029,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RsgAHDSGLZo",
+     "platform": "YouTube",
+     "author": "Lore Paniza",
+     "date": null,
+     "description": "¿Se puede decorar la Navidad con solo $50.000?",
+     "engagement": "471 vistas",
+     "reach": 471,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?currentpage=1",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: categoría Navidad",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "black-days-electrohogar",
+   "title": "Cierre de Black Days en electrohogar",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "experiencia de compra",
+   "description": "Videos de recorridos por tiendas de descuento muestran electrodomésticos en oferta; Homecenter y Alkosto mantienen campaña hasta el 2 y 4-dic.",
+   "why_now": "Fin de semana posterior al Black Friday y Cyber Monday el lunes.",
+   "opportunity": "Recordatorio de última semana con condiciones claras (el precio no incluye envío, armado ni instalación).",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube",
+    "Web"
+   ],
+   "hashtags": [
+    "#BlackFriday"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 1,
+    "potential_reach": 106331,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "71.755 y 34.576 vistas de ELIFASHION TV",
+    "source": "Videos de YouTube (señales del 28-nov) y páginas de tiendas de hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=2z4K4rTbZWE",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": null,
+     "description": "D1: tecnología, electrodomésticos, hogar y Navidad",
+     "engagement": "71.755 vistas",
+     "reach": 71755,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=izkVnkIRuOg",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": null,
+     "description": "Lo que arrasa en Ara",
+     "engagement": "34.576 vistas",
+     "reach": 34576,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat8040031/electrohogar-black-friday/?cid=_lnd_1448380",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: electrohogar Black Friday",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.alkosto.com/ofertas/electrodomesticos/c/descuentos-electrodomesticos",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Alkosto: descuentos en electrodomésticos",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "jardin-y-plantas",
+   "title": "Jardinería: viveros, flores y materas",
+   "subcategory": "jardinería",
+   "conversation_type": "idea",
+   "description": "Videos de viveros y jardines de flores alcanzan decenas de miles de vistas; \"materas de barro\" y \"materas en concreto\" son búsquedas nuevas en autocompletar.",
+   "why_now": "Aparecen como búsquedas nuevas hoy y los videos tienen de 1 a 6 días.",
+   "opportunity": "Contenido de materas y plantas de interior/balcón para regalo de fin de año.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 88118,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Candy Bu (vivero) con 53.600 vistas",
+    "source": "Videos de YouTube en las señales del 28-nov"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=HvDCfQwF-VQ",
+     "platform": "YouTube",
+     "author": "Candy Bu",
+     "date": null,
+     "description": "El mejor vivero de plantas exóticas de Colombia",
+     "engagement": "53.600 vistas",
+     "reach": 53600,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=kvwlIXptG6s",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": null,
+     "description": "Plantas que estallan en flores, truco campesino",
+     "engagement": "25.620 vistas",
+     "reach": 25620,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZfgzDyBSj2w",
+     "platform": "YouTube",
+     "author": "Kematerio",
+     "date": null,
+     "description": "Jardín de flores escondido en Pijao, Quindío",
+     "engagement": "8.898 vistas",
+     "reach": 8898,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat1690063/materas/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: materas (1.304 productos)",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "remodelar-sin-obra",
+   "title": "Remodelar cocina, baño y apartamento sin obra y con poco dinero",
+   "subcategory": "remodelación",
+   "conversation_type": "tutorial",
+   "description": "En autocompletar de Google y YouTube se repiten \"remodelar cocina/baño sin obra\", \"con PVC\" y \"con poco dinero\"; \"remodelación apto vis\" es nueva hoy.",
+   "why_now": "\"remodelacion apto vis\" no aparecía ayer en las búsquedas.",
+   "opportunity": "Serie de remodelaciones low cost con productos de Homecenter y presupuesto en COP.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 5665,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de bricolaje con pocas vistas",
+    "source": "Videos de YouTube y autocompletar en las señales del 28-nov"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=lKoll0IMfFw",
+     "platform": "YouTube",
+     "author": "Arquitecto Calderon",
+     "date": null,
+     "description": "Privacidad total sin levantar muros",
+     "engagement": "5.642 vistas",
+     "reach": 5642,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=9sCl5y-2g04",
+     "platform": "YouTube",
+     "author": "Loctite Colombia",
+     "date": null,
+     "description": "Reparar huecos en la pared con masilla epóxica",
+     "engagement": "2 vistas",
+     "reach": 2,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=L1VVAmfSzLo",
+     "platform": "YouTube",
+     "author": "Pattex Colombia",
+     "date": null,
+     "description": "Pegar un cuadro sin clavos ni taladro",
+     "engagement": "21 vistas",
+     "reach": 21,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/content/inspiracion-proyectos-hogar/?cid=_lnd_1361365",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: inspiración de proyectos del hogar",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "impermeabilizacion-y-pisos",
+   "title": "Impermeabilizar terrazas y pintar pisos de cemento",
+   "subcategory": "construcción",
+   "conversation_type": "recomendación",
+   "description": "Búsquedas nuevas hoy: \"impermeabilizante acrílico\", \"impermeabilizante paredes\", \"pintura para piso de cemento\", \"piso para terraza\" y \"piso para gimnasio en casa\".",
+   "why_now": "Temporada de lluvias y arreglos de fin de año; son búsquedas que no estaban ayer.",
+   "opportunity": "Guía de qué producto usar por superficie y rendimiento por metro cuadrado.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Google",
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Autocompletar nuevo (señales del 28-nov) y páginas de Homecenter"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat1420019/impermeabilizantes-y-barreras-de-humedad/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: impermeabilizantes y barreras de humedad",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/content/maestro-proyectos-impermeabilizacion-de-cubiertas/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: proyecto de impermeabilización de cubiertas",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "adornos-navidenos-economicos",
+   "name": "Adornos navideños económicos",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Videos de compras en D1 y Dollarcity y comparativos de precios del centro de Cali.",
+   "strength": 4,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Videos de precios y compras con hasta 59.883 vistas y \"ideas decoracion navideña\" nueva en autocompletar"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Comparativo de un mismo kit de adornos por tienda.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 87255,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Dollarcity 59.883 vistas",
+    "source": "Videos de YouTube de las señales del 28-nov y páginas halladas en búsqueda hoy; no se vieron publicaciones de TikTok, Instagram ni Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=NXU2QJJ5EPA",
+     "platform": "YouTube",
+     "author": "SoyDianis",
+     "date": null,
+     "description": "Dollarcity Navidad 2026",
+     "engagement": "59.883 vistas",
+     "reach": 59883,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=-0Y7H2dqgPg",
+     "platform": "YouTube",
+     "author": "Mundo Duvan",
+     "date": null,
+     "description": "Precios de Navidad en Cali",
+     "engagement": "19.343 vistas",
+     "reach": 19343,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RT4s2bg6hFU",
+     "platform": "YouTube",
+     "author": "HOGAR LATINO",
+     "date": null,
+     "description": "Compras de Navidad en D1",
+     "engagement": "8.029 vistas",
+     "reach": 8029,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "arboles-de-navidad",
+   "name": "Árboles de Navidad",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Temporada navideña; categoría activa en Homecenter y Falabella.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Categorías específicas en Homecenter y Falabella; el 28-nov seguía en las búsquedas de decoración"
+   },
+   "price_range": "$169.900 a $599.900 (Falabella, árboles de 180–210 cm, hallados ayer)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Guía de tamaño y presupuesto con precios reales.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas de redes",
+    "source": "Páginas de tiendas halladas en búsqueda"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat5230016/arboles-de-navidad/?cid=_lnd_1444679",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: árboles de Navidad",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.falabella.com.co/falabella-co/shop/arbol-de-navidad-con-luces",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Falabella: árboles con luces",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "corona-y-calendario-de-adviento",
+   "name": "Corona y calendario de adviento",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "\"corona de adviento\" (Google Trends 100+) y ambos términos suben en Mercado Libre.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "\"corona de adviento\" y \"calendario adviento\" están entre las búsquedas que más crecen en Mercado Libre Colombia"
+   },
+   "price_range": "Corona 40 cm en Falabella $19.990; calendario de cartón en Homecenter $59.900 (figuraba sin stock)",
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Tutorial de corona de adviento con materiales de Homecenter.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": "100+",
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Google Trends, Mercado Libre y páginas de tiendas"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/product/664414/calendario-navideno-de-adviento-en-carton-y-papel/664414/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: calendario de adviento",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.falabella.com.co/falabella-co/product/126453070/Corona-Adviento-Adorno-40cm-Navidad-Decorar-Puerta-Pared/126453074",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Falabella: corona de adviento 40 cm",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.eltiempo.com/vida/religion/primer-domingo-de-adviento-2026-oracion-familiar-para-preparar-el-corazon-y-vivir-este-tiempo-de-reflexion-3604947",
+     "platform": "Prensa",
+     "author": null,
+     "date": null,
+     "description": "El Tiempo: primer domingo de Adviento",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "mesa-plegable",
+   "name": "Mesa plegable",
+   "subcategory": "muebles",
+   "signal": "en crecimiento",
+   "why_trending": "\"mesa plegable\" está entre las búsquedas que más crecen en Mercado Libre.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsqueda en crecimiento en Mercado Libre Colombia (señales del 28-nov)"
+   },
+   "price_range": "$164.900 (Mesa Plegable Elsa, Homecenter)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Espacios pequeños para recibir en diciembre.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Mercado Libre y ficha de Homecenter"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/product/3102749/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: Mesa Plegable Elsa",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "lamparas-de-techo-led",
+   "name": "Lámparas de techo LED",
+   "subcategory": "mejoramiento del hogar",
+   "signal": "en crecimiento",
+   "why_trending": "\"lámparas de techo led\" y \"lámparas de techo para sala\" son búsquedas nuevas hoy.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Dos búsquedas nuevas en autocompletar (28-nov)"
+   },
+   "price_range": "$149.900 a $1.429.900 (listados de Falabella de productos Homecenter, sin fecha)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Antes y después de iluminación de sala.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Autocompletar y listados de tiendas"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/k/lamparas-de-techo-sala",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: lámparas de techo sala",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/product/3062422/lampara-de-techo-led-sol/3062422/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: lámpara LED Sol",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "materas-barro-concreto",
+   "name": "Materas de barro y de concreto",
+   "subcategory": "jardinería",
+   "signal": "en crecimiento",
+   "why_trending": "\"materas de barro\" y \"materas en concreto\" son búsquedas nuevas hoy.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Dos búsquedas nuevas en autocompletar y 1.304 productos en la categoría de Homecenter"
+   },
+   "price_range": "Jardinera de concreto 50x50x90 cm: $444.900 (Homecenter)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Armar un rincón verde con materas y plantas.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Autocompletar y Homecenter"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat1690063/materas/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: materas",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/product/3103680/jardinera-en-concreto-umbral-50-50x50x90-cm/3103680/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: jardinera de concreto",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "neveras-lavadoras-black-days",
+   "name": "Neveras y lavadoras en Black Days",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "Campañas activas hasta el 2-dic (Homecenter) y 4-dic (Alkosto); búsquedas de autocompletar como \"lavadoras black friday\", \"nevera no frost\" y \"precio nevera samsung\".",
+   "drivers": [
+    "Black Friday y Cyber Monday",
+    "Comparativos \"mejor lavadora secadora\"",
+    "Promoción de $150.000 con CMR en compras de lavado sobre $1.699.900 (fechas por verificar)"
+   ],
+   "strength": 4,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Búsquedas \"precio nevera samsung\", \"nevera no frost\" y \"lavadoras black friday\" en autocompletar (28-nov)"
+   },
+   "price_range": "Lavadora secadora Whirlpool 20/12 kg a $6.099.900 (listado de Falabella, sin fecha)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cómo elegir nevera y lavadora por tamaño y consumo en la última semana de ofertas.",
+   "platforms": [
+    "Web",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Autocompletar y páginas de Homecenter"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat8040052/lavanderia-y-lavado-black-friday/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: lavandería Black Friday",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat4710026/Neveras-No-Frost",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: neveras no frost",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat8460016/lavadoras-secadoras-y-lavavajillas-precios-campeones-black-days/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: lavadoras, secadoras y lavavajillas",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "freidoras-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Aparecen en videos de D1/Ara (34.576 vistas), en una rifa de Tropicana y en \"freidora de aire exito\" como búsqueda nueva.",
+   "drivers": [
+    "Ofertas de cadenas de descuento",
+    "Premios y rifas de fin de año",
+    "Recetas con air fryer"
+   ],
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "\"freidora de aire exito\" es búsqueda nueva en autocompletar"
+   },
+   "price_range": "$232.900 (Haceb 3,5 L) a $439.900 (Dash 2 L) en Homecenter",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Comparativo por litros y precio para 2, 4 y 6 personas.",
+   "platforms": [
+    "YouTube",
+    "Web"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 36947,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "ELIFASHION TV con 34.576 vistas",
+    "source": "Videos de YouTube de las señales del 28-nov y páginas halladas en búsqueda hoy; no se vieron publicaciones de TikTok, Instagram ni Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=izkVnkIRuOg",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": null,
+     "description": "Lo que arrasa en Ara",
+     "engagement": "34.576 vistas",
+     "reach": 34576,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YBSQHAtI2ic",
+     "platform": "YouTube",
+     "author": "Tropicana Colombia",
+     "date": null,
+     "description": "De una lechona a una freidora de aire: premios",
+     "engagement": "2.343 vistas",
+     "reach": 2343,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=L6TY2xZq5ck",
+     "platform": "YouTube",
+     "author": "Dreame Colombia",
+     "date": null,
+     "description": "Freidora Dreame Tasti PT60 de dos recipientes",
+     "engagement": "28 vistas",
+     "reach": 28,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat10408/Freidoras-de-Aire-y-Freidoras/",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: freidoras de aire",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "estufas-y-hornos",
+   "name": "Estufas, hornos empotrables y microondas",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Búsquedas nuevas: \"estufa haceb\", \"horno empotrable\", \"mejor horno calidad-precio 2026\", \"mejor estufa de gas calidad precio\" y \"microondas black friday\".",
+   "drivers": [
+    "Black Friday",
+    "Remodelación de cocinas",
+    "Comparativos calidad-precio"
+   ],
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Seis búsquedas de \"mejor… calidad precio\" y de marca en autocompletar nuevo"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Cocina completa: estufa, horno y campana en un presupuesto.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Autocompletar y páginas de tiendas"
+   },
+   "examples": [
+    {
+     "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Alkosto: empotre y estufas",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat8040031/electrohogar-black-friday/?cid=_lnd_1448380",
+     "platform": "Web",
+     "author": null,
+     "date": null,
+     "description": "Homecenter: electrohogar Black Friday",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Última semana de Black Days: guía de nevera y lavadora",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Si vas a comprar nevera o lavadora, esto te queda hasta el 2 de diciembre.",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Revelar el precio final con un corte sorpresa",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Reel de 30 s con tres criterios (tamaño, consumo, garantía) y aviso de que el precio no incluye instalación.",
+   "products_to_feature": [
+    "Neveras no frost",
+    "Lavadoras secadoras"
+   ],
+   "timing": "Hoy y mañana (Cyber Monday)",
+   "why": "Campaña en pico, con búsquedas de precio.",
+   "trend_ids": [
+    "black-friday-colombia",
+    "black-days-electrohogar"
+   ],
+   "product_ids": [
+    "neveras-lavadoras-black-days"
+   ]
+  },
+  {
+   "title": "Decoración navideña por presupuesto",
+   "priority": "alta",
+   "format": "carrusel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "Decorar la casa con $100.000 es posible: así.",
+   "description": "Carrusel con tres kits de decoración y su precio total, comparables con lo que muestran los videos de tiendas de bajo costo.",
+   "products_to_feature": [
+    "Adornos navideños",
+    "Árboles de Navidad"
+   ],
+   "timing": "Esta semana",
+   "why": "Los videos de compras navideñas llevan decenas de miles de vistas.",
+   "trend_ids": [
+    "decoracion-navidena-2026"
+   ],
+   "product_ids": [
+    "adornos-navidenos-economicos",
+    "arboles-de-navidad"
+   ]
+  },
+  {
+   "title": "Corona de adviento paso a paso",
+   "priority": "media",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hook": "Hoy empieza el Adviento: tu corona en 5 minutos.",
+   "visual_hook": {
+    "category": "Holiday",
+    "idea": "Transición de mesa vacía a corona terminada",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Tutorial con materiales de Homecenter y tono respetuoso con lo religioso.",
+   "products_to_feature": [
+    "Corona de adviento"
+   ],
+   "timing": "Hoy, domingo 29-nov",
+   "why": "Primer domingo de Adviento y búsqueda en alza.",
+   "trend_ids": [
+    "primer-domingo-adviento"
+   ],
+   "product_ids": [
+    "corona-y-calendario-de-adviento"
+   ]
+  },
+  {
+   "title": "Freidora de aire: ¿cuál te conviene?",
+   "priority": "media",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "2 L, 4 L o 6 L: ¿cuál freidora necesitas?",
+   "description": "Comparativo con tres modelos y precios publicados en Homecenter.",
+   "products_to_feature": [
+    "Freidoras de aire"
+   ],
+   "timing": "Antes del Cyber Monday",
+   "why": "Aparece en videos de cadenas de descuento y en búsquedas nuevas.",
+   "trend_ids": [
+    "black-days-electrohogar"
+   ],
+   "product_ids": [
+    "freidoras-de-aire"
+   ]
+  },
+  {
+   "title": "Rincón verde con materas",
+   "priority": "baja",
+   "format": "Reel",
+   "channels": [
+    "Instagram"
+   ],
+   "hook": "Un balcón verde por menos de $500.000.",
+   "description": "Armar un rincón con materas de barro y concreto y plantas.",
+   "products_to_feature": [
+    "Materas de barro y concreto"
+   ],
+   "timing": "Esta semana",
+   "why": "Búsquedas nuevas y videos de viveros con decenas de miles de vistas.",
+   "trend_ids": [
+    "jardin-y-plantas"
+   ],
+   "product_ids": [
+    "materas-barro-concreto"
+   ]
+  }
+ ],
+ "methodology": "No existían data/raw/2026-11-29/signals.json ni chrome.json. Se usaron las señales del 28-nov (recolectadas a la 1:26 p. m., dentro de las 72 h): Google Trends, X, YouTube, Mercado Libre y autocompletar, más búsquedas web de hoy en páginas de Homecenter, Alkosto, Falabella y prensa. Las búsquedas con site: no devolvieron publicaciones de TikTok, Instagram ni Facebook, así que los ejemplos son de YouTube y de páginas web; menciones, autores y alcance se cuentan solo sobre los videos de YouTube vistos (muestra) y van en null donde no hubo ninguno. Precios de Falabella son de listados sin fecha; las fechas de campaña difieren entre páginas de tiendas."
+}
