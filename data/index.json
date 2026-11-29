@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-11-29",
+   "headline": "Domingo de cierre de Black Days y primer domingo de Adviento: Homecenter puede empujar electrohogar hasta el Cyber Monday y abrir la decoración navideña; la política domina la conversación pero se evita",
+   "counts": {
+    "national_trends": 6,
+    "homecenter_trends": 5,
+    "products": 6,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-11-28",
    "headline": "Pasó el Black Friday (27-nov) pero las campañas siguen: Alkosto hasta el 4 de dic., Homecenter hasta el 2 de dic. y Cyber Monday el lunes 30; el radar de hoy es reducido por falta de señales de redes",
    "counts": {
