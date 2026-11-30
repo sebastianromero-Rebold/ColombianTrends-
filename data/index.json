@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-11-30",
+   "headline": "Cyber Monday y cierre de Black Days: Homecenter puede empujar electrohogar eficiente y abrir de lleno la Navidad en casa",
+   "counts": {
+    "national_trends": 3,
+    "homecenter_trends": 3,
+    "products": 3,
+    "white_goods": 1,
+    "recommendations": 3
+   }
+  },
+  {
    "date": "2026-11-29",
    "headline": "Domingo de cierre de Black Days y primer domingo de Adviento: Homecenter puede empujar electrohogar hasta el Cyber Monday y abrir la decoración navideña; la política domina la conversación pero se evita",
    "counts": {
