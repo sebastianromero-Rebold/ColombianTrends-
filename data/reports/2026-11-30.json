@@ -1,0 +1,709 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T07:00:00-05:00",
+ "headline": "Cyber Monday y cierre de Black Days: Homecenter puede empujar electrohogar eficiente y abrir de lleno la Navidad en casa",
+ "summary": [
+  "Hoy es Cyber Monday; Black Days de Alkosto y Ktronix corren hasta el 4-dic.",
+  "El Niño y la alerta de XM abren el ángulo de ahorro de energía.",
+  "Navidad 2026: árboles nevados, luces LED y pesebres.",
+  "Reporte parcial: sin señales automáticas ni publicaciones de redes hoy."
+ ],
+ "national_trends": [
+  {
+   "id": "black-friday-colombia",
+   "title": "Cyber Monday y cierre de Black Days",
+   "topic": "comercio",
+   "description": "Hoy lunes 30 de noviembre es Cyber Monday según las páginas de Alkosto y Ktronix; sus Black Days corren del 19 de nov al 4 de dic. Homecenter tiene su propia página de Black Days.",
+   "why_now": "Último día fuerte de descuentos antes de diciembre y la prima.",
+   "brand_angle": "Empujar electrohogar con precio y facilidades hasta el 4 de diciembre.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 5,
+   "momentum": "pico",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [
+    "#CyberMonday",
+    "#BlackDays"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Eventos de Alkosto, Ktronix y Homecenter vigentes hasta el 4-dic; sin cifras de redes",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+     "platform": "Web",
+     "author": "Alkosto",
+     "date": null,
+     "description": "Alkosto Black Days 19 nov–4 dic con neveras, lavadoras y estufas",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.ktronix.com/especiales/blackdays/electromenores/cuidado-personal",
+     "platform": "Web",
+     "author": "Ktronix",
+     "date": null,
+     "description": "Ktronix Black Days 19 nov–4 dic incluye Cyber Monday",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/?cid=_lnd_1430017",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Página Black Days de Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.portafolio.co/economia/black-friday-2026-cuando-es-en-colombia-y-como-se-puede-aprovechar-esta-temporada-de-descuentos-506529",
+     "platform": "Web",
+     "author": "Portafolio",
+     "date": null,
+     "description": "Portafolio: cuándo es y cómo aprovechar el Black Friday 2026",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "el-nino-ahorro-energia",
+   "title": "El Niño y riesgo de racionamiento de energía",
+   "topic": "clima",
+   "description": "XM advierte estrés del sistema eléctrico entre diciembre de 2026 y abril de 2027 por El Niño y bajos embalses, y pide moderar el consumo. La prensa debate el riesgo de racionamiento.",
+   "why_now": "Se acerca la temporada seca y el tema domina la prensa económica.",
+   "brand_angle": "Contenido útil de ahorro de energía y agua; evitar tono alarmista.",
+   "homecenter_fit": "alto",
+   "brand_safety": "precaución",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Cobertura de Cambio, Semana y El Colombiano",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://cambiocolombia.com/economia/articulo/2026/10/hay-riesgo-de-racionamiento-de-energia-xm-se-pronuncia-sobre-la-proxima-temporada-seca",
+     "platform": "Web",
+     "author": "Cambio",
+     "date": null,
+     "description": "Cambio: XM sobre riesgo de racionamiento en la próxima temporada seca",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.semana.com/nacion/articulo/doble-golpe-de-el-nino-la-crisis-de-agua-y-energia-que-se-avecina-en-el-pais/202654/",
+     "platform": "Web",
+     "author": "Semana",
+     "date": null,
+     "description": "Semana: doble golpe de El Niño, crisis de agua y energía",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.elcolombiano.com/negocios/super-nino-embalses-racionamiento-2026-OF35657081",
+     "platform": "Web",
+     "author": "El Colombiano",
+     "date": null,
+     "description": "El Colombiano: súper Niño, embalses y racionamiento 2026",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "decoracion-navidena-2026",
+   "title": "Arranca la Navidad en casa",
+   "topic": "estilo de vida",
+   "description": "Homecenter destaca árboles nevados, luces LED, adornos metálicos y pesebres; La República habla de maximalismo y Navidad etérea.",
+   "why_now": "Inicio de diciembre y de las novenas.",
+   "brand_angle": "Guías de decoración por presupuesto y por estilo.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Presupuestos reportados de $3,23 M a $6,45 M por La República",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?currentpage=1",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría Navidad de Homecenter: árboles nevados, luces LED, adornos metálicos, pesebres",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/ocio/una-navidad-de-lujo-puede-costar-entre-3-23-millones-y-6-45-millones-en-decoracion-para-el-hogar-4515534",
+     "platform": "Web",
+     "author": "La República",
+     "date": "2026-11-03",
+     "description": "La República (3-nov-2026): vestir el hogar cuesta de $3,23 M a $6,45 M; maximalismo y Navidad etérea",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat5230016/arboles-de-navidad/?cid=_lnd_1444679",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría árboles de Navidad en Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-2026",
+   "title": "Decoración navideña 2026: árboles nevados, luces LED y pesebres",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "Homecenter promueve árboles nevados, luces LED, adornos metálicos, pesebres modernos y tradicionales, estilos nórdico y rústico.",
+   "why_now": "Primera semana de diciembre.",
+   "opportunity": "Guías por estilo y presupuesto con productos del catálogo.",
+   "strength": 4,
+   "momentum": "subiendo",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Páginas de categoría; sin métricas de redes",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?currentpage=1",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría Navidad de Homecenter: árboles nevados, luces LED, adornos metálicos, pesebres",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/ocio/una-navidad-de-lujo-puede-costar-entre-3-23-millones-y-6-45-millones-en-decoracion-para-el-hogar-4515534",
+     "platform": "Web",
+     "author": "La República",
+     "date": "2026-11-03",
+     "description": "La República (3-nov-2026): vestir el hogar cuesta de $3,23 M a $6,45 M; maximalismo y Navidad etérea",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat5230016/arboles-de-navidad/?cid=_lnd_1444679",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría árboles de Navidad en Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "black-days-electrohogar",
+   "title": "Black Days: electrohogar hasta el 4 de diciembre",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "experiencia de compra",
+   "description": "Alkosto, Ktronix y Alkomprar mantienen ofertas de neveras, lavadoras y estufas hasta el 4-dic.",
+   "why_now": "Cyber Monday hoy.",
+   "opportunity": "Guía de compra: capacidad y consumo energético, un criterio que Alkosto recomienda comparar.",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Eventos vigentes; sin cifras de redes",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+     "platform": "Web",
+     "author": "Alkosto",
+     "date": null,
+     "description": "Alkosto Black Days 19 nov–4 dic con neveras, lavadoras y estufas",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.ktronix.com/especiales/blackdays/electromenores/cuidado-personal",
+     "platform": "Web",
+     "author": "Ktronix",
+     "date": null,
+     "description": "Ktronix Black Days 19 nov–4 dic incluye Cyber Monday",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/?cid=_lnd_1430017",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Página Black Days de Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.portafolio.co/economia/black-friday-2026-cuando-es-en-colombia-y-como-se-puede-aprovechar-esta-temporada-de-descuentos-506529",
+     "platform": "Web",
+     "author": "Portafolio",
+     "date": null,
+     "description": "Portafolio: cuándo es y cómo aprovechar el Black Friday 2026",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "ahorro-energia-hogar",
+   "title": "Hogar eficiente ante El Niño",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "recomendación",
+   "description": "Con alertas de XM, crece el interés en ahorrar energía en casa.",
+   "why_now": "Riesgo de estrés eléctrico desde diciembre.",
+   "opportunity": "Contenido de iluminación LED y electrodomésticos eficientes.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Cobertura de prensa; sin métricas de redes",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://cambiocolombia.com/economia/articulo/2026/10/hay-riesgo-de-racionamiento-de-energia-xm-se-pronuncia-sobre-la-proxima-temporada-seca",
+     "platform": "Web",
+     "author": "Cambio",
+     "date": null,
+     "description": "Cambio: XM sobre riesgo de racionamiento en la próxima temporada seca",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.semana.com/nacion/articulo/doble-golpe-de-el-nino-la-crisis-de-agua-y-energia-que-se-avecina-en-el-pais/202654/",
+     "platform": "Web",
+     "author": "Semana",
+     "date": null,
+     "description": "Semana: doble golpe de El Niño, crisis de agua y energía",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.elcolombiano.com/negocios/super-nino-embalses-racionamiento-2026-OF35657081",
+     "platform": "Web",
+     "author": "El Colombiano",
+     "date": null,
+     "description": "El Colombiano: súper Niño, embalses y racionamiento 2026",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "arboles-de-navidad",
+   "name": "Árboles de Navidad",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Homecenter los destaca (nevados) en su categoría de Navidad.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Categoría propia de árboles en Homecenter y temporada de montaje"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Comparativo de tamaños y estilos.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Páginas de categoría",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat5230016/arboles-de-navidad/?cid=_lnd_1444679",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría árboles de Navidad Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?currentpage=1",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría Navidad Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/ocio/una-navidad-de-lujo-puede-costar-entre-3-23-millones-y-6-45-millones-en-decoracion-para-el-hogar-4515534",
+     "platform": "Web",
+     "author": "La República",
+     "date": null,
+     "description": "Presupuestos de decoración La República",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "luces-led-navidad",
+   "name": "Luces LED navideñas",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Citadas entre las tendencias de Navidad de Homecenter.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Mencionadas en la categoría Navidad de Homecenter"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Cómo iluminar una sala por menos de un presupuesto fijo.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Páginas de categoría",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?currentpage=1",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría Navidad Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/ocio/una-navidad-de-lujo-puede-costar-entre-3-23-millones-y-6-45-millones-en-decoracion-para-el-hogar-4515534",
+     "platform": "Web",
+     "author": "La República",
+     "date": null,
+     "description": "Presupuestos de decoración La República",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://cambiocolombia.com/economia/articulo/2026/10/hay-riesgo-de-racionamiento-de-energia-xm-se-pronuncia-sobre-la-proxima-temporada-seca",
+     "platform": "Web",
+     "author": "Cambio",
+     "date": null,
+     "description": "El Niño: moderar consumo energético",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "pesebres",
+   "name": "Pesebres modernos y tradicionales",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Mencionados en la oferta navideña de Homecenter; inicio de novenas.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Categoría Navidad de Homecenter"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Armar un pesebre paso a paso.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Páginas de categoría",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?currentpage=1",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría Navidad Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/ocio/una-navidad-de-lujo-puede-costar-entre-3-23-millones-y-6-45-millones-en-decoracion-para-el-hogar-4515534",
+     "platform": "Web",
+     "author": "La República",
+     "date": null,
+     "description": "Decoración navideña 2026",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/?cid=_lnd_1430017",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Black Days Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "neveras-lavadoras-black-days",
+   "name": "Neveras y lavadoras en Black Days",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "Ofertas vigentes en Alkosto, Ktronix y Alkomprar hasta el 4-dic.",
+   "strength": 4,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Eventos de tienda con neveras y lavadoras como categorías principales"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Guía: capacidad y consumo antes de comprar.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Eventos de tienda",
+    "source": "Solo resultados de búsqueda web de hoy; sin señales ni publicaciones de redes"
+   },
+   "examples": [
+    {
+     "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+     "platform": "Web",
+     "author": "Alkosto",
+     "date": null,
+     "description": "Alkosto Black Days 19 nov–4 dic con neveras, lavadoras y estufas",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.ktronix.com/especiales/blackdays/electromenores/cuidado-personal",
+     "platform": "Web",
+     "author": "Ktronix",
+     "date": null,
+     "description": "Ktronix Black Days 19 nov–4 dic incluye Cyber Monday",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/?cid=_lnd_1430017",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Página Black Days de Homecenter",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.portafolio.co/economia/black-friday-2026-cuando-es-en-colombia-y-como-se-puede-aprovechar-esta-temporada-de-descuentos-506529",
+     "platform": "Web",
+     "author": "Portafolio",
+     "date": null,
+     "description": "Portafolio: cuándo es y cómo aprovechar el Black Friday 2026",
+     "engagement": "Sin métricas de redes (página web/prensa)",
+     "reach": null,
+     "reach_basis": null
+    }
+   ],
+   "drivers": [
+    "Cyber Monday",
+    "Ahorro de energía por El Niño",
+    "Prima y fin de año"
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Guía de compra: nevera y lavadora eficientes",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Antes de pagar tu nevera en Cyber Monday, mira esto",
+   "description": "Comparativo de capacidad y consumo energético con tres modelos.",
+   "products_to_feature": [
+    "Neveras",
+    "Lavadoras"
+   ],
+   "timing": "Hoy y mañana, antes de que cierre Black Days el 4-dic",
+   "why": "Cyber Monday hoy y alerta de energía por El Niño",
+   "trend_ids": [
+    "black-friday-colombia",
+    "el-nino-ahorro-energia"
+   ],
+   "product_ids": [
+    "neveras-lavadoras-black-days"
+   ]
+  },
+  {
+   "title": "Decoración navideña por presupuesto",
+   "priority": "alta",
+   "format": "carrusel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "Tu sala navideña en tres presupuestos",
+   "description": "Tres looks (básico, intermedio, completo) con árboles, luces y adornos.",
+   "products_to_feature": [
+    "Árboles de Navidad",
+    "Luces LED"
+   ],
+   "timing": "Esta semana",
+   "why": "Inicio de diciembre y tendencia de Navidad en casa",
+   "trend_ids": [
+    "decoracion-navidena-2026"
+   ],
+   "product_ids": [
+    "arboles-de-navidad",
+    "luces-led-navidad"
+   ]
+  },
+  {
+   "title": "Hogar eficiente ante El Niño",
+   "priority": "media",
+   "format": "blog/SEO",
+   "channels": [
+    "Web"
+   ],
+   "hook": "7 cambios para gastar menos energía",
+   "description": "Guía de iluminación LED y uso de electrodomésticos.",
+   "products_to_feature": [
+    "Luces LED"
+   ],
+   "timing": "Esta semana",
+   "why": "XM pide moderar el consumo",
+   "trend_ids": [
+    "el-nino-ahorro-energia",
+    "ahorro-energia-hogar"
+   ],
+   "product_ids": [
+    "luces-led-navidad"
+   ]
+  }
+ ],
+ "methodology": "No existían data/raw/2026-11-30/signals.json ni chrome.json, así que el reporte se basa solo en WebSearch (páginas de tiendas y prensa). No se vieron publicaciones de TikTok, Instagram, Facebook ni X; por eso mentions, authors y potential_reach van en null y los ejemplos son páginas web. Se entregan menos ítems de los pedidos por falta de evidencia; no se inventó ninguna cifra ni enlace."
+}
