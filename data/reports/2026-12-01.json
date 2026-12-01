@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T13:00:00-05:00",
+  "headline": "Últimas 48 horas de Black Days y arranque pleno de la Navidad: Homecenter puede empujar electrohogar y decoración navideña antes del cierre del 2 de diciembre",
+  "summary": [
+    "Las ofertas de Black Friday de Homecenter siguen vigentes hasta el 2 de diciembre; Cyber Monday (30 de nov) ya pasó, así que la urgencia es 'últimos días'.",
+    "Decoración navideña 2026: prensa colombiana habla de luces más sobrias, tonos tierra y alternativas al árbol tradicional.",
+    "Freidoras de aire y combos nevera+lavadora aparecen con descuentos de hasta 52% y 39% en Falabella y Mercado Libre.",
+    "Hoy no hubo señales de redes (chrome.json vacío y sin signals.json): ninguna cifra de alcance es medible."
+  ],
+  "national_trends": [
+    {
+      "id": "black-friday-colombia",
+      "title": "Cierre de Black Friday / Black Days",
+      "topic": "comercio",
+      "description": "Las campañas de Black Friday de las grandes tiendas siguen activas; en Homecenter las mejores ofertas van del 23 de noviembre al 2 de diciembre. Cyber Monday fue el 30 de noviembre.",
+      "why_now": "Quedan pocos días de ofertas antes de la prima y la Navidad.",
+      "brand_angle": "Comunicar cuenta regresiva y stock limitado en electrohogar y herramientas.",
+      "homecenter_fit": "alto",
+      "brand_safety": "segura",
+      "strength": 4,
+      "momentum": "pico",
+      "platforms": [
+        "Web"
+      ],
+      "hashtags": [
+        "#BlackFriday"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Campañas activas en Homecenter y Mercado Libre; sin métricas de redes",
+        "source": "Páginas de tiendas y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Landing Black Days de Homecenter: ofertas fuertes del 23 de nov al 2 de dic",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat8040002/black-friday/?cid=ctahom1008670",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Categoría Black Friday de Homecenter con ofertas válidas hasta el 2 de diciembre de 2026",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.mercadolibre.com.co/black-friday",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Página Black Friday de Mercado Libre Colombia",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "decoracion-navidena-2026",
+      "title": "Navidad 2026: luces sobrias, tonos tierra y alternativas al árbol",
+      "topic": "estilo de vida",
+      "description": "La prensa describe maximalismo vs. Navidad etérea, iluminación discreta y árboles alternativos de luces o ramas.",
+      "why_now": "Diciembre arranca y los hogares terminan de decorar.",
+      "brand_angle": "Guías de decoración por presupuesto y estilo.",
+      "homecenter_fit": "alto",
+      "brand_safety": "segura",
+      "strength": 3,
+      "momentum": "subiendo",
+      "platforms": [
+        "Web"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Varias notas de prensa; sin métricas de redes",
+        "source": "Páginas de tiendas y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://www.larepublica.co/ocio/una-navidad-de-lujo-puede-costar-entre-3-23-millones-y-6-45-millones-en-decoracion-para-el-hogar-4515534",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-11-03",
+          "description": "La República: decoración navideña de lujo entre 3,23 y 6,45 millones de pesos",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.latribuna.hn/2026/11/13/ideas-para-el-arbol-de-navidad-2026-tendencias-e-inspiraciones-con-alma-luz-y-mucho-color/",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-11-13",
+          "description": "Ideas de árbol de Navidad 2026 (medio de Honduras, referencia regional)",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.falabella.com.co/falabella-co/shop/arbol-de-navidad-con-luces",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Árboles de Navidad con luces en Falabella Colombia",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "el-nino-ahorro-energia",
+      "title": "El Niño y ahorro de energía",
+      "topic": "clima",
+      "description": "El Gobierno mantiene las medidas de ahorro de energía, agua y gas; El Niño seguiría fuerte hasta el primer trimestre de 2027 y se pide consumir menos entre las 6 y las 9 p. m.",
+      "why_now": "Meta oficial de evitar apagones hasta el 31 de diciembre de 2026.",
+      "brand_angle": "Eficiencia energética: electrodomésticos de bajo consumo y LED, sin tono alarmista.",
+      "homecenter_fit": "alto",
+      "brand_safety": "precaución",
+      "strength": 3,
+      "momentum": "estable",
+      "platforms": [
+        "Web"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Cobertura de prensa y fuentes oficiales; sin métricas de redes",
+        "source": "Páginas oficiales y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://minenergia.gov.co/es/sala-de-prensa/noticias-index/el-nino-seguira-muy-fuerte-hasta-el-primer-trimestre-del-2027-gobierno-nacional-mantiene-las-medidas-y-pide-sostener-el-ahorro-de-energia-agua-y-gas/",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-11-01",
+          "description": "Minenergía: El Niño seguirá fuerte hasta el primer trimestre de 2027; piden sostener el ahorro",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.elpais.com.co/colombia/gobierno-activa-programa-de-ahorro-de-energia-ante-llegada-del-fenomeno-del-nino-arranca-este-1-de-septiembre-3111.html",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-09-01",
+          "description": "Programa transitorio de ahorro de energía desde el 1 de septiembre",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.noticiasrcn.com/economia/fenomeno-de-el-nino-impulsa-el-ahorro-de-energia-asi-puede-reducir-el-consumo-en-su-hogar-1041237",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Cómo reducir el consumo de energía en el hogar",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "homecenter_trends": [
+    {
+      "id": "black-days-electrohogar",
+      "title": "Electrohogar en Black Days",
+      "subcategory": "electrodomésticos",
+      "conversation_type": "experiencia de compra",
+      "description": "La categoría Electrohogar Black Friday de Homecenter lista descuentos en calentadores, duchas eléctricas y campanas extractoras, además de ofertas de cocina y baño.",
+      "why_now": "Las ofertas vencen el 2 de diciembre.",
+      "opportunity": "Contenido de 'últimas horas' con 3 compras inteligentes por categoría.",
+      "strength": 4,
+      "momentum": "pico",
+      "platforms": [
+        "Web"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Categoría activa; sin métricas de redes",
+        "source": "Páginas de tiendas y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat8040031/electrohogar-black-friday/?cid=_lnd_1448380",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Electrohogar Black Friday en Homecenter",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Landing Black Days",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.mercadolibre.com.co/black-friday",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Black Friday en Mercado Libre",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "decoracion-navidena-2026",
+      "title": "Decoración navideña 2026",
+      "subcategory": "decoración",
+      "conversation_type": "idea",
+      "description": "Tonos tierra, acabados mate, madera y luces discretas; árboles alternativos de pared.",
+      "why_now": "Se decora en estos días.",
+      "opportunity": "Kits de decoración y tutorial de árbol alternativo con luces LED.",
+      "strength": 3,
+      "momentum": "subiendo",
+      "platforms": [
+        "Web"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Notas de prensa; sin métricas de redes",
+        "source": "Páginas de tiendas y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://www.larepublica.co/ocio/una-navidad-de-lujo-puede-costar-entre-3-23-millones-y-6-45-millones-en-decoracion-para-el-hogar-4515534",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-11-03",
+          "description": "La República: decoración navideña de lujo entre 3,23 y 6,45 millones de pesos",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.latribuna.hn/2026/11/13/ideas-para-el-arbol-de-navidad-2026-tendencias-e-inspiraciones-con-alma-luz-y-mucho-color/",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-11-13",
+          "description": "Ideas de árbol de Navidad 2026 (medio de Honduras, referencia regional)",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.falabella.com.co/falabella-co/shop/arbol-de-navidad-con-luces",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Árboles de Navidad con luces en Falabella Colombia",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "ahorro-energia-hogar",
+      "title": "Ahorro de energía en el hogar",
+      "subcategory": "mejoramiento del hogar",
+      "conversation_type": "recomendación",
+      "description": "Guías de prensa y del Gobierno para reducir el consumo del hogar durante El Niño.",
+      "why_now": "Medidas vigentes y El Niño fuerte hasta 2027.",
+      "opportunity": "Guía de productos de bajo consumo (LED, electrodomésticos eficientes) con tono práctico.",
+      "strength": 3,
+      "momentum": "estable",
+      "platforms": [
+        "Web"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Notas de prensa; sin métricas de redes",
+        "source": "Páginas oficiales y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://minenergia.gov.co/es/sala-de-prensa/noticias-index/el-nino-seguira-muy-fuerte-hasta-el-primer-trimestre-del-2027-gobierno-nacional-mantiene-las-medidas-y-pide-sostener-el-ahorro-de-energia-agua-y-gas/",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-11-01",
+          "description": "Minenergía: El Niño seguirá fuerte hasta el primer trimestre de 2027; piden sostener el ahorro",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.elpais.com.co/colombia/gobierno-activa-programa-de-ahorro-de-energia-ante-llegada-del-fenomeno-del-nino-arranca-este-1-de-septiembre-3111.html",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-09-01",
+          "description": "Programa transitorio de ahorro de energía desde el 1 de septiembre",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.noticiasrcn.com/economia/fenomeno-de-el-nino-impulsa-el-ahorro-de-energia-asi-puede-reducir-el-consumo-en-su-hogar-1041237",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Cómo reducir el consumo de energía en el hogar",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "freidoras-de-aire",
+      "name": "Freidoras de aire",
+      "subcategory": "electrodomésticos",
+      "signal": "en crecimiento",
+      "why_trending": "Aparecen con descuentos de campaña Cyber: una digital de 4,2 L en $199.900 (-52%) en Falabella.",
+      "strength": 3,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Páginas de oferta activas en Falabella, Alkosto y Homecenter ('freidora de aire digital en oferta')"
+      },
+      "price_range": "$199.900 a $699.900 (Falabella)",
+      "homecenter_availability": "lo vende",
+      "content_idea": "Comparativo rápido de tamaños (4 L vs 8 L) para familias.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Ofertas visibles; sin métricas de redes",
+        "source": "Páginas de tiendas y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/k/freidora-de-aire-digital-en-oferta",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Freidoras de aire en oferta en Homecenter",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.falabella.com.co/falabella-co/category/CATG32798/Freidoras-Electricas",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Freidoras eléctricas en Falabella",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://blog.bancolombia.com/tendencias/freidoras-de-aire-con-descuentos-o-envio-gratis/",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Blog Bancolombia sobre freidoras con descuento",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "arboles-de-navidad",
+      "name": "Árboles de Navidad con luces",
+      "subcategory": "decoración",
+      "signal": "estacional",
+      "why_trending": "Temporada de decoración; la prensa habla de alternativas al árbol tradicional.",
+      "strength": 3,
+      "momentum": "pico",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Categoría activa en Falabella Colombia y notas de prensa de decoración"
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Armado de árbol alternativo con luces LED en 60 segundos.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin métricas de redes",
+        "source": "Páginas de tiendas y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://www.falabella.com.co/falabella-co/shop/arbol-de-navidad-con-luces",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Árboles de Navidad con luces en Falabella Colombia",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.larepublica.co/ocio/una-navidad-de-lujo-puede-costar-entre-3-23-millones-y-6-45-millones-en-decoracion-para-el-hogar-4515534",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-11-03",
+          "description": "La República: decoración navideña de lujo entre 3,23 y 6,45 millones de pesos",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.latribuna.hn/2026/11/13/ideas-para-el-arbol-de-navidad-2026-tendencias-e-inspiraciones-con-alma-luz-y-mucho-color/",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-11-13",
+          "description": "Ideas de árbol de Navidad 2026 (medio de Honduras, referencia regional)",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "luces-led-navidad",
+      "name": "Luces LED navideñas",
+      "subcategory": "decoración",
+      "signal": "estacional",
+      "why_trending": "La prensa recomienda iluminación más sobria en el árbol y se habla de ahorro de energía.",
+      "strength": 2,
+      "momentum": "pico",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Notas de decoración 2026 y categoría de árboles con luces en Falabella; sin datos de búsqueda"
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Luces LED cálidas vs multicolor y cuánto ahorran.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin métricas de redes",
+        "source": "Páginas oficiales y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://lakalle.bluradio.com/en-casa/adios-a-luces-multicolores-en-el-arbol-de-navidad-decoralo-para-atraer-riqueza-y-lujo-so35",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Blu Radio: adiós a las luces multicolores",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.falabella.com.co/falabella-co/shop/arbol-de-navidad-con-luces",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Árboles con luces en Falabella",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.larepublica.co/ocio/una-navidad-de-lujo-puede-costar-entre-3-23-millones-y-6-45-millones-en-decoracion-para-el-hogar-4515534",
+          "platform": "Prensa",
+          "author": null,
+          "date": "2026-11-03",
+          "description": "La República sobre decoración navideña",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "calentadores-duchas-campanas",
+      "name": "Calentadores de agua, duchas eléctricas y campanas extractoras",
+      "subcategory": "electrodomésticos",
+      "signal": "estacional",
+      "why_trending": "Son los productos que destaca la categoría Electrohogar Black Friday de Homecenter.",
+      "strength": 2,
+      "momentum": "pico",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Categoría promocional activa en Homecenter hasta el 2 de diciembre; sin datos de búsqueda"
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Cómo elegir ducha o calentador según consumo.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin métricas de redes",
+        "source": "Páginas oficiales y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat8040031/electrohogar-black-friday/?cid=_lnd_1448380",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Electrohogar Black Friday",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Landing Black Days",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat8040002/black-friday/?cid=ctahom1008670",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Categoría Black Friday",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "white_goods": [
+    {
+      "id": "neveras-lavadoras-black-days",
+      "name": "Combos de nevera y lavadora",
+      "subcategory": "electrodomésticos",
+      "signal": "estacional",
+      "why_trending": "Combos en Mercado Libre: nevera 243 L + lavadora 8,5 kg a $2.452.900 (-39%) y nevera 325 L + lavadora a $3.232.900 (-12%).",
+      "drivers": [
+        "Black Days / Cyber",
+        "Ahorro por combo"
+      ],
+      "strength": 3,
+      "momentum": "pico",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Combos con descuento publicados en Mercado Libre y landing de Black Days en Homecenter"
+      },
+      "price_range": "$2.452.900 a $3.232.900 (combos en Mercado Libre)",
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Guía de cómo elegir capacidad según el tamaño del hogar.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Ofertas visibles; sin métricas de redes",
+        "source": "Páginas de tiendas y prensa encontradas hoy; no hay publicaciones de redes en la muestra"
+      },
+      "examples": [
+        {
+          "url": "https://listado.mercadolibre.com.co/combos-de-lavadora-y-nevera",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Combos de lavadora y nevera en Mercado Libre",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Black Days Homecenter",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.alkosto.com/ofertas/electrodomesticos/c/descuentos-electrodomesticos",
+          "platform": "Web",
+          "author": null,
+          "date": "2026-12-01",
+          "description": "Descuentos en electrodomésticos en Alkosto",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Últimas horas Black Days: 3 compras inteligentes en electrohogar",
+      "priority": "alta",
+      "format": "Reel",
+      "channels": [
+        "Instagram",
+        "TikTok"
+      ],
+      "hook": "Quedan horas: lo que sí vale la pena comprar",
+      "description": "Reel con 3 productos de electrohogar y precio visible.",
+      "products_to_feature": [
+        "Freidoras de aire",
+        "Combos nevera y lavadora"
+      ],
+      "timing": "Hoy, antes del cierre del 2 de diciembre",
+      "why": "Las ofertas vencen el 2 de diciembre.",
+      "trend_ids": [
+        "black-friday-colombia",
+        "black-days-electrohogar"
+      ],
+      "product_ids": [
+        "freidoras-de-aire",
+        "neveras-lavadoras-black-days"
+      ]
+    },
+    {
+      "title": "Árbol de Navidad alternativo con luces LED",
+      "priority": "media",
+      "format": "TikTok",
+      "channels": [
+        "TikTok",
+        "Instagram"
+      ],
+      "hook": "Tu árbol sin ocupar espacio",
+      "visual_hook": {
+        "category": "Surprise",
+        "idea": "Transición de pared vacía a árbol de luces encendido",
+        "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+      },
+      "description": "Tutorial corto de árbol de pared con luces.",
+      "products_to_feature": [
+        "Árboles de Navidad con luces"
+      ],
+      "timing": "Esta semana",
+      "why": "La prensa colombiana destaca alternativas al árbol tradicional.",
+      "trend_ids": [
+        "decoracion-navidena-2026"
+      ],
+      "product_ids": [
+        "arboles-de-navidad"
+      ]
+    },
+    {
+      "title": "Guía de ahorro de energía en casa con productos de bajo consumo",
+      "priority": "media",
+      "format": "carrusel",
+      "channels": [
+        "Instagram",
+        "Facebook"
+      ],
+      "hook": "3 cambios que bajan tu factura de luz",
+      "description": "Carrusel con LED, electrodomésticos eficientes y consejos de horario 6-9 p. m.",
+      "products_to_feature": [
+        "Luces LED navideñas"
+      ],
+      "timing": "Esta semana",
+      "why": "El Niño sigue fuerte y las medidas de ahorro continúan.",
+      "trend_ids": [
+        "el-nino-ahorro-energia",
+        "ahorro-energia-hogar"
+      ],
+      "product_ids": [
+        "luces-led-navidad"
+      ]
+    }
+  ],
+  "methodology": "No existía data/raw/2026-12-01/signals.json y chrome.json llegó sin publicaciones (Chrome no conectado). El reporte se basa solo en WebSearch (tiendas y prensa). No se vieron publicaciones de TikTok, Instagram, Facebook ni X; mentions, authors y potential_reach van en null. Se entregan menos ítems de los pedidos por falta de evidencia; no se inventó ninguna cifra ni enlace."
+}
