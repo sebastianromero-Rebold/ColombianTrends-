@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "collected_at": "2026-12-02T07:55:14-05:00",
+  "queries": [
+    "suzuki",
+    "wrapped spotify",
+    "trail blazers - timberwolves",
+    "sinuano noche",
+    "Millonarios",
+    "Cuadrado",
+    "Chaverra",
+    "América",
+    "remodelación apartamento",
+    "decoración navidad casa",
+    "hack hogar",
+    "herramientas recomendadas",
+    "homecenter",
+    "nevera",
+    "lavadora",
+    "freidora de aire"
+  ],
+  "posts": [],
+  "answerthepublic": null,
+  "errors": [
+    "Claude in Chrome no estaba conectado (ningún navegador conectado a la cuenta, 3 intentos); no se hizo ninguna búsqueda ni se leyó ninguna publicación",
+    "Queries armadas desde signals.json pero no ejecutadas; se omitieron por sensibles 'santiago peña' (política) y 'revista semana' (medio político)",
+    "AnswerThePublic omitido: sin navegador disponible (semilla del miércoles: decoración)"
+  ]
+}
