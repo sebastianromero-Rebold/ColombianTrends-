@@ -1,0 +1,1253 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:00:00-05:00",
+  "headline": "Navidad y cierre del Black Friday dominan la conversación del hogar; la campaña de Homecenter supera 4,3 M de vistas en YouTube.",
+  "summary": [
+    "La campaña navideña de Homecenter lidera YouTube con 4.399.869 vistas; luces LED y calendario de adviento crecen en Mercado Libre.",
+    "Alkosto cierra hoy sus Black Days: último día de intención de compra en electrohogar.",
+    "En X domina el partido Santa Fe–Nacional (Morelos #1); política (ICBF, Pacto Histórico) debe evitarse.",
+    "En el autocompletar crecen 'remodelar sin obra', impermeabilizantes y fallas de lavadoras y secadoras.",
+    "Hoy no hubo señales del día ni publicaciones de TikTok, Instagram o Facebook: los ejemplos son principalmente de YouTube y web."
+  ],
+  "national_trends": [
+    {
+      "id": "navidad-black-friday-compras",
+      "title": "Navidad 2026 y cierre del Black Friday",
+      "topic": "comercio",
+      "description": "La campaña navideña de Homecenter lidera YouTube con más de 4,3 M de vistas, mientras Alkosto extiende sus Black Days hasta hoy 4 de diciembre y Jumbo empuja descuentos en electrodomésticos. En Mercado Libre crecen 'calendario adviento' y 'luces led'.",
+      "why_now": "Último día de Black Days en Alkosto y arranque de las compras navideñas y de la prima.",
+      "brand_angle": "Capitalizar el pico de intención de compra con decoración, luces y electrohogar; mensajes de precio y crédito CMR.",
+      "homecenter_fit": "alto",
+      "brand_safety": "segura",
+      "strength": 5,
+      "momentum": "pico",
+      "platforms": [
+        "YouTube",
+        "Web"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 4,
+        "authors": 4,
+        "potential_reach": 4568314,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Video de Homecenter con 4,4 M de vistas; Jumbo con 119,7 mil",
+        "source": "Muestra de 4 videos de YouTube (señales 3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=sOudvNHaHxY",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-11-29",
+          "description": "Campaña 'Ven, que la magia está en casa' de Navidad",
+          "engagement": "4.399.869 vistas",
+          "reach": 4399869,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=EjluJW1Trxg",
+          "platform": "YouTube",
+          "author": "Jumbo Colombia",
+          "date": "2026-11-27",
+          "description": "Black Jumbo: descuentos en electrodomésticos y tecnología",
+          "engagement": "119.663 vistas",
+          "reach": 119663,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=A7lhU6F3RFY",
+          "platform": "YouTube",
+          "author": "Jumbo Colombia",
+          "date": "2026-11-27",
+          "description": "'Celular, TV o lavadora nueva' con descuentos Black Jumbo",
+          "engagement": "43.822 vistas",
+          "reach": 43822,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qadPLSMurWU",
+          "platform": "YouTube",
+          "author": "Los Travelnautas",
+          "date": "2026-12-01",
+          "description": "Recorrido por el Black Friday en Alkosto Cali",
+          "engagement": "3.578 vistas",
+          "reach": 3578,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+          "platform": "Web",
+          "author": "Alkosto",
+          "date": "2026-12-04",
+          "description": "Black Days Alkosto: ofertas de electrohogar (19 nov al 4 dic)",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "santa-fe-nacional-morelos-rodallega",
+      "title": "Santa Fe vs. Nacional: polémica Morelos–Rodallega y expulsión de Marmolejo",
+      "topic": "deportes",
+      "description": "El partido entre Santa Fe y Nacional dominó X: Morelos fue tendencia número 1 durante 6 horas, con 13.986 tuits, y Rodallega y Marmolejo también entraron al top. El choque Morelos–Rodallega y la expulsión del arquero Marmolejo concentran el debate.",
+      "why_now": "El partido fue anoche y las discusiones arbitrales siguen en videos de análisis.",
+      "brand_angle": "Humor deportivo y conversación en tiempo real; sin amarrar productos a la polémica arbitral.",
+      "homecenter_fit": "bajo",
+      "brand_safety": "precaución",
+      "strength": 4,
+      "momentum": "pico",
+      "platforms": [
+        "X",
+        "YouTube"
+      ],
+      "hashtags": [
+        "#LALIGAxWIN"
+      ],
+      "metrics": {
+        "mentions": 5,
+        "authors": 4,
+        "potential_reach": 61900,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Gol de Morelos: 32,6 mil vistas en Win Sports; Morelos #1 en X con 13.986 tuits",
+        "source": "Muestra de 5 videos de YouTube y top de X Colombia (señales 3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=3LSlOwZ4M8E",
+          "platform": "YouTube",
+          "author": "Win Sports",
+          "date": "2026-12-03",
+          "description": "Gol de Alfredo Morelos para el empate de Nacional",
+          "engagement": "32.609 vistas",
+          "reach": 32609,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jT_Cy18KKN8",
+          "platform": "YouTube",
+          "author": "Win Sports",
+          "date": "2026-12-03",
+          "description": "Atajadas de Marmolejo para salvar a Santa Fe",
+          "engagement": "20.718 vistas",
+          "reach": 20718,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=b-hnySvPvDk",
+          "platform": "YouTube",
+          "author": "Óscar Rentería Oficial",
+          "date": "2026-12-03",
+          "description": "Análisis del partido y de lo ocurrido con Morelos",
+          "engagement": "4.704 vistas",
+          "reach": 4704,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yLvbTJd6p8U",
+          "platform": "YouTube",
+          "author": "El Nuevo Futbolero",
+          "date": "2026-12-03",
+          "description": "Polémica por la expulsión de Marmolejo",
+          "engagement": "2.710 vistas",
+          "reach": 2710,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=edd7zjd4GwQ",
+          "platform": "YouTube",
+          "author": "Nuestros Deportes",
+          "date": "2026-12-03",
+          "description": "Rodallega 'explotó' contra Morelos",
+          "engagement": "1.159 vistas",
+          "reach": 1159,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "icbf-debate-control-politico",
+      "title": "Debate de control político al ICBF",
+      "topic": "política",
+      "description": "El debate en la Comisión Séptima de la Cámara sobre el ICBF fue tendencia en X (puesto 4, 27.818 tuits) y mueve videos con hasta 42 mil vistas.",
+      "why_now": "El debate se transmitió el 2 de diciembre.",
+      "brand_angle": "Tema político: no vincular a la marca ni a recomendaciones.",
+      "homecenter_fit": "ninguno",
+      "brand_safety": "evitar",
+      "strength": 3,
+      "momentum": "pico",
+      "platforms": [
+        "X",
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 4,
+        "authors": 4,
+        "potential_reach": 79500,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Video con 42 mil vistas; 27.818 tuits",
+        "source": "Muestra de 4 videos de YouTube y top de X (señales 3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=sZHQO2gPLA4",
+          "platform": "YouTube",
+          "author": "Dr. Alex",
+          "date": "2026-12-03",
+          "description": "Comentario sobre el debate al ICBF",
+          "engagement": "42.007 vistas",
+          "reach": 42007,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=S2eeFsziWTA",
+          "platform": "YouTube",
+          "author": "Estrato Medio",
+          "date": "2026-12-03",
+          "description": "Transmisión sobre el debate al ICBF",
+          "engagement": "19.347 vistas",
+          "reach": 19347,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PQQMBnmIn7o",
+          "platform": "YouTube",
+          "author": "Comisión Séptima - Cámara de Representantes",
+          "date": "2026-12-02",
+          "description": "Sesión de control político al ICBF",
+          "engagement": "15.489 vistas",
+          "reach": 15489,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Aj-cGNETLjY",
+          "platform": "YouTube",
+          "author": "ICBF Institucional",
+          "date": "2026-12-03",
+          "description": "Declaración de la directora del ICBF",
+          "engagement": "2.657 vistas",
+          "reach": 2657,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "pensiones-fallo-corte-constitucional",
+      "title": "Pensiones: fallos de la Corte y debate por la edad",
+      "topic": "economía",
+      "description": "'Pensión' aparece en Google Trends Colombia con más de 2.000 búsquedas, por un fallo de la Corte Constitucional sobre requisitos de fondos y otro sobre pensión de hijos con discapacidad.",
+      "why_now": "Fallos publicados el 2 de diciembre.",
+      "brand_angle": "Tema sensible y financiero; solo seguimiento, sin uso de marca.",
+      "homecenter_fit": "ninguno",
+      "brand_safety": "precaución",
+      "strength": 3,
+      "momentum": "subiendo",
+      "platforms": [
+        "Google",
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": "2000+",
+        "visible_engagement": "Solo cobertura de prensa en la muestra",
+        "source": "Google Trends Colombia (señales 3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.eltiempo.com/justicia/cortes/el-nuevo-fallo-de-la-corte-constitucional-que-protege-pension-de-padres-a-un-hijo-con-discapacidad-en-colombia-lo-nuevo-3606531",
+          "platform": "Prensa",
+          "author": "El Tiempo",
+          "date": "2026-12-03",
+          "description": "Fallo que protege la pensión de padres a un hijo con discapacidad",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://redmas.com.co/economia/corte-constitucional-lo-hace-oficial-se-cae-requisito-de-fondos-de-pensiones-para-reclamar-pension-en-colombia-20261202-0025.html",
+          "platform": "Prensa",
+          "author": "RED+ Noticias",
+          "date": "2026-12-02",
+          "description": "Se cae un requisito de los fondos para reclamar pensión",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.portafolio.co/mis-finanzas/jubilacion/pensiones-en-colombia-los-anos-adicionales-que-habria-que-esperar-para-jubilarse-bajo-el-escenario-de-la-ocde-507512",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": "2026-12-03",
+          "description": "Años adicionales para jubilarse bajo el escenario de la OCDE",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "pacto-historico-corcho-polemica",
+      "title": "Pacto Histórico y exgerente de campaña de Corcho",
+      "topic": "política",
+      "description": "'Pacto histórico' (2.000+) y 'Carolina Corcho' (1.000+) están en Google Trends por la imputación al exgerente de campaña y por la denuncia de congresistas retenidas en Cisjordania.",
+      "why_now": "Imputación y denuncias del 2 y 3 de diciembre.",
+      "brand_angle": "Política: no participar.",
+      "homecenter_fit": "ninguno",
+      "brand_safety": "evitar",
+      "strength": 3,
+      "momentum": "pico",
+      "platforms": [
+        "Google",
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": "2000+",
+        "visible_engagement": "Solo cobertura de prensa en la muestra",
+        "source": "Google Trends Colombia (señales 3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/carolina-corcho-asi-fue-la-imputacion-contra-el-gerente-de-su-campana-PK44392278",
+          "platform": "Prensa",
+          "author": "El Colombiano",
+          "date": "2026-12-03",
+          "description": "Imputación al gerente de campaña de Carolina Corcho",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.infobae.com/colombia/2026/12/02/gustavo-petro-aseguro-que-amaranta-hank-y-otra-congresista-del-pacto-historico-fueron-retenidas-en-cisjordania-culpo-a-abelardo-de-la-espriella-y-pidio-la-proteccion-de-la-cidh/",
+          "platform": "Prensa",
+          "author": "Infobae",
+          "date": "2026-12-02",
+          "description": "Congresistas del Pacto Histórico retenidas en Cisjordania",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.bluradio.com/nacion/imputan-al-exgerente-de-campana-de-carolina-corcho-por-irregularidades-en-gastos-electorales-rg10",
+          "platform": "Prensa",
+          "author": "Blu Radio",
+          "date": "2026-12-03",
+          "description": "Imputan al exgerente de campaña de Corcho",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "bitcoin-caida-computacion-cuantica",
+      "title": "Caída de Bitcoin por temor a la computación cuántica",
+      "topic": "tecnología",
+      "description": "Bitcoin está en Google Trends Colombia (200+) tras una caída del 11% por temores sobre seguridad cuántica, según CNBC. Los videos cripto de YouTube suman miles de vistas.",
+      "why_now": "La caída ocurrió el 3 de diciembre.",
+      "brand_angle": "Poco ángulo para hogar; riesgo reputacional por temas financieros.",
+      "homecenter_fit": "ninguno",
+      "brand_safety": "precaución",
+      "strength": 2,
+      "momentum": "pico",
+      "platforms": [
+        "Google",
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 4,
+        "authors": 4,
+        "potential_reach": 36185,
+        "basis": "muestra",
+        "search_volume": "200+",
+        "visible_engagement": "Video con 20,4 mil vistas",
+        "source": "Muestra de 4 videos de YouTube y Google Trends (señales 3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=HqfuQ7TZhDM",
+          "platform": "YouTube",
+          "author": "Benjamin Cowen",
+          "date": "2026-12-03",
+          "description": "Bitcoin: el plan para un desplome",
+          "engagement": "20.363 vistas",
+          "reach": 20363,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lk3ghvY4Bu0",
+          "platform": "YouTube",
+          "author": "Crypto Banter",
+          "date": "2026-12-03",
+          "description": "Emergencia cuántica para las criptomonedas",
+          "engagement": "6.717 vistas",
+          "reach": 6717,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-FpOdnQ2pCE",
+          "platform": "YouTube",
+          "author": "Negocios TV",
+          "date": "2026-12-03",
+          "description": "Bitcoin se desploma ante la amenaza cuántica",
+          "engagement": "5.479 vistas",
+          "reach": 5479,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+          "platform": "Prensa",
+          "author": "CNBC",
+          "date": "2026-12-03",
+          "description": "Bitcoin cae 11% por temores de seguridad cuántica",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "homecenter_trends": [
+    {
+      "id": "decoracion-navidena-hogar",
+      "title": "Decoración navideña del hogar: económica y por vlogmas",
+      "subcategory": "decoración",
+      "conversation_type": "idea",
+      "description": "Tours navideños, 'Vlogmas' y compras económicas (Dollarcity, Caixun) dominan YouTube. En autocompletar aparecen 'decoración navidad 2026 tendencias' y 'cortinas navideñas' (nueva); en Mercado Libre crecen 'calendario adviento', 'luces led' y un Papá Noel escalador.",
+      "why_now": "Primera semana de diciembre: se arma el árbol y la decoración antes de las novenas.",
+      "opportunity": "Guías de decoración por presupuesto, luces y cortinas navideñas con productos Homecenter.",
+      "strength": 5,
+      "momentum": "pico",
+      "platforms": [
+        "YouTube",
+        "Web"
+      ],
+      "hashtags": [
+        "#Vlogmas"
+      ],
+      "metrics": {
+        "mentions": 5,
+        "authors": 5,
+        "potential_reach": 4437779,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Campaña de Homecenter con 4,4 M de vistas; videos de compras económicas con 2,5 a 23 mil",
+        "source": "Muestra de 5 videos de YouTube; señales de Mercado Libre y autocompletar (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=sOudvNHaHxY",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-11-29",
+          "description": "Campaña de Navidad 'la magia está en casa'",
+          "engagement": "4.399.869 vistas",
+          "reach": 4399869,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ImzoUm-TUlA",
+          "platform": "YouTube",
+          "author": "Caixun Colombia",
+          "date": "2026-12-01",
+          "description": "Caixun para Navidad",
+          "engagement": "22.996 vistas",
+          "reach": 22996,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8XyOWxS6rGA",
+          "platform": "YouTube",
+          "author": "ElVillaPai",
+          "date": "2026-11-27",
+          "description": "Búsqueda de decoraciones navideñas económicas",
+          "engagement": "9.271 vistas",
+          "reach": 9271,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VmMWYl_72MI",
+          "platform": "YouTube",
+          "author": "Te lo recomiendo",
+          "date": "2026-12-01",
+          "description": "Nuevos productos Dollarcity Navidad 2026",
+          "engagement": "3.065 vistas",
+          "reach": 3065,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IVOsTk2Nqmo",
+          "platform": "YouTube",
+          "author": "HOGAR LATINO",
+          "date": "2026-12-01",
+          "description": "Compras Dollarcity para Navidad",
+          "engagement": "2.578 vistas",
+          "reach": 2578,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "remodelar-sin-obra-bajo-presupuesto",
+      "title": "Remodelar cocina y baño sin obra y con poco dinero",
+      "subcategory": "remodelación",
+      "conversation_type": "tutorial",
+      "description": "En el autocompletar de Google y YouTube se repiten 'remodelar cocina sin obra', 'a bajo costo', 'baño con láminas de PVC' y 'remodelar cocinas con poco dinero' (nueva hoy). La prensa colombiana publica guías de renovación económica.",
+      "why_now": "Nuevo en el autocompletar de ayer y fin de año como momento de renovar.",
+      "opportunity": "Series de antes y después con PVC, pintura y griferías a presupuesto fijo.",
+      "strength": 3,
+      "momentum": "subiendo",
+      "platforms": [
+        "Google",
+        "YouTube",
+        "Web"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas; señal de búsqueda repetida",
+        "source": "Autocompletar de Google y YouTube (señales 3-dic) y búsqueda web"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/guias-de-compra/como-aprovechar-el-espacio-en-una-cocina-pequena",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Guía para remodelar una cocina pequeña",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.candelaestereo.com/?p=309907",
+          "platform": "Prensa",
+          "author": "Candela Estéreo",
+          "date": "2026-12-04",
+          "description": "Renueva tu cocina con poco dinero en Colombia",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.portafolio.co/mis-finanzas/vivienda/asi-puede-remodelar-su-vivienda-con-poco-dinero-527037",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": "2026-12-04",
+          "description": "Cómo remodelar la vivienda con poco dinero",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "muebles-closet-escritorio-gamer",
+      "title": "Closets, escritorios y sillas gamer",
+      "subcategory": "muebles",
+      "conversation_type": "producto",
+      "description": "'closets homecenter', 'escritorios homecenter', 'mejores closets' y 'mejores armarios roperos' aparecen como búsquedas nuevas; 'silla gamer' y 'mesa plegable' están entre las que más crecen en Mercado Libre.",
+      "why_now": "Regalos de fin de año y adecuación de espacios de trabajo y estudio.",
+      "opportunity": "Comparativos de closets y escritorios para espacios pequeños, con sillas gamer como regalo.",
+      "strength": 3,
+      "momentum": "subiendo",
+      "platforms": [
+        "Google",
+        "Web"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas; señal de búsqueda y de Mercado Libre",
+        "source": "autocomplete_new y mercadolibre.most_growth (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat32683350/escritorios-sillas-y-muebles-gamer/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Categoría de escritorios, sillas y muebles gamer",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat10310/closets-y/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Categoría de closets",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/k/closet-con-espacio-para-televisor",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Closets con espacio para televisor",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "impermeabilizar-temporada-lluvias",
+      "title": "Impermeabilizar terrazas y paredes en temporada de lluvias",
+      "subcategory": "construcción",
+      "conversation_type": "recomendación",
+      "description": "'impermeabilizante' y 'mejor impermeabilizante para terrazas/paredes' tienen muchas variantes en Google y YouTube, incluso 'casero'. Homecenter publicó que sube la compra de impermeabilizantes por las lluvias.",
+      "why_now": "El IDEAM reportó segunda temporada de lluvias; Homecenter tiene impermeabilizantes acrílicos en oferta.",
+      "opportunity": "Guía de cómo elegir impermeabilizante según superficie, con demostración de aplicación.",
+      "strength": 3,
+      "momentum": "estable",
+      "platforms": [
+        "Google",
+        "YouTube",
+        "Web"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Señal de búsqueda repetida; sin publicaciones de redes vistas",
+        "source": "Autocompletar (3-dic) y búsqueda web"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/content/se-incrementa-la-compra-de-productos-impermeabilizantes-por-la-temporada-de-lluvias/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Aumenta la compra de impermeabilizantes por lluvias",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat1420025/impermeabilizantes-acrilicos/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Impermeabilizantes acrílicos en oferta",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.portafolio.co/economia/crecimiento/uno-de-cada-cinco-hogares-en-colombia-tiene-un-problema-que-podria-salir-muy-caro-con-las-lluvias-495844",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": "2026-12-04",
+          "description": "Un problema en hogares que se encarece con las lluvias",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "herramientas-taladro-calidad-precio",
+      "title": "Taladros inalámbricos: comparativos calidad-precio",
+      "subcategory": "herramientas",
+      "conversation_type": "recomendación",
+      "description": "El autocompletar muestra 'mejor taladro inalámbrico calidad precio', 'precio taladro' y la búsqueda nueva 'mejor taladro atornillador calidad precio'; también 'taladro homecenter'.",
+      "why_now": "Temporada de regalos para el hogar.",
+      "opportunity": "Comparativo de taladros por presupuesto y uso doméstico.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "platforms": [
+        "Google",
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Señal de búsqueda; sin publicaciones vistas",
+        "source": "Autocompletar y autocomplete_new (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat8040002/black-friday/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Ofertas Black Friday de Homecenter",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "luces-led-navidad",
+      "name": "Luces LED navideñas",
+      "subcategory": "decoración",
+      "signal": "estacional",
+      "why_trending": "'luces led' está entre las búsquedas que más crecen en Mercado Libre y 'cortinas navideñas' es nueva en el autocompletar.",
+      "strength": 4,
+      "momentum": "pico",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "'luces led' en mercadolibre.most_growth; videos de decoración navideña con hasta 4,4 M de vistas"
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Antes y después de una sala con luces cálidas y cortinas de luces.",
+      "platforms": [
+        "YouTube"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": 4422865,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Campaña de Homecenter con 4,4 M de vistas",
+        "source": "Muestra de 2 videos de YouTube y Mercado Libre (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=sOudvNHaHxY",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-11-29",
+          "description": "Campaña de Navidad de Homecenter",
+          "engagement": "4.399.869 vistas",
+          "reach": 4399869,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ImzoUm-TUlA",
+          "platform": "YouTube",
+          "author": "Caixun Colombia",
+          "date": "2026-12-01",
+          "description": "Caixun para Navidad",
+          "engagement": "22.996 vistas",
+          "reach": 22996,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Categoría de Navidad",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "calendario-adviento",
+      "name": "Calendario de adviento",
+      "subcategory": "decoración",
+      "signal": "estacional",
+      "why_trending": "Es la búsqueda número 1 que más crece en Mercado Libre Colombia.",
+      "strength": 3,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Primer lugar de mercadolibre.most_growth (3-dic)"
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Calendario de adviento DIY con productos de ferretería y decoración.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas",
+        "source": "Señales de Mercado Libre y autocompletar (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Categoría de Navidad",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "silla-gamer",
+      "name": "Silla gamer",
+      "subcategory": "muebles",
+      "signal": "en crecimiento",
+      "why_trending": "'silla gamer' y 'silla' están entre las que más crecen en Mercado Libre; Homecenter tiene categoría gamer con 4.164 productos.",
+      "strength": 3,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "mercadolibre.most_growth (3-dic) y precios publicados en Falabella/Homecenter"
+      },
+      "price_range": "$249.900 a $369.900 (modelos vistos en Falabella)",
+      "homecenter_availability": "lo vende",
+      "content_idea": "Reseña comparativa de sillas para trabajo y juego.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas",
+        "source": "Señales de Mercado Libre y autocompletar (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat32683350/escritorios-sillas-y-muebles-gamer/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Escritorios, sillas y muebles gamer",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "impermeabilizante-acrilico",
+      "name": "Impermeabilizante acrílico",
+      "subcategory": "construcción",
+      "signal": "estacional",
+      "why_trending": "Búsquedas 'mejor impermeabilizante para terrazas' y compras al alza por lluvias según Homecenter.",
+      "strength": 3,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Variantes 'precio' y 'mejor' en el autocompletar y nota de Homecenter sobre mayor compra"
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Demostración de aplicación en terraza paso a paso.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas",
+        "source": "Señales de Mercado Libre y autocompletar (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat1420025/impermeabilizantes-acrilicos/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Impermeabilizantes acrílicos",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/content/se-incrementa-la-compra-de-productos-impermeabilizantes-por-la-temporada-de-lluvias/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Aumenta la compra de impermeabilizantes",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "mesa-plegable",
+      "name": "Mesa plegable",
+      "subcategory": "muebles",
+      "signal": "en crecimiento",
+      "why_trending": "'mesa plegable' aparece entre las búsquedas que más crecen en Mercado Libre, útil para espacios pequeños y reuniones de fin de año.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "mercadolibre.most_growth (3-dic)"
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Una mesa plegable para cena navideña en apartamento.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas",
+        "source": "Señales de Mercado Libre y autocompletar (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/landing/cat1770069/Muebles-y-Organizacion/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Muebles y organización",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "taladro-atornillador-inalambrico",
+      "name": "Taladro atornillador inalámbrico",
+      "subcategory": "herramientas",
+      "signal": "recomendado",
+      "why_trending": "'mejor taladro atornillador calidad precio' es una búsqueda nueva; 'precio taladro' aparece con varias marcas.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "autocomplete_new y consultas de 'precio' (3-dic)"
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Prueba de taladros por presupuesto.",
+      "platforms": [
+        "Google"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas",
+        "source": "Señales de Mercado Libre y autocompletar (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat8040002/black-friday/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Ofertas Black Friday",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "white_goods": [
+    {
+      "id": "freidoras-de-aire",
+      "name": "Freidoras de aire",
+      "subcategory": "electrodomésticos",
+      "signal": "en crecimiento",
+      "why_trending": "Búsquedas 'mejor freidora de aire 2026', 'precio freidora de aire' y 'freidora de aire d1' (nueva). Homecenter sugiere tamaños por número de personas.",
+      "strength": 4,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "'mejor freidora de aire en colombia' y 'precio freidora' en el autocompletar; ofertas reportadas"
+      },
+      "price_range": "$246.420 en Makro; $319.900 una de 6,5 L en Homecenter",
+      "homecenter_availability": "lo vende",
+      "content_idea": "Guía de tamaño por hogar y recetas de Navidad.",
+      "platforms": [
+        "Google",
+        "Web"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas",
+        "source": "Señales de Mercado Libre y autocompletar (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat10408/freidoras-de-aire-y-air-fryer/",
+          "platform": "Web",
+          "author": "Homecenter",
+          "date": "2026-12-04",
+          "description": "Freidoras de aire",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://diariodelsur.com.co/noticias/freidora-de-aire-el-electrodomestico-que-conquista-los-hogares-colombianos",
+          "platform": "Prensa",
+          "author": "Diario del Sur",
+          "date": "2026-12-04",
+          "description": "La freidora de aire conquista hogares colombianos",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ],
+      "drivers": [
+        "Compra de regalos y Navidad",
+        "Tamaño según hogar",
+        "Ofertas de Black Friday"
+      ]
+    },
+    {
+      "id": "lavadoras-secadoras",
+      "name": "Lavadoras y secadoras",
+      "subcategory": "electrodomésticos",
+      "signal": "en crecimiento",
+      "why_trending": "'lavadora haceb no centrifuga', 'secadora whirlpool no calienta' y 'mejor secadora bomba de calor' son búsquedas nuevas.",
+      "strength": 3,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "autocomplete_new de línea blanca y 'mejor lavadora 2026 colombia'"
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Diagnóstico de fallas y comparativo de lavadora-secadora.",
+      "platforms": [
+        "Google"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas",
+        "source": "Señales de Mercado Libre y autocompletar (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+          "platform": "Web",
+          "author": "Alkosto",
+          "date": "2026-12-04",
+          "description": "Black Days Alkosto electrohogar",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ],
+      "drivers": [
+        "Fallas frecuentes ('no centrifuga', 'no calienta')",
+        "Comparativos de bomba de calor"
+      ]
+    },
+    {
+      "id": "neveras-calidad-precio",
+      "name": "Neveras",
+      "subcategory": "electrodomésticos",
+      "signal": "recomendado",
+      "why_trending": "'mejor nevera calidad precio colombia' y 'mejor nevera 2026' aparecen en Google y YouTube.",
+      "strength": 3,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Autocompletar de 'precio nevera' y 'mejor nevera' (3-dic)"
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Comparativo por capacidad y consumo.",
+      "platforms": [
+        "Google",
+        "YouTube"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas",
+        "source": "Señales de Mercado Libre y autocompletar (3-dic)"
+      },
+      "examples": [
+        {
+          "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+          "platform": "Web",
+          "author": "Alkosto",
+          "date": "2026-12-04",
+          "description": "Black Days Alkosto electrohogar",
+          "engagement": "sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ],
+      "drivers": [
+        "Black Days",
+        "Calidad-precio y capacidad"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Navidad con presupuesto: decora tu sala",
+      "priority": "alta",
+      "format": "Reel",
+      "channels": [
+        "Instagram",
+        "TikTok"
+      ],
+      "hook": "Tu sala navideña por menos de $100.000",
+      "visual_hook": {
+        "category": "Surprise",
+        "idea": "Revelación del árbol encendido al abrir la puerta",
+        "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+      },
+      "description": "Antes y después con luces LED, cortinas y adornos de Homecenter.",
+      "products_to_feature": [
+        "Luces LED navideñas"
+      ],
+      "timing": "Hoy y esta semana",
+      "why": "Campaña navideña con 4,4 M de vistas y luces LED entre lo que más crece",
+      "trend_ids": [
+        "decoracion-navidena-hogar",
+        "navidad-black-friday-compras"
+      ],
+      "product_ids": [
+        "luces-led-navidad",
+        "calendario-adviento"
+      ]
+    },
+    {
+      "title": "Remodela tu baño sin obra",
+      "priority": "media",
+      "format": "TikTok",
+      "channels": [
+        "TikTok",
+        "YouTube"
+      ],
+      "hook": "Baño nuevo sin romper una pared",
+      "description": "Tutorial con láminas PVC y pintura.",
+      "products_to_feature": [],
+      "timing": "Esta semana",
+      "why": "Varias búsquedas 'sin obra' y 'poco dinero' en Google y YouTube",
+      "trend_ids": [
+        "remodelar-sin-obra-bajo-presupuesto"
+      ],
+      "product_ids": []
+    },
+    {
+      "title": "Freidora de aire: qué tamaño elegir",
+      "priority": "alta",
+      "format": "carrusel",
+      "channels": [
+        "Instagram"
+      ],
+      "hook": "¿2, 4 o 6 litros? Elige según tu hogar",
+      "description": "Guía visual por tamaño y recetas navideñas.",
+      "products_to_feature": [
+        "Freidoras de aire"
+      ],
+      "timing": "Antes de la prima",
+      "why": "Búsquedas de 'mejor freidora de aire 2026' y 'precio'",
+      "trend_ids": [
+        "navidad-black-friday-compras"
+      ],
+      "product_ids": [
+        "freidoras-de-aire"
+      ]
+    },
+    {
+      "title": "Impermeabiliza tu terraza antes del aguacero",
+      "priority": "media",
+      "format": "Reel",
+      "channels": [
+        "Instagram",
+        "Facebook"
+      ],
+      "hook": "Goteras en diciembre: cómo evitarlas",
+      "visual_hook": {
+        "category": "Water / Splash",
+        "idea": "Salpicadura de agua sobre superficie tratada vs sin tratar",
+        "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+      },
+      "description": "Demostración de aplicación de impermeabilizante acrílico.",
+      "products_to_feature": [
+        "Impermeabilizante acrílico"
+      ],
+      "timing": "Esta semana",
+      "why": "Variantes de búsqueda y alza de compras por lluvias",
+      "trend_ids": [
+        "impermeabilizar-temporada-lluvias"
+      ],
+      "product_ids": [
+        "impermeabilizante-acrilico"
+      ]
+    },
+    {
+      "title": "Regalos para el hogar: silla gamer y escritorio",
+      "priority": "baja",
+      "format": "UGC con creador",
+      "channels": [
+        "TikTok"
+      ],
+      "hook": "El regalo que sí van a usar",
+      "description": "Reseña de silla gamer y escritorio para espacios pequeños.",
+      "products_to_feature": [
+        "Silla gamer"
+      ],
+      "timing": "Antes del 15 de diciembre",
+      "why": "Silla gamer entre lo que más crece en Mercado Libre",
+      "trend_ids": [
+        "muebles-closet-escritorio-gamer"
+      ],
+      "product_ids": [
+        "silla-gamer"
+      ]
+    }
+  ],
+  "methodology": "No existía data/raw/2026-12-04 al momento de la ejecución, así que se usó signals.json del 3-dic-2026 (Google Trends, X, YouTube, Mercado Libre, autocompletar), con menos de 24 horas de antigüedad. No hubo chrome.json: la recolección en Chrome del 2-dic no estaba conectada y no hay publicaciones de TikTok, Instagram ni Facebook; las búsquedas site: en la web tampoco devolvieron publicaciones. Las menciones, autores y alcance son de la muestra de YouTube que se vio (basis muestra); donde no hubo publicaciones quedan en null. Los ejemplos web son páginas de catálogo, guías o prensa, sin métricas. Precios son los publicados por cada tienda en su página y pueden cambiar."
+}
