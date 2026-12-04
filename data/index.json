@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-04",
+   "headline": "Navidad y cierre del Black Friday dominan la conversación del hogar; la campaña de Homecenter supera 4,3 M de vistas en YouTube.",
+   "counts": {
+    "national_trends": 6,
+    "homecenter_trends": 5,
+    "products": 6,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-02",
    "headline": "Navidad y cierre de Black Days dominan la conversación del hogar: Homecenter puede capitalizar decoración navideña y comparativos de electrohogar con precio real.",
    "counts": {
