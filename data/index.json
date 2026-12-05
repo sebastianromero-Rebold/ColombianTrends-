@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-05",
+   "headline": "La Navidad domina el hogar mientras reforma tributaria y fútbol lideran X; pasa de Black Days a ofertas navideñas",
+   "counts": {
+    "national_trends": 5,
+    "homecenter_trends": 6,
+    "products": 4,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-04",
    "headline": "Navidad y cierre del Black Friday dominan la conversación del hogar; la campaña de Homecenter supera 4,3 M de vistas en YouTube.",
    "counts": {
