@@ -1,0 +1,1239 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T07:40:00-05:00",
+ "headline": "La Navidad domina el hogar mientras reforma tributaria y fútbol lideran X; pasa de Black Days a ofertas navideñas",
+ "summary": [
+  "Navidad: el video de Homecenter lleva 4,57 M de vistas en 6 días.",
+  "Política en el top de X: evitar.",
+  "Black Days terminó el 4 de diciembre.",
+  "Búsquedas nuevas de neveras, secadoras, taladros y closets."
+ ],
+ "national_trends": [
+  {
+   "id": "reforma-tributaria-soat",
+   "title": "Reforma tributaria, #LeyDeRescate y SOAT",
+   "topic": "política",
+   "description": "SOAT fue el número 1 en tendencias de X Colombia durante las 6 horas medidas, junto con #LeyDeRescate y #ReformaTributaria. El debate gira en torno al alcance de la reforma (IVA, renta, SOAT, remesas) y a la promesa de un SOAT de $50.000 para motociclistas.",
+   "why_now": "Discusión en el Congreso y advertencias de gremios como Asocajas sobre empleos.",
+   "brand_angle": "Tema político sensible: no conviene que Homecenter lo toque; solo monitorear el efecto en el bolsillo del consumidor.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 5,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [
+    "#LeyDeRescate",
+    "#ReformaTributaria"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 25538,
+    "basis": "muestra",
+    "search_volume": "500+ (Google Trends: «gobierno de abelardo de la espriella»)",
+    "visible_engagement": "SOAT n.º 1 en X durante 6 de 6 horas; videos de Blu Radio con 24.613 vistas",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=W4GZp_dx6ds",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": "2026-12-03",
+     "description": "Blu Radio: cómo suben renta, IVA, SOAT y remesas con la reforma",
+     "engagement": "24.613 vistas",
+     "reach": 24613,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0FfgdJHtFkI",
+     "platform": "YouTube",
+     "author": "InfoNación",
+     "date": "2026-12-04",
+     "description": "InfoNación: promesa de SOAT de $50.000 para motociclistas",
+     "engagement": "734 vistas",
+     "reach": 734,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=dHigdN7OMw8",
+     "platform": "YouTube",
+     "author": "Biter Senador",
+     "date": "2026-12-03",
+     "description": "Senador denuncia que quieren eliminar el descuento del SOAT",
+     "engagement": "191 vistas",
+     "reach": 191,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://diariodelcauca.com.co/noticias/asocajas-advierte-que-reforma-tributaria-provocaria-despido-de-mas-de-17-000-trabajadores",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-04",
+     "description": "Asocajas advierte sobre despidos por la reforma tributaria",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "morelos-rodallega-polemica",
+   "title": "Polémica Morelos–Rodallega en el fútbol colombiano",
+   "topic": "deportes",
+   "description": "Morelos y Rodallega estuvieron 6 de 6 horas en el top de X Colombia tras un cruce en el partido de Nacional; hay decenas de videos de análisis y reacciones.",
+   "why_now": "Partido de esta semana, expulsión de Mosquera y Marmolejo, y debate sobre el fair play.",
+   "brand_angle": "Humor y fútbol funcionan, pero la polémica es de personas: evitar tomar partido.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "precaución",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 5,
+    "authors": 5,
+    "potential_reach": 245191,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos con 101.618 y 50.926 vistas",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=7iA05o1lGew",
+     "platform": "YouTube",
+     "author": "Jugada Deportiva",
+     "date": "2026-12-03",
+     "description": "James, pelea de Morelos y Rodallega explicada",
+     "engagement": "101.618 vistas",
+     "reach": 101618,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WNFnY7jiJFY",
+     "platform": "YouTube",
+     "author": "Blu Radio y Gol Caracol",
+     "date": "2026-12-03",
+     "description": "Polémica jugada de Alfredo Morelos en el partido de Nacional",
+     "engagement": "45.535 vistas",
+     "reach": 45535,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3LSlOwZ4M8E",
+     "platform": "YouTube",
+     "author": "Win Sports",
+     "date": "2026-12-03",
+     "description": "Gol de Alfredo Morelos",
+     "engagement": "50.926 vistas",
+     "reach": 50926,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=rt_NDmDgC4A",
+     "platform": "YouTube",
+     "author": "CAMILO MD",
+     "date": "2026-12-04",
+     "description": "Morelos, el más odiado del FPC; Rodallega de arquero",
+     "engagement": "26.782 vistas",
+     "reach": 26782,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nJxDyHOEn38",
+     "platform": "YouTube",
+     "author": "Alerta",
+     "date": "2026-12-03",
+     "description": "La garrotera entre Rodallega y Morelos",
+     "engagement": "20.330 vistas",
+     "reach": 20330,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "icbf-debate-congreso",
+   "title": "Debate de control político al ICBF",
+   "topic": "política",
+   "description": "ICBF, Carrascal y Congreso aparecen en el top de X; el debate con la directora del ICBF se suspendió por una intromisión de manifestantes.",
+   "why_now": "Sesión de control político del 2 de diciembre y sus incidentes.",
+   "brand_angle": "Política y niñez: no usar en comunicación de marca.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 3,
+    "potential_reach": 454643,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de El Control con 222.426 vistas",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=Ysy_xenFXp8",
+     "platform": "YouTube",
+     "author": "El Control con María Andrea Nieto",
+     "date": "2026-12-03",
+     "description": "Debate en Cámara: Mafe Carrascal sin uso de la palabra",
+     "engagement": "222.426 vistas",
+     "reach": 222426,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SBUuPg-mxEg",
+     "platform": "YouTube",
+     "author": "El Control con María Andrea Nieto",
+     "date": "2026-12-04",
+     "description": "Pelea de Carrascal con Carolina Restrepo",
+     "engagement": "153.165 vistas",
+     "reach": 153165,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DGyg67P-yS8",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": "2026-12-03",
+     "description": "Blu Radio: manifestantes suspenden debate del ICBF en el Congreso",
+     "engagement": "55.456 vistas",
+     "reach": 55456,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=PQQMBnmIn7o",
+     "platform": "YouTube",
+     "author": "Comisión Séptima - Cámara de Representantes",
+     "date": "2026-12-02",
+     "description": "Control político al ICBF, MinSalud y MinEducación (Comisión Séptima)",
+     "engagement": "23.596 vistas",
+     "reach": 23596,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "navidad-alumbrados-colombia",
+   "title": "Navidad 2026: alumbrados, decoración y compras",
+   "topic": "estilo de vida",
+   "description": "Contenido navideño en Colombia: alumbrados de Bogotá y Medellín, tours de decoración, vlogmas y comparativos de precios en almacenes. El video navideño de Homecenter lleva 4,5 M de vistas en 6 días.",
+   "why_now": "Arranca diciembre y las familias terminan la decoración antes de las novenas.",
+   "brand_angle": "Territorio natural para Homecenter: decoración, iluminación y armado del árbol.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [
+    "#Navidad",
+    "#Vlogmas"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 5,
+    "potential_reach": 4664290,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de Homecenter con 4.574.154 vistas",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=sOudvNHaHxY",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-11-28",
+     "description": "Video navideño de Homecenter Colombia",
+     "engagement": "4.574.154 vistas",
+     "reach": 4574154,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ImzoUm-TUlA",
+     "platform": "YouTube",
+     "author": "Caixun Colombia",
+     "date": "2026-12-01",
+     "description": "Caixun para Navidad: luces y decoración",
+     "engagement": "54.669 vistas",
+     "reach": 54669,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8A9wko8BLmk",
+     "platform": "YouTube",
+     "author": "Yo soy Heidi",
+     "date": "2026-12-03",
+     "description": "Vlogmas: mini tour navideño por la casa con compras y decoración",
+     "engagement": "16.686 vistas",
+     "reach": 16686,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Zq9xvCdEpX4",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": "2026-11-28",
+     "description": "Noticias Caracol: alumbrados de Bogotá y Medellín",
+     "engagement": "17.802 vistas",
+     "reach": 17802,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wjIZljpZVmM",
+     "platform": "YouTube",
+     "author": "Los Travelnautas",
+     "date": "2026-12-03",
+     "description": "Precios de Navidad en Alkosto Cali",
+     "engagement": "979 vistas",
+     "reach": 979,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "black-days-cierre-colombia",
+   "title": "Cierre de Black Days y paso a ofertas navideñas",
+   "topic": "comercio",
+   "description": "El Black Days de Alkosto corrió del 19 de noviembre al 4 de diciembre y los descuentos de Homecenter citados por La FM llegaban hasta el 4 de diciembre. Los usuarios comparan si los precios realmente bajaron.",
+   "why_now": "Termina la campaña y comienza la temporada de prima y regalos.",
+   "brand_angle": "Pasar de «oferta» a «regalo/casa lista para Navidad» y comparar precios con transparencia.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "bajando",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [
+    "#BlackFriday"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 1,
+    "potential_reach": 4733,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de 3.754 y 979 vistas",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=qadPLSMurWU",
+     "platform": "YouTube",
+     "author": "Los Travelnautas",
+     "date": "2026-12-01",
+     "description": "Así vivimos el Black Friday en Alkosto Cali: ¿sí bajaron los precios?",
+     "engagement": "3.754 vistas",
+     "reach": 3754,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wjIZljpZVmM",
+     "platform": "YouTube",
+     "author": "Los Travelnautas",
+     "date": "2026-12-03",
+     "description": "Precios de Navidad en Alkosto Cali",
+     "engagement": "979 vistas",
+     "reach": 979,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.lafm.com.co/economia/los-descuentos-imperdibles-que-lanzo-homecenter-hay-productos-con-el-50-de-descuento",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "La FM: descuentos de Homecenter de hasta 51 % hasta el 4 de diciembre",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-hogar",
+   "title": "Decoración navideña del hogar",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "Tours navideños, vlogmas y compras de decoración dominan YouTube Colombia esta semana; «decoración navidad techo» es una búsqueda nueva en Google.",
+   "why_now": "Inicio de diciembre.",
+   "opportunity": "Contenido de ideas por espacio (techo, sala, cocina) con productos de la categoría Navidad.",
+   "strength": 4,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 5,
+    "authors": 5,
+    "potential_reach": 4664290,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de Homecenter con 4,57 M de vistas",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=sOudvNHaHxY",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-11-28",
+     "description": "Video navideño de Homecenter Colombia",
+     "engagement": "4.574.154 vistas",
+     "reach": 4574154,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ImzoUm-TUlA",
+     "platform": "YouTube",
+     "author": "Caixun Colombia",
+     "date": "2026-12-01",
+     "description": "Caixun para Navidad: luces y decoración",
+     "engagement": "54.669 vistas",
+     "reach": 54669,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8A9wko8BLmk",
+     "platform": "YouTube",
+     "author": "Yo soy Heidi",
+     "date": "2026-12-03",
+     "description": "Vlogmas: mini tour navideño por la casa con compras y decoración",
+     "engagement": "16.686 vistas",
+     "reach": 16686,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Zq9xvCdEpX4",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": "2026-11-28",
+     "description": "Noticias Caracol: alumbrados de Bogotá y Medellín",
+     "engagement": "17.802 vistas",
+     "reach": 17802,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wjIZljpZVmM",
+     "platform": "YouTube",
+     "author": "Los Travelnautas",
+     "date": "2026-12-03",
+     "description": "Precios de Navidad en Alkosto Cali",
+     "engagement": "979 vistas",
+     "reach": 979,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "remodelar-cocina-bajo-costo",
+   "title": "Remodelar la cocina con poco presupuesto y sin obra",
+   "subcategory": "remodelación",
+   "conversation_type": "tutorial",
+   "description": "En Google y YouTube se buscan «remodelar cocina a bajo costo», «sin obra», «con IA» y «con PVC»; el flipping de apartamentos también tiene audiencia.",
+   "why_now": "Búsquedas constantes y aparición de «remodelar cocina con IA».",
+   "opportunity": "Serie «cocina nueva por menos de $X» con materiales de Homecenter y simulación con IA.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 757643,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=8qztlsFeWBQ",
+     "platform": "YouTube",
+     "author": "sofi muñoz",
+     "date": "2026-11-27",
+     "description": "House tour de la casa soñada de Sofi Muñoz",
+     "engagement": "754.671 vistas",
+     "reach": 754671,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=jnyrHmdu_mE",
+     "platform": "YouTube",
+     "author": "CF ROJAS",
+     "date": "2026-12-03",
+     "description": "Terraza de $180 millones convertida en 2 apartamentos",
+     "engagement": "2.948 vistas",
+     "reach": 2948,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=rcc5B1-2Zwg",
+     "platform": "YouTube",
+     "author": "Gabriel Obrien",
+     "date": "2026-12-01",
+     "description": "Flipping en Medellín: comprar, remodelar y ganar $53 millones",
+     "engagement": "24 vistas",
+     "reach": 24,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/content/cocinas-antes-y-despues/",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Página de cocinas antes y después de Homecenter (no es red social)",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "remodelar-bano-sin-obra",
+   "title": "Remodelar el baño sin obra (PVC, papel tapiz, pintura)",
+   "subcategory": "remodelación",
+   "conversation_type": "tutorial",
+   "description": "Autocompletar de Google y YouTube: «remodelar baño sin obra», «con láminas de PVC», «con papel tapiz», «con microcemento» y «remodelar baño sodimac».",
+   "why_now": "Búsquedas recurrentes en ambas plataformas.",
+   "opportunity": "Tutorial de baño en un fin de semana con láminas PVC y microcemento, comparando costo.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas hoy; señal de búsqueda",
+    "source": "Autocompletar de Google y YouTube (señales 4 dic.) y páginas de Homecenter"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/content/remodela-tus-espacios/?cid=cat90231vtn",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Página «Remodela tus espacios» de Homecenter",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/centro-de-proyectos/?cid=cat740087ftg",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Centro de Proyectos de Homecenter: diseño y 3D",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "closets-y-escritorios-homecenter",
+   "title": "Closets y escritorios (búsquedas «homecenter»)",
+   "subcategory": "muebles",
+   "conversation_type": "producto",
+   "description": "«closet homecenter», «closets modernos», «closet de plástico» y «escritorio homecenter» son búsquedas nuevas en autocompletar.",
+   "why_now": "Búsquedas nuevas hoy respecto de ayer.",
+   "opportunity": "Guía comparativa de closets por tamaño y presupuesto y armado incluido.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 27979,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Señal emergente en autocompletar_new",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=SP5539GaLrI",
+     "platform": "YouTube",
+     "author": "Cocina de Addy",
+     "date": "2026-11-28",
+     "description": "Taller de Deco Cocina de Addy",
+     "engagement": "27.979 vistas",
+     "reach": 27979,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat8340006/muebles-hot-sale/",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Categoría de muebles Hot Sale de Homecenter",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "herramientas-calidad-precio",
+   "title": "Taladros a batería y pulidoras: «mejor calidad precio»",
+   "subcategory": "herramientas",
+   "conversation_type": "recomendación",
+   "description": "Búsquedas nuevas: «mejor taladro a batería» y «mejor pulidora calidad precio».",
+   "why_now": "Regalos de fin de año para el «hazlo tú mismo».",
+   "opportunity": "Comparativo en video de 3 taladros por rango de precio.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Señal emergente en autocompletar_new",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat8240084/herramientas-temporada-de-casa/",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Categoría de herramientas de temporada de Homecenter",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "jardin-plantas-interior",
+   "title": "Jardines y plantas de interior (seguras para gatos)",
+   "subcategory": "jardinería",
+   "conversation_type": "idea",
+   "description": "Videos de jardines colombianos y plantas de colección; búsqueda nueva «plantas de interior no tóxicas para gatos».",
+   "why_now": "Contenido constante de jardín; vivero como regalo navideño.",
+   "opportunity": "Guía de plantas pet-friendly con las del vivero de Homecenter.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 31195,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=vf9_f7gnjMM",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": "2026-11-28",
+     "description": "Esta abuelita dice que su jardín no es bonito",
+     "engagement": "15.939 vistas",
+     "reach": 15939,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CcD07BtbnGI",
+     "platform": "YouTube",
+     "author": "SilviaGT",
+     "date": "2026-11-29",
+     "description": "El jardín de SilviaGT",
+     "engagement": "5.403 vistas",
+     "reach": 5403,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UVuC8i8Cr0k",
+     "platform": "YouTube",
+     "author": "Planta y Sana Vivero",
+     "date": "2026-11-29",
+     "description": "Monstera Thai Constellation",
+     "engagement": "3.025 vistas",
+     "reach": 3025,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WHxluEeYeLA",
+     "platform": "YouTube",
+     "author": "EcoFlora Documentales",
+     "date": "2026-11-28",
+     "description": "Plantas de Colombia: las más hermosas",
+     "engagement": "6.828 vistas",
+     "reach": 6828,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "arbol-de-navidad",
+   "name": "Árbol de Navidad",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Comparativos de precio y decoración en video.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Categoría Navidad de Homecenter y comparativos de precio por tiktoker citados por El Tiempo."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Comparativo de tamaños y armado del árbol.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 4574154,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.eltiempo.com/cultura/gente/donde-es-mas-barato-comprar-un-arbolito-de-navidad-tiktoker-hizo-la-comparacion-828028",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "El Tiempo: tiktoker compara dónde es más barato el arbolito de Navidad",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/k/arbol-de-navidad-elegante",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Búsqueda de árboles de Navidad en Homecenter",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=sOudvNHaHxY",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-11-28",
+     "description": "Video navideño de Homecenter",
+     "engagement": "4.574.154 vistas",
+     "reach": 4574154,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "luces-led-navidad",
+   "name": "Luces LED",
+   "subcategory": "decoración",
+   "signal": "en crecimiento",
+   "why_trending": "«luces led» está entre las búsquedas que más crecen en Mercado Libre Colombia.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "«luces led» en most_growth de Mercado Libre (4 dic.)."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Prueba de luces en techo y balcón.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 57950,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=ImzoUm-TUlA",
+     "platform": "YouTube",
+     "author": "Caixun Colombia",
+     "date": "2026-12-01",
+     "description": "Caixun para Navidad",
+     "engagement": "54.669 vistas",
+     "reach": 54669,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VmMWYl_72MI",
+     "platform": "YouTube",
+     "author": "Te lo recomiendo",
+     "date": "2026-11-30",
+     "description": "Nuevos productos Dollarcity Navidad 2026",
+     "engagement": "3.281 vistas",
+     "reach": 3281,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Categoría Navidad de Homecenter",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "freidora-de-aire",
+   "name": "Freidora de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "«freidora de aire universal» es búsqueda nueva en Google.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "«freidora de aire universal» en autocomplete_new; comparativos de precio entre tiendas."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Receta navideña en freidora.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 2,
+    "potential_reach": 92161,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=izkVnkIRuOg",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": "2026-11-27",
+     "description": "Lo que arrasa en Ara: proyector, Smart TV, electrodomésticos",
+     "engagement": "86.749 vistas",
+     "reach": 86749,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MfZJUw0VX-o",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": "2026-12-04",
+     "description": "Lo nuevo en electrodomésticos y cocina",
+     "engagement": "5.405 vistas",
+     "reach": 5405,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nHLwtGMMzIc",
+     "platform": "YouTube",
+     "author": "Cuadrado Tech",
+     "date": "2026-11-30",
+     "description": "Ninja Air Fryer Pro: ¿más barata en Amazon o Mercado Libre?",
+     "engagement": "7 vistas",
+     "reach": 7,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "taladro-a-bateria",
+   "name": "Taladro a batería",
+   "subcategory": "herramientas",
+   "signal": "en crecimiento",
+   "why_trending": "«mejor taladro a batería» es búsqueda nueva.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "«mejor taladro a bateria» en autocomplete_new."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Comparativo de 3 taladros.",
+   "platforms": [
+    "Google"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat8240084/herramientas-temporada-de-casa/",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Herramientas de temporada en Homecenter",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "neveras-precio-haceb-samsung",
+   "name": "Neveras (Haceb, Samsung)",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Búsquedas de precio de neveras.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "«precio nevera samsung» y «precio neveras haceb» en autocomplete_new."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Guía de neveras por consumo.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 15219,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=hALkGhKKb7I",
+     "platform": "YouTube",
+     "author": "MiColombia",
+     "date": "2026-12-04",
+     "description": "Haceb: del taller de Medellín a las cocinas de Colombia",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZYHplG00Aps",
+     "platform": "YouTube",
+     "author": "Dinero En Tinta",
+     "date": "2026-12-02",
+     "description": "Qué pasa con tu refrigerador viejo",
+     "engagement": "8.369 vistas",
+     "reach": 8369,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yyWI7uL7xB4",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": "2026-12-02",
+     "description": "Fantasma de apagón: ahorrar energía",
+     "engagement": "6.850 vistas",
+     "reach": 6850,
+     "reach_basis": "vistas"
+    }
+   ],
+   "drivers": [
+    "Ahorro de energía ante el temor a un apagón",
+    "Comparación de precios de marcas"
+   ]
+  },
+  {
+   "id": "lavadoras-y-secadoras",
+   "name": "Lavadoras y secadoras",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "«mejor secadora 2026», «precio secadora samsung» y «lavadora mabe» en autocompletar.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Tres búsquedas de secadora y una de lavadora en autocomplete_new."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Lavadora vs secadora para apartamentos.",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 278,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=PU0yeln0jYU",
+     "platform": "YouTube",
+     "author": "Ailed Recetas y Detalles",
+     "date": "2026-11-28",
+     "description": "Lavadora LG 23 kg WiFi unboxing",
+     "engagement": "278 vistas",
+     "reach": 278,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Alkosto Black Days: empotre y estufas",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ],
+   "drivers": [
+    "Búsquedas «mejor secadora 2026»",
+    "Apartamentos pequeños"
+   ]
+  },
+  {
+   "id": "estufas-haceb",
+   "name": "Estufas a gas de 4 puestos",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "«estufa haceb 4 puestos» es búsqueda nueva.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "«estufa haceb 4 puestos» en autocomplete_new."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Guía de estufas para fiestas.",
+   "platforms": [
+    "Google"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 4 dic. 2026 (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=eGGRu1UUAm8",
+     "platform": "YouTube",
+     "author": "MiColombia",
+     "date": "2026-12-04",
+     "description": "Alkosto: el almacén que llevó los electrodomésticos a las casas",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.alkosto.com/especiales/blackdays/electrohogar/empotre-y-estufas",
+     "platform": "Prensa",
+     "author": null,
+     "date": "2026-12-05",
+     "description": "Alkosto: empotre y estufas",
+     "engagement": "",
+     "reach": null,
+     "reach_basis": null
+    }
+   ],
+   "drivers": [
+    "Cocina para las fiestas",
+    "Remodelación de cocina"
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Tour navideño en 3 espacios",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Tu casa lista para Navidad en 30 segundos",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Transición de apertura",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Antes y después de sala, comedor y techo.",
+   "products_to_feature": [
+    "Árbol de Navidad",
+    "Luces LED"
+   ],
+   "timing": "Hoy y el fin de semana",
+   "why": "Navidad lidera los videos del hogar.",
+   "trend_ids": [
+    "decoracion-navidena-hogar",
+    "navidad-alumbrados-colombia"
+   ],
+   "product_ids": [
+    "arbol-de-navidad",
+    "luces-led-navidad"
+   ]
+  },
+  {
+   "title": "Árbol: comparativo de precios",
+   "priority": "alta",
+   "format": "TikTok",
+   "channels": [
+    "TikTok"
+   ],
+   "hook": "¿Cuál árbol rinde más?",
+   "visual_hook": {
+    "category": "Reaction",
+    "idea": "Transición de apertura",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Cuatro árboles por tamaño.",
+   "products_to_feature": [
+    "Árbol de Navidad"
+   ],
+   "timing": "Esta semana",
+   "why": "Comparativos de precios funcionan.",
+   "trend_ids": [
+    "decoracion-navidena-hogar"
+   ],
+   "product_ids": [
+    "arbol-de-navidad"
+   ]
+  },
+  {
+   "title": "Cocina nueva sin obra",
+   "priority": "media",
+   "format": "UGC con creador",
+   "channels": [
+    "YouTube",
+    "Instagram"
+   ],
+   "hook": "Renové la cocina sin romper una pared",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Transición de apertura",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Tutorial con presupuesto.",
+   "products_to_feature": [
+    "Cocina"
+   ],
+   "timing": "Antes del 15 dic.",
+   "why": "Búsquedas de cocina sin obra.",
+   "trend_ids": [
+    "remodelar-cocina-bajo-costo"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "Neveras: guía de consumo",
+   "priority": "media",
+   "format": "blog/SEO",
+   "channels": [
+    "blog"
+   ],
+   "hook": "Cómo escoger nevera sin disparar la factura",
+   "visual_hook": {
+    "category": "Funny",
+    "idea": "Transición de apertura",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Guía por tamaño y consumo.",
+   "products_to_feature": [
+    "Neveras"
+   ],
+   "timing": "Esta semana",
+   "why": "Ahorro de energía y precio de neveras.",
+   "trend_ids": [],
+   "product_ids": [
+    "neveras-precio-haceb-samsung"
+   ]
+  },
+  {
+   "title": "Freidora y Navidad",
+   "priority": "baja",
+   "format": "TikTok",
+   "channels": [
+    "TikTok"
+   ],
+   "hook": "La cena en 15 minutos",
+   "visual_hook": {
+    "category": "Food",
+    "idea": "Transición de apertura",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Recetas navideñas.",
+   "products_to_feature": [
+    "Freidora de aire"
+   ],
+   "timing": "Semana de novenas",
+   "why": "Freidora en crecimiento.",
+   "trend_ids": [],
+   "product_ids": [
+    "freidora-de-aire"
+   ]
+  }
+ ],
+ "methodology": "No existía data/raw/2026-12-05 (ni signals ni chrome) al momento de la corrida. Se usaron las señales del 4 de diciembre de 2026 (YouTube, X, Mercado Libre, autocompletar) y 4 búsquedas web, que no devolvieron publicaciones de TikTok, Instagram ni Facebook. Los ejemplos son casi todos de YouTube; las cifras son una muestra de ayer, no del universo. Productos y línea blanca tienen pocos ejemplos."
+}
