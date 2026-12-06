@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-06",
+   "headline": "Navidad domina el hogar; ICBF y SOAT lideran la agenda; sin señales frescas hoy",
+   "counts": {
+    "national_trends": 8,
+    "homecenter_trends": 5,
+    "products": 4,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-05",
    "headline": "La Navidad domina el hogar mientras reforma tributaria y fútbol lideran X; pasa de Black Days a ofertas navideñas",
    "counts": {
