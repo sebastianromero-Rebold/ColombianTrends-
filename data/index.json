@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-07",
+   "headline": "Hoy es noche de velitas: decoración navideña lidera el hogar y la reducción de voltaje abre el tema de ahorro de energía",
+   "counts": {
+    "national_trends": 6,
+    "homecenter_trends": 5,
+    "products": 7,
+    "white_goods": 3,
+    "recommendations": 6
+   }
+  },
+  {
    "date": "2026-12-06",
    "headline": "Navidad domina el hogar; ICBF y SOAT lideran la agenda; sin señales frescas hoy",
    "counts": {
