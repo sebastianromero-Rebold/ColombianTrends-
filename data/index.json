@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-08",
+   "headline": "Ahorro de energía por El Niño y Navidad con presupuesto marcan el día; sin señales de redes hoy",
+   "counts": {
+    "national_trends": 3,
+    "homecenter_trends": 3,
+    "products": 3,
+    "white_goods": 1,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-07",
    "headline": "Hoy es noche de velitas: decoración navideña lidera el hogar y la reducción de voltaje abre el tema de ahorro de energía",
    "counts": {
