@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:30:00-05:00",
+  "headline": "Sin señales de redes hoy: El Niño, salario mínimo (propuestas el 10 de dic.) y Navidad con paleta blanco/plateado/cobre y LED marcan el día",
+  "summary": [
+    "Salario mínimo 2027: gremios hablan de 7 % a 9,5 % y la CUT propone 38,5 %; propuestas formales el 10 de diciembre (precaución de marca: no usar para Homecenter).",
+    "El Niño sigue en la agenda: Ideam alerta meses críticos de sequía; ángulo de eficiencia energética (LED, neveras, aires).",
+    "Homecenter Navidad: tendencia en blanco, plateado, cobre, champaña y azul, árboles nevados y luces LED de bajo consumo (sitio de Homecenter).",
+    "Reporte reducido: hoy no existen signals.json ni chrome.json; sin publicaciones de TikTok, Instagram o Facebook verificadas."
+  ],
+  "national_trends": [
+    {
+      "id": "ahorro-energia-el-nino",
+      "title": "Ahorro de energía y El Niño",
+      "topic": "economía",
+      "description": "El Ministerio de Minas anunció una reducción preventiva de tensión en las redes para bajar el consumo. Los embalses están en 73,73 % y diciembre y enero serían los meses más críticos. El Gobierno aclara que no es racionamiento.",
+      "why_now": "Medida oficial del 3 de diciembre y advertencia de XM de estrés en el sistema hasta abril de 2027.",
+      "brand_angle": "Contenido útil sobre consumo eficiente en el hogar (neveras, iluminación LED), sin alarmismo.",
+      "homecenter_fit": "alto",
+      "brand_safety": "precaución",
+      "strength": 4,
+      "momentum": "subiendo",
+      "platforms": [
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo cobertura de prensa; no se vieron publicaciones de redes",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://minenergia.gov.co/es/sala-de-prensa/noticias-index/sin-cortes-ni-desconexiones-el-sistema-electrico-entra-en-modo-ahorro-para-cuidar-la-energia-frente-a-el-nino/",
+          "platform": "Prensa",
+          "author": "MinEnergía",
+          "date": "2026-12-08",
+          "description": "MinEnergía: el sistema eléctrico entra en modo ahorro por El Niño, sin cortes",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.portafolio.co/energia/energia-colombia-entra-a-lo-mas-critico-de-el-nino-con-embalses-sin-cumplir-meta-y-alto-riesgo-de-apagon-en-507291",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": "2026-12-08",
+          "description": "Portafolio: Colombia entra a lo más crítico de El Niño con embalses sin cumplir meta",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "salario-minimo-2027",
+      "title": "Negociación del salario mínimo 2027",
+      "topic": "economía",
+      "description": "Empresarios plantean aumentos de un dígito y las centrales obreras piden mucho más. Las propuestas se conocerían el 10 de diciembre y el Gobierno busca acuerdo a mitad de mes.",
+      "why_now": "Las propuestas formales de empleadores y centrales se presentan el 10 de diciembre; gremios hablan de 7 % a 9,5 % y la CUT propone 38,5 %.",
+      "brand_angle": "Conversación sobre poder adquisitivo: oportunidad para mensajes de precio y cuotas, con tono neutral.",
+      "homecenter_fit": "medio",
+      "brand_safety": "precaución",
+      "strength": 3,
+      "momentum": "subiendo",
+      "platforms": [
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo cobertura de prensa; no se vieron publicaciones de redes",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://www.noticiasrcn.com/economia/empresarios-y-centrales-obreras-proponen-salario-minimo-2027-1087351",
+          "platform": "Prensa",
+          "author": "Noticias RCN",
+          "date": "2026-12-08",
+          "description": "RCN: Acopi y CUT presentan consideraciones para negociar el mínimo 2027",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-el-gobierno-apunta-a-cerrar-acuerdo-a-mitad-de-diciembre-507288",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": "2026-12-08",
+          "description": "Portafolio: el Gobierno apunta a cerrar acuerdo a mitad de diciembre",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "navidad-presupuesto-ofertas",
+      "title": "Navidad con presupuesto: decoración desde $10.000",
+      "topic": "comercio",
+      "description": "Un tiktoker conocido por compartir descuentos mostró decoración navideña desde $10.000 en D1 y comparó dónde es más barato comprar un arbolito.",
+      "why_now": "Temporada navideña en su recta final y búsqueda de precio.",
+      "brand_angle": "Comparativos de precio y kits económicos de decoración.",
+      "homecenter_fit": "alto",
+      "brand_safety": "segura",
+      "strength": 3,
+      "momentum": "estable",
+      "platforms": [
+        "TikTok",
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo cobertura de prensa; no se vieron publicaciones de redes",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://www.eltiempo.com/cultura/gente/buscando-decoracion-para-navidad-ofertas-desde-10-000-en-el-d1-828035",
+          "platform": "Prensa",
+          "author": "El Tiempo",
+          "date": "2026-12-01",
+          "description": "El Tiempo: decoración navideña desde $10.000 en D1 (video de TikTok citado)",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.eltiempo.com/cultura/gente/donde-es-mas-barato-comprar-un-arbolito-de-navidad-tiktoker-hizo-la-comparacion-828028",
+          "platform": "Prensa",
+          "author": "El Tiempo",
+          "date": "2026-12-01",
+          "description": "El Tiempo: tiktoker compara dónde comprar más barato un árbol de Navidad",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "homecenter_trends": [
+    {
+      "id": "decoracion-navidena-hogar",
+      "title": "Decoración navideña del hogar",
+      "subcategory": "decoración",
+      "conversation_type": "idea",
+      "description": "Homecenter destaca como tendencia las combinaciones blanco, plateado, cobre, champaña y azul además del rojo, verde y dorado.",
+      "why_now": "Faltan pocos días para Navidad.",
+      "opportunity": "Guías de montaje rápido y precios por ambiente.",
+      "strength": 3,
+      "momentum": "estable",
+      "platforms": [
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo página de categoría y prensa",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?currentpage=1",
+          "platform": "Prensa",
+          "author": "Homecenter",
+          "date": "2026-12-08",
+          "description": "Categoría Navidad de Homecenter con tendencias de color",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.publimetro.co/entretenimiento/2025/11/27/cual-es-la-forma-correcta-de-poner-las-luces-en-el-arbol-navidad/",
+          "platform": "Prensa",
+          "author": "Publimetro",
+          "date": "2025-11-27",
+          "description": "Publimetro: cómo poner bien las luces del árbol (menciona videos de TikTok)",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "navidad-inteligente-ahorro",
+      "title": "Luces LED y ahorro en Navidad",
+      "subcategory": "mejoramiento del hogar",
+      "conversation_type": "recomendación",
+      "description": "Medios piden moderar el consumo en diciembre por El Niño, incluidas las luces navideñas.",
+      "why_now": "Reducción de tensión y advertencias de XM.",
+      "opportunity": "Mostrar luces LED y programadores de bajo consumo.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "platforms": [
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo prensa",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://minenergia.gov.co/es/sala-de-prensa/noticias-index/sin-cortes-ni-desconexiones-el-sistema-electrico-entra-en-modo-ahorro-para-cuidar-la-energia-frente-a-el-nino/",
+          "platform": "Prensa",
+          "author": "MinEnergía",
+          "date": "2026-12-08",
+          "description": "MinEnergía: modo ahorro frente a El Niño",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.portafolio.co/energia/energia-colombia-entra-a-lo-mas-critico-de-el-nino-con-embalses-sin-cumplir-meta-y-alto-riesgo-de-apagon-en-507291",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": "2026-12-08",
+          "description": "Portafolio: riesgo de apagón y embalses",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "descuentos-homecenter",
+      "title": "Descuentos de Homecenter en conversación",
+      "subcategory": "mejoramiento del hogar",
+      "conversation_type": "experiencia de compra",
+      "description": "La prensa cubrió descuentos de hasta 50 % en Homecenter y sus páginas muestran campañas de Black Days y Hot Sale de muebles.",
+      "why_now": "Cierre de campañas de fin de año.",
+      "opportunity": "Recordar vigencias y servicios (armado hasta el 31/12).",
+      "strength": 2,
+      "momentum": "bajando",
+      "platforms": [
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo prensa y sitio de marca",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://www.lafm.com.co/economia/los-descuentos-imperdibles-que-lanzo-homecenter-hay-productos-con-el-50-de-descuento",
+          "platform": "Prensa",
+          "author": "La FM",
+          "date": "2026-12-01",
+          "description": "La FM: descuentos de hasta 50 % en Homecenter",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?currentpage=1",
+          "platform": "Prensa",
+          "author": "Homecenter",
+          "date": "2026-12-08",
+          "description": "Categoría Navidad de Homecenter",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "arbol-de-navidad",
+      "name": "Árbol de Navidad",
+      "subcategory": "decoración",
+      "signal": "estacional",
+      "why_trending": "Comparativos de precio y servicio de armado en Homecenter hasta 31/12.",
+      "strength": 3,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "El Tiempo cubrió un comparativo de dónde es más barato comprarlo; Homecenter ofrece armado con vigencia al 31/12/2026."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Montaje exprés de árbol en 60 segundos.",
+      "platforms": [
+        "Prensa"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo prensa",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://www.eltiempo.com/cultura/gente/donde-es-mas-barato-comprar-un-arbolito-de-navidad-tiktoker-hizo-la-comparacion-828028",
+          "platform": "Prensa",
+          "author": "El Tiempo",
+          "date": "2026-12-01",
+          "description": "Comparativo de precio de árbol de Navidad",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?currentpage=1",
+          "platform": "Prensa",
+          "author": "Homecenter",
+          "date": "2026-12-08",
+          "description": "Categoría Navidad Homecenter",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "luces-led-navidad",
+      "name": "Luces LED navideñas",
+      "subcategory": "decoración",
+      "signal": "estacional",
+      "why_trending": "Cómo colgarlas bien y pedido de moderar consumo eléctrico.",
+      "strength": 3,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Cobertura de prensa sobre luces y ahorro de energía; sin datos de búsquedas hoy."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Tutorial de luces + mensaje de ahorro.",
+      "platforms": [
+        "Prensa"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo prensa",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://www.publimetro.co/entretenimiento/2025/11/27/cual-es-la-forma-correcta-de-poner-las-luces-en-el-arbol-navidad/",
+          "platform": "Prensa",
+          "author": "Publimetro",
+          "date": "2025-11-27",
+          "description": "Publimetro: forma correcta de poner luces",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://minenergia.gov.co/es/sala-de-prensa/noticias-index/sin-cortes-ni-desconexiones-el-sistema-electrico-entra-en-modo-ahorro-para-cuidar-la-energia-frente-a-el-nino/",
+          "platform": "Prensa",
+          "author": "MinEnergía",
+          "date": "2026-12-08",
+          "description": "MinEnergía: modo ahorro",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "decoracion-economica-navidad",
+      "name": "Decoración navideña económica",
+      "subcategory": "decoración",
+      "signal": "en crecimiento",
+      "why_trending": "Ofertas desde $10.000 difundidas por un tiktoker.",
+      "strength": 2,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Interés en precio visto en prensa; sin datos de Mercado Libre hoy."
+      },
+      "price_range": "Desde $10.000 COP (D1, según El Tiempo)",
+      "homecenter_availability": "alternativa similar",
+      "content_idea": "Kit de decoración por rangos de precio.",
+      "platforms": [
+        "TikTok",
+        "Prensa"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo prensa",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://www.eltiempo.com/cultura/gente/buscando-decoracion-para-navidad-ofertas-desde-10-000-en-el-d1-828035",
+          "platform": "Prensa",
+          "author": "El Tiempo",
+          "date": "2026-12-01",
+          "description": "Decoración desde $10.000",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.lafm.com.co/economia/los-descuentos-imperdibles-que-lanzo-homecenter-hay-productos-con-el-50-de-descuento",
+          "platform": "Prensa",
+          "author": "La FM",
+          "date": "2026-12-01",
+          "description": "Descuentos Homecenter",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "white_goods": [
+    {
+      "id": "neveras-ahorro-energia",
+      "name": "Neveras de bajo consumo",
+      "subcategory": "electrodomésticos",
+      "signal": "estacional",
+      "why_trending": "Medidas de ahorro por El Niño.",
+      "drivers": [
+        "Ahorro de energía por El Niño"
+      ],
+      "strength": 2,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Contexto de ahorro eléctrico; no hay datos de búsqueda de compra hoy."
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Cómo bajar el consumo de la nevera.",
+      "platforms": [
+        "Prensa"
+      ],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Solo prensa",
+        "source": "Búsquedas web del día (prensa); sin publicaciones de redes vistas"
+      },
+      "examples": [
+        {
+          "url": "https://minenergia.gov.co/es/sala-de-prensa/noticias-index/sin-cortes-ni-desconexiones-el-sistema-electrico-entra-en-modo-ahorro-para-cuidar-la-energia-frente-a-el-nino/",
+          "platform": "Prensa",
+          "author": "MinEnergía",
+          "date": "2026-12-08",
+          "description": "MinEnergía: modo ahorro",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.portafolio.co/energia/energia-colombia-entra-a-lo-mas-critico-de-el-nino-con-embalses-sin-cumplir-meta-y-alto-riesgo-de-apagon-en-507291",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": "2026-12-08",
+          "description": "Portafolio: riesgo de apagón",
+          "engagement": "Sin métricas de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Navidad que no sube la factura",
+      "priority": "alta",
+      "format": "Reel",
+      "channels": [
+        "Instagram",
+        "TikTok"
+      ],
+      "hook": "¿Sabías que tus luces pueden gastar menos?",
+      "description": "Reel corto con luces LED y consejos de consumo eficiente.",
+      "products_to_feature": [],
+      "timing": "Esta semana",
+      "why": "Ahorro por El Niño y temporada.",
+      "trend_ids": [
+        "ahorro-energia-el-nino",
+        "navidad-inteligente-ahorro"
+      ],
+      "product_ids": [
+        "luces-led-navidad"
+      ]
+    },
+    {
+      "title": "Árbol listo en 60 segundos",
+      "priority": "media",
+      "format": "TikTok",
+      "channels": [
+        "TikTok",
+        "Instagram"
+      ],
+      "hook": "De caja a árbol en un minuto",
+      "description": "Montaje con servicio de armado.",
+      "products_to_feature": [],
+      "timing": "Esta semana",
+      "why": "Faltan pocos días para Navidad.",
+      "trend_ids": [
+        "decoracion-navidena-hogar"
+      ],
+      "product_ids": [
+        "arbol-de-navidad"
+      ]
+    },
+    {
+      "title": "Decoración por presupuesto",
+      "priority": "media",
+      "format": "carrusel",
+      "channels": [
+        "Instagram",
+        "Facebook"
+      ],
+      "hook": "Tu Navidad por $50.000, $100.000 y $200.000",
+      "description": "Carrusel con kits por rango de precio.",
+      "products_to_feature": [],
+      "timing": "Hoy y mañana",
+      "why": "Interés en precio visto en prensa.",
+      "trend_ids": [
+        "navidad-presupuesto-ofertas"
+      ],
+      "product_ids": [
+        "decoracion-economica-navidad"
+      ]
+    },
+    {
+      "title": "Nevera eficiente: 3 trucos",
+      "priority": "baja",
+      "format": "Reel",
+      "channels": [
+        "Instagram"
+      ],
+      "hook": "Tu nevera puede gastar menos",
+      "description": "Consejos de uso y mantenimiento; verificar catálogo.",
+      "products_to_feature": [],
+      "timing": "Esta semana",
+      "why": "Medida de ahorro eléctrico.",
+      "trend_ids": [
+        "ahorro-energia-el-nino"
+      ],
+      "product_ids": [
+        "neveras-ahorro-energia"
+      ]
+    },
+    {
+      "title": "Ahorra en la prima",
+      "priority": "baja",
+      "format": "historia",
+      "channels": [
+        "Instagram"
+      ],
+      "hook": "Qué comprar primero con la prima",
+      "description": "Historias con prioridades del hogar, tono neutral.",
+      "products_to_feature": [],
+      "timing": "10-15 dic.",
+      "why": "Negociación del mínimo.",
+      "trend_ids": [
+        "salario-minimo-2027"
+      ],
+      "product_ids": []
+    }
+  ],
+  "methodology": "No existía data/raw/2026-12-09 (ni signals.json ni chrome.json) al momento de la corrida. Se usó solo WebSearch del día (prensa y páginas de Homecenter, Alkosto, Portafolio) y se mantuvieron los ejemplos de prensa ya verificados el 8 de diciembre. No se vieron publicaciones de TikTok, Instagram o Facebook, por lo que mentions, authors y potential_reach van en null y los ejemplos son de prensa. Algunas notas citadas son del 1 de diciembre o anteriores. Fuerza estimada con baja evidencia; conviene repetir la recolección de señales."
+}
