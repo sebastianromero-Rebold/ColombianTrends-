@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-10",
+   "headline": "Final de la Liga BetPlay y casas navideñas dominan el día; para Homecenter: kit de asado, luces LED y remodelaciones sin obra",
+   "counts": {
+    "national_trends": 7,
+    "homecenter_trends": 5,
+    "products": 6,
+    "white_goods": 3,
+    "recommendations": 6
+   }
+  },
+  {
    "date": "2026-12-09",
    "headline": "Sin señales de redes hoy: El Niño, salario mínimo (propuestas el 10 de dic.) y Navidad con paleta blanco/plateado/cobre y LED marcan el día",
    "counts": {
