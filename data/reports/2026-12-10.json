@@ -1,0 +1,1480 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T07:23:00-05:00",
+ "headline": "Final de la Liga BetPlay y casas navideñas dominan el día; para Homecenter: kit de asado, luces LED y remodelaciones sin obra",
+ "summary": [
+  "La final de la Liga BetPlay (Santa Fe) es el mayor generador de vistas de TikTok y YouTube hoy; oportunidad de contenido de sala, TV y parrilla sin tomar partido.",
+  "Navidad: casas y alumbrados virales (Cali, Medellín, Bogotá) con hasta 187 mil vistas; sube \"cortinas navideñas para sala\".",
+  "Remodelación: crecen en autocompletar \"remodelar cocina/baño sin obra\" y \"a bajo costo\"; Tiendas Ara e Ísimo compiten en hogar y electro.",
+  "Pasto (orden público) fue número 1 en X: tema sensible, marcado como evitar.",
+  "Hoy no existió signals.json del día: las tendencias de Google/X/YouTube vienen del 9-dic; las publicaciones de redes, del 10-dic."
+ ],
+ "national_trends": [
+  {
+   "id": "liga-betplay-final-santa-fe",
+   "title": "Liga BetPlay: Santa Fe a la final y eliminación de Millonarios",
+   "topic": "deportes",
+   "description": "Santa Fe confirmó su paso a la final de la Liga BetPlay y Deportivo Cali eliminó a Millonarios con dos goles. Win Sports lidera la conversación en TikTok y YouTube.",
+   "why_now": "Semifinales de la liga resueltas esta semana; Millonarios, Cali, Gamero y Gallo aparecían en el top de X (9-dic).",
+   "brand_angle": "Contenido de \"plan de partido\" para la final: asados, sala lista para ver el partido, TV y sonido. Evitar burlas a equipos o hinchadas.",
+   "homecenter_fit": "medio",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "subiendo",
+   "platforms": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "X"
+   ],
+   "hashtags": [
+    "#LigaBetPlay"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 3,
+    "potential_reach": 849401,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Resumen de goles Millonarios vs. Cali con 319 mil vistas en YouTube; video de Adrián Ramos con 341 mil en TikTok",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@winsportstv/video/7716275513681038600",
+     "platform": "TikTok",
+     "author": "@winsportstv",
+     "date": "2026-12-06",
+     "description": "Win Sports: Adrián Ramos y su víctima favorita, el Deportivo Cali",
+     "engagement": "341.300 vistas · 25.000 likes · 108 comentarios · 489 compartidos",
+     "reach": 341300,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@winsportstv/video/7717504993196133652",
+     "platform": "TikTok",
+     "author": "@winsportstv",
+     "date": "2026-12-10",
+     "description": "Último minuto: Santa Fe clasifica a la final de la Liga BetPlay",
+     "engagement": "98.500 vistas · 12.700 likes · 208 comentarios · 367 compartidos",
+     "reach": 98500,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@winsportstv/video/7717449793705970945",
+     "platform": "TikTok",
+     "author": "@winsportstv",
+     "date": "2026-12-09",
+     "description": "Videoreacción a los dos goles del Cali ante Millonarios",
+     "engagement": "90.500 vistas · 3.750 likes · 64 comentarios · 74 compartidos",
+     "reach": 90500,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=t4Io2eNpcu0",
+     "platform": "YouTube",
+     "author": "Win Sports",
+     "date": "2026-12-09",
+     "description": "Goles Millonarios vs. Cali, Liga BetPlay 2026-2",
+     "engagement": "319.101 vistas",
+     "reach": 319101,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.facebook.com/WinSportsTv/videos/el-%C3%BAltimo-minuto-as%C3%AD-se-vivieron-los-%C3%BAltimos-instantes-de-emoci%C3%B3n-antes-del-pit/1514602167433148/",
+     "platform": "Facebook",
+     "author": "@WinSportsTv",
+     "date": null,
+     "description": "Facebook de Win Sports: el último minuto de la clasificación de Santa Fe",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "casas-alumbrados-navidenos",
+   "title": "Casas y alumbrados navideños virales (Cali, Medellín, Bogotá)",
+   "topic": "estilo de vida",
+   "description": "Recorridos por casas decoradas y alumbrados de centros comerciales y ciudades concentran las vistas de Navidad: la casa más bonita del barrio El Diamante en Cali, alumbrado de Medellín 2026 y centros comerciales de Bogotá.",
+   "why_now": "Arranque de diciembre y novenas: la gente sale a ver luces y copia ideas para su casa.",
+   "brand_angle": "Mostrar cómo lograr un look navideño en casa (luces, árbol, cortinas) con productos de Homecenter y reto \"tu casa navideña\".",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "TikTok",
+    "Instagram"
+   ],
+   "hashtags": [
+    "#navidadentiktok",
+    "#alumbradocali"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 5,
+    "potential_reach": 293835,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "\"Decoramos la Navidad\" de Las Gemelas Del Free con 187.728 vistas; alumbrado de Medellín con 64.262",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=AtOy49luLiM",
+     "platform": "YouTube",
+     "author": "Las Gemelas Del Free",
+     "date": "2026-12-08",
+     "description": "Las Gemelas Del Free decoran la Navidad",
+     "engagement": "187.728 vistas",
+     "reach": 187728,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=zwh9ZnId-DI",
+     "platform": "YouTube",
+     "author": "Valentina Tips",
+     "date": "2026-12-07",
+     "description": "Alumbrado de Medellín 2026",
+     "engagement": "64.262 vistas",
+     "reach": 64262,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=kMn1t2szVIw",
+     "platform": "YouTube",
+     "author": "Jheca Vlogs",
+     "date": "2026-12-06",
+     "description": "Alumbrados de centros comerciales de Bogotá 2026",
+     "engagement": "39.637 vistas",
+     "reach": 39637,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@c_cuervo28/video/7715556619207118098",
+     "platform": "TikTok",
+     "author": "@c_cuervo28",
+     "date": "2026-12-04",
+     "description": "Una de las casas más virales de Cali con nueva temática",
+     "engagement": "2.208 vistas · 70 likes · 2 comentarios · 9 compartidos",
+     "reach": 2208,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/Dgs0j7qtZLu/",
+     "platform": "Instagram",
+     "author": "@jrvolution",
+     "date": "2026-12-08",
+     "description": "La casa navideña más bonita del barrio El Diamante, Cali",
+     "engagement": "2.278 likes · 128 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "tension-politica-pasto",
+   "title": "Pasto: tensión política y orden público",
+   "topic": "política",
+   "description": "Pasto fue número 1 en X (15.001 tweets) por protestas y un incidente de orden público durante la visita presidencial.",
+   "why_now": "Hechos del 9 de diciembre.",
+   "brand_angle": "No usar. Tema sensible: no se convierte en recomendación para Homecenter.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 33013,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de Cablenoticias y RED+ con 9 a 14 mil vistas",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=FhgtsStciyg",
+     "platform": "YouTube",
+     "author": "CABLENOTICIAS",
+     "date": "2026-12-09",
+     "description": "Cablenoticias: protestas por la llegada del presidente",
+     "engagement": "9.678 vistas",
+     "reach": 9678,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=PI29onldRmc",
+     "platform": "YouTube",
+     "author": "Kienyke",
+     "date": "2026-12-09",
+     "description": "Kienyke: presidente habla desde Pasto",
+     "engagement": "9.442 vistas",
+     "reach": 9442,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=eQjS84OGoio",
+     "platform": "YouTube",
+     "author": "RED MÁS Noticias",
+     "date": "2026-12-09",
+     "description": "RED+ Noticias: cruce del presidente con el gobernador",
+     "engagement": "13.893 vistas",
+     "reach": 13893,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "bucaramanga-trending-orgullo-local",
+   "title": "Bucaramanga en el top de X: fútbol y orgullo local",
+   "topic": "deportes",
+   "description": "Bucaramanga estuvo 6 de 6 horas en el top de X (mejor puesto 4, 19.505 tweets) mientras circulan videos de orgullo local en TikTok y el resumen de goles de América vs. Bucaramanga.",
+   "why_now": "Partido América vs. Bucaramanga de esta semana y publicaciones de hinchas y ciudadanos.",
+   "brand_angle": "Contenido regional (Santander) con tono de orgullo local; sin tomar partido por equipos.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "X",
+    "TikTok",
+    "YouTube"
+   ],
+   "hashtags": [
+    "#Bucaramanga"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 247083,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video \"Bucaramanga es (y será) Bucaramanga\" con 31 mil vistas; resumen de goles con 209 mil en YouTube",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@tatan.fue/video/7716886040107175175",
+     "platform": "TikTok",
+     "author": "@tatan.fue",
+     "date": "2026-12-08",
+     "description": "Bucaramanga es (y será) Bucaramanga",
+     "engagement": "31.000 vistas · 2.718 likes · 138 comentarios · 91 compartidos",
+     "reach": 31000,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@wencalderon11/video/7717439476020120852",
+     "platform": "TikTok",
+     "author": "@wencalderon11",
+     "date": "2026-12-09",
+     "description": "Mi ciudad bonita, video de hincha/ciudadano",
+     "engagement": "3.402 vistas · 277 likes · 3 comentarios · 4 compartidos",
+     "reach": 3402,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@maria__g4/video/7715947926765178120",
+     "platform": "TikTok",
+     "author": "@maria__g4",
+     "date": "2026-12-05",
+     "description": "Video viral de Bucaramanga",
+     "engagement": "3.510 vistas · 157 likes · 0 comentarios · 2 compartidos",
+     "reach": 3510,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=40JV0vUMHTM",
+     "platform": "YouTube",
+     "author": "Win Sports",
+     "date": "2026-12-09",
+     "description": "América vs. Bucaramanga, goles de Liga BetPlay",
+     "engagement": "209.171 vistas",
+     "reach": 209171,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "gamero-millonarios-polemica",
+   "title": "Gamero y la eliminación de Millonarios",
+   "topic": "deportes",
+   "description": "La frase de Alberto Gamero tras la eliminación de Millonarios desató críticas y polémica; X lo mantuvo 6 de 6 horas en el top (puesto 3).",
+   "why_now": "Eliminación a manos de Deportivo Cali ayer.",
+   "brand_angle": "Poco útil para Homecenter; solo seguimiento. Evitar sumarse a críticas.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "precaución",
+   "strength": 3,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 43564,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Rueda de prensa con 37 mil vistas en YouTube",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=NNBRz_C89vA",
+     "platform": "YouTube",
+     "author": "Win Sports",
+     "date": "2026-12-09",
+     "description": "Rueda de prensa de Millonarios tras el partido con Cali",
+     "engagement": "37.003 vistas",
+     "reach": 37003,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=diIb91S8Mks",
+     "platform": "YouTube",
+     "author": "Austin Millonarios",
+     "date": "2026-12-09",
+     "description": "Las excusas de Gamero tras el fracaso de Millonarios",
+     "engagement": "5.299 vistas",
+     "reach": 5299,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8lRrZQoasXs",
+     "platform": "YouTube",
+     "author": "LA FM Colombia",
+     "date": "2026-12-09",
+     "description": "La frase de Gamero que desató polémica",
+     "engagement": "1.262 vistas",
+     "reach": 1262,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "fichajes-carrascal-real-cartagena",
+   "title": "Mercado de fichajes: Jorge Carrascal y Real Cartagena",
+   "topic": "deportes",
+   "description": "Posible llegada de Jorge Carrascal (con Wilmar Barrios y Roger Martínez) al Real Cartagena ilusiona a hinchas; otra nota lo vincula al Krasnodar. Real Cartagena estuvo en el top de X.",
+   "why_now": "Publicaciones de ayer sobre el reto del volante cartagenero.",
+   "brand_angle": "Sin ángulo para Homecenter; vigilar.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "segura",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 24900,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "24.900 vistas y 2.659 likes en TikTok de El Universal Cartagena",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@eluniversalcartagena/video/7717303577336663348",
+     "platform": "TikTok",
+     "author": "@eluniversalcartagena",
+     "date": "2026-12-09",
+     "description": "El Universal Cartagena: ¿Barrios, Carrascal y Martínez en Real Cartagena?",
+     "engagement": "24.900 vistas · 2.659 likes · 14 comentarios · 85 compartidos",
+     "reach": 24900,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DgvJqcyS1-F/",
+     "platform": "Instagram",
+     "author": "@psierrar",
+     "date": "2026-12-09",
+     "description": "Carrascal quiere salir de Brasil; Krasnodar interesado",
+     "engagement": "3.889 likes · 86 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "tasa-fed-dolar-colombia",
+   "title": "La Fed vuelve a subir tasas: efecto en el dólar y el crédito",
+   "topic": "economía",
+   "description": "Google Trends: \"tasa de interés\" (100+ búsquedas). La Reserva Federal subió tasas un cuarto de punto y anticipa más alzas en 2027; medios locales explican el efecto en el dólar en Colombia.",
+   "why_now": "Decisión de la Fed el 9 de diciembre.",
+   "brand_angle": "Tema de compra a cuotas y financiación de remodelación; abordar con cuidado y sin prometer tasas.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "precaución",
+   "strength": 2,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 90441,
+    "basis": "muestra",
+    "search_volume": "100+",
+    "visible_engagement": "Directo de Negocios TV con 77.244 vistas",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=6N3AitJIg4c",
+     "platform": "YouTube",
+     "author": "Negocios TV",
+     "date": "2026-12-09",
+     "description": "Directo: decisión de tipos de la Fed",
+     "engagement": "77.244 vistas",
+     "reach": 77244,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hGQ9s0MtGuw",
+     "platform": "YouTube",
+     "author": "Noticias Telemundo",
+     "date": "2026-12-09",
+     "description": "Telemundo: la Reserva Federal informa su decisión",
+     "engagement": "13.197 vistas",
+     "reach": 13197,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.elespectador.com/economia/macroeconomia/la-fed-volvio-a-subir-tasas-que-significa-para-el-dolar-en-colombia/",
+     "platform": "Prensa",
+     "author": "El Espectador",
+     "date": "2026-12-09",
+     "description": "La Fed volvió a subir tasas: ¿qué significa para el dólar en Colombia?",
+     "engagement": "Sin métricas de redes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "remodelar-apartamento-bajo-presupuesto",
+   "title": "Remodelar apartamento, cocina y baño con poco presupuesto",
+   "subcategory": "remodelación",
+   "conversation_type": "idea",
+   "description": "En el autocompletar de Google y YouTube suben \"remodelar cocina a bajo costo\", \"remodelar cocina sin obra\", \"remodelar baño sin obra\" y \"remodelar apartamento bogotá/vis\". En TikTok hay avances de obra de apartamentos en Bogotá.",
+   "why_now": "Fin de año y primas: la gente planea cambios en la casa; el mensaje dominante es ahorrar y evitar obra.",
+   "opportunity": "Serie \"antes y después sin romper\" con presupuesto por ambiente y lista de compras de Homecenter.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "YouTube"
+   ],
+   "hashtags": [
+    "#remodelacion"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 85286,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de remodelación en Bogotá con 80.100 vistas en TikTok; YouTube de CF Rojas con 5.021",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@remodelacionesyordi05/video/7716205245306572084",
+     "platform": "TikTok",
+     "author": "@remodelacionesyordi05",
+     "date": "2026-12-06",
+     "description": "Remodelación de apartamento en Bogotá",
+     "engagement": "80.100 vistas · 150 likes · 0 comentarios · 13 compartidos",
+     "reach": 80100,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@tonielconstructor/video/7715871367157026055",
+     "platform": "TikTok",
+     "author": "@tonielconstructor",
+     "date": "2026-12-05",
+     "description": "Avance de remodelación de apartamentos (pisos, baño)",
+     "engagement": "165 vistas · 9 likes · 0 comentarios · 0 compartidos",
+     "reach": 165,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DgiLKFKPzay/",
+     "platform": "Instagram",
+     "author": "@habitat_obrasciviles_in",
+     "date": "2026-12-04",
+     "description": "Transformación de apartamento en Lagos de Torca, Bogotá",
+     "engagement": "21 likes · 2 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=jnyrHmdu_mE",
+     "platform": "YouTube",
+     "author": "CF ROJAS",
+     "date": "2026-12-02",
+     "description": "Compraron una terraza y construyeron 2 apartamentos",
+     "engagement": "5.021 vistas",
+     "reach": 5021,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "decoracion-navidena-casa",
+   "title": "Decoración navideña del hogar: luces, árbol y cortinas",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "Vlogs y reels muestran cómo decoran las familias; en el autocompletar nuevo apareció \"cortinas navideñas para sala\". Homecenter publica su campaña de Navidad.",
+   "why_now": "Novenas desde el 16 de diciembre: última semana de compra de decoración.",
+   "opportunity": "Guía \"decora tu sala por menos de X\" con cortinas, luces y adornos; reutilizar el detrás de cámaras de la campaña.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "Instagram",
+    "TikTok"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 19130,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Vlogmas de Día de Sol con 16.420 vistas; detrás de cámaras de Homecenter con 209 likes",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=6w5uttxdnpY",
+     "platform": "YouTube",
+     "author": "Día de Sol | By Laura Vásquez",
+     "date": "2026-12-07",
+     "description": "Vlogmas 07: Día de Sol",
+     "engagement": "16.420 vistas",
+     "reach": 16420,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3Q37YzIekl8",
+     "platform": "YouTube",
+     "author": "Tugó Colombia",
+     "date": "2026-12-04",
+     "description": "Tugó Colombia: ideas para renovar cada espacio en diciembre",
+     "engagement": "502 vistas",
+     "reach": 502,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DgikwFCvihr/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-04",
+     "description": "Detrás de cámaras de la campaña de Navidad de Homecenter",
+     "engagement": "209 likes · 18 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.tiktok.com/@c_cuervo28/video/7715556619207118098",
+     "platform": "TikTok",
+     "author": "@c_cuervo28",
+     "date": "2026-12-04",
+     "description": "Casa viral de Cali con temática navideña",
+     "engagement": "2.208 vistas · 70 likes · 2 comentarios · 9 compartidos",
+     "reach": 2208,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "tiendas-descuento-hogar-ara-isimo",
+   "title": "Tiendas de descuento (Ara, Ísimo) compiten en hogar y electrodomésticos",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "experiencia de compra",
+   "description": "Creadoras de compras muestran decoración, hogar y electrodomésticos de Tiendas Ara e Ísimo, con decenas de miles de vistas.",
+   "why_now": "Compras de fin de año con presupuesto ajustado.",
+   "opportunity": "Defender el valor de Homecenter (garantía, asesoría, variedad) frente al precio bajo.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 2,
+    "potential_reach": 29926,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "ELIFASHION TV con 17.430 vistas (Ara) y 10.559 (Ísimo)",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=MfZJUw0VX-o",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": "2026-12-03",
+     "description": "Esto está arrasando en Tiendas Ara: decoración, hogar y ofertas",
+     "engagement": "17.430 vistas",
+     "reach": 17430,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cuVXwBudKJk",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": "2026-12-05",
+     "description": "Primera visita a Ísimo: electrodomésticos y cocina",
+     "engagement": "10.559 vistas",
+     "reach": 10559,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cc3nKrfGb_Y",
+     "platform": "YouTube",
+     "author": "Todo con amor by Marce Gutierrez",
+     "date": "2026-12-09",
+     "description": "Lo nuevo de Tiendas Ara esta semana",
+     "engagement": "1.937 vistas",
+     "reach": 1937,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "herramientas-taladros-respaldo",
+   "title": "Taladros y herramientas: calidad, precio y servicio técnico",
+   "subcategory": "herramientas",
+   "conversation_type": "recomendación",
+   "description": "Comercios de ferretería promocionan taladros \"de diferentes calidades y precios\" y marcas insisten en repuestos y servicio técnico. En el autocompletar nuevo apareció \"mejor taladro percutor profesional con cable\".",
+   "why_now": "Regalos de Navidad para el bricolaje y búsquedas de comparación.",
+   "opportunity": "Guía \"qué taladro necesitas\" por tipo de trabajo y uso, con respaldo de garantía.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 5110,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "TikTok de Ferremolina con 5.110 vistas",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@ferremolina/video/7715132507280149761",
+     "platform": "TikTok",
+     "author": "@ferremolina",
+     "date": "2026-12-03",
+     "description": "Ferremolina: taladros de diferentes calidades, marcas y precios",
+     "engagement": "5.110 vistas · 98 likes · 4 comentarios · 2 compartidos",
+     "reach": 5110,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/Dgvk_ERIUzI/",
+     "platform": "Instagram",
+     "author": "@sencolatinamerica",
+     "date": "2026-12-09",
+     "description": "Senco: pensar en repuesto y servicio técnico al comprar una herramienta",
+     "engagement": "3 likes · 0 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/CasaMyers/posts/que-esta-navidad-no-falte-la-herramienta-indicada-bajo-el-%C3%A1rbol-descubre-nuestra/1595991605887921/",
+     "platform": "Facebook",
+     "author": "@CasaMyers",
+     "date": null,
+     "description": "Casa Myers: que esta Navidad no falte la herramienta indicada",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "dias-de-asados-parrilla",
+   "title": "Días de Asados: parrilla para novenas y fin de año",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "producto",
+   "description": "Homecenter lanzó contenido de \"Días de Asados\" con accesorios y \"estilo parrillero\" para anfitriones.",
+   "why_now": "Reuniones de novenas, fin de año y partidos de la final.",
+   "opportunity": "Unir parrilla con la final de la Liga: kit de asado para ver el partido en casa.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 1,
+    "potential_reach": 1737,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video principal con 1.211 vistas en el canal de Homecenter",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=asZ7J_woyb0",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-12-07",
+     "description": "Homecenter: accesorios de Días de Asados",
+     "engagement": "1.211 vistas",
+     "reach": 1211,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WaRcqSywwLY",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-12-07",
+     "description": "Descubre tu estilo parrillero",
+     "engagement": "376 vistas",
+     "reach": 376,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=dehb6Se3smQ",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-12-07",
+     "description": "Novenas y fin de año con sabor de maestro parrillero",
+     "engagement": "150 vistas",
+     "reach": 150,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "taladros",
+   "name": "Taladros (percutores, inalámbricos)",
+   "subcategory": "herramientas",
+   "signal": "en crecimiento",
+   "why_trending": "Búsquedas de \"taladro inalámbrico\", \"taladro percutor\" y \"mejor taladro calidad precio\" en Google y YouTube; ferreterías los empujan en TikTok.",
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "En el autocompletar aparecen \"mejor taladro inalámbrico calidad precio\" y \"taladro homecenter\"; autocomplete_new suma \"mejor taladro percutor profesional con cable\"."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Comparativo \"taladro para casa vs. profesional\" en Reel con precios.",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 5110,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "TikTok de Ferremolina con 5.110 vistas",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@ferremolina/video/7715132507280149761",
+     "platform": "TikTok",
+     "author": "@ferremolina",
+     "date": "2026-12-03",
+     "description": "Ferremolina: taladros de varias calidades",
+     "engagement": "5.110 vistas · 98 likes · 4 comentarios · 2 compartidos",
+     "reach": 5110,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/Dgvk_ERIUzI/",
+     "platform": "Instagram",
+     "author": "@sencolatinamerica",
+     "date": "2026-12-09",
+     "description": "Senco: respaldo y repuestos",
+     "engagement": "3 likes · 0 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/CasaMyers/posts/que-esta-navidad-no-falte-la-herramienta-indicada-bajo-el-%C3%A1rbol-descubre-nuestra/1595991605887921/",
+     "platform": "Facebook",
+     "author": "@CasaMyers",
+     "date": null,
+     "description": "Casa Myers: herramienta para Navidad",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "luces-led-adornos-navidenos",
+   "name": "Luces LED y adornos navideños",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Casas y alumbrados virales empujan la compra de luces y decoración; sube \"cortinas navideñas para sala\".",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Temporada de novenas; autocomplete_new \"cortinas navideñas para sala\"; casas decoradas con decenas de miles de vistas."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Reel de montaje rápido de luces con tiempo y costo por sala.",
+   "platforms": [
+    "YouTube",
+    "TikTok",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 66470,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Alumbrado de Medellín con 64.262 vistas",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=zwh9ZnId-DI",
+     "platform": "YouTube",
+     "author": "Valentina Tips",
+     "date": "2026-12-07",
+     "description": "Alumbrado de Medellín 2026",
+     "engagement": "64.262 vistas",
+     "reach": 64262,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@c_cuervo28/video/7715556619207118098",
+     "platform": "TikTok",
+     "author": "@c_cuervo28",
+     "date": "2026-12-04",
+     "description": "Casa viral de Cali con temática navideña",
+     "engagement": "2.208 vistas · 70 likes · 2 comentarios · 9 compartidos",
+     "reach": 2208,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/Dgs0j7qtZLu/",
+     "platform": "Instagram",
+     "author": "@jrvolution",
+     "date": "2026-12-08",
+     "description": "Casa navideña del barrio El Diamante en Cali",
+     "engagement": "2.278 likes · 128 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DgikwFCvihr/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-04",
+     "description": "Homecenter: campaña de Navidad",
+     "engagement": "209 likes · 18 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "smart-tv-consola-combo",
+   "name": "Combos Smart TV + consola de videojuegos",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "Combos navideños de TV con Xbox en TikTok (52.800 vistas); en Mercado Libre \"xbox series s\", \"ps5\" y \"nintendo switch\" están entre lo más popular/deseado.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Mercado Libre: xbox series s y ps5 en más populares; nintendo switch y switch 2 en más deseados."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Guía de regalo \"TV para gamers\": tamaño, tasa de refresco y precio.",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 54792,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Combo Smart TV + Xbox con 52.800 vistas",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@gamestopmedellin2/video/7715474500917447957",
+     "platform": "TikTok",
+     "author": "@gamestopmedellin2",
+     "date": "2026-12-04",
+     "description": "Combo Smart TV + Xbox con hasta 400 juegos",
+     "engagement": "52.800 vistas · 853 likes · 31 comentarios · 177 compartidos",
+     "reach": 52800,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@playglow_/video/7717310279876562194",
+     "platform": "TikTok",
+     "author": "@playglow_",
+     "date": "2026-12-09",
+     "description": "Xbox 360 con envíos a todo Colombia",
+     "engagement": "1.992 vistas · 79 likes · 0 comentarios · 2 compartidos",
+     "reach": 1992,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DggBD9cBOAS/",
+     "platform": "Instagram",
+     "author": "@asusrogco",
+     "date": "2026-12-03",
+     "description": "ROG Xbox Ally X20",
+     "engagement": "305 likes · 5 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "hidrolavadoras",
+   "name": "Hidrolavadoras",
+   "subcategory": "herramientas",
+   "signal": "en crecimiento",
+   "why_trending": "\"hidrolavadora\" figura entre las búsquedas que más crecen en Mercado Libre Colombia; Mercado Libre publica guías y comparativas.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Mercado Libre: most_growth incluye \"hidrolavadora\"; categorías con cientos de resultados en Falabella y Homecenter."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Tutorial de limpieza de fachada, terraza y carro antes de las fiestas.",
+   "platforms": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.mercadolibre.com.co/blog/guia-para-elegir-mejor-hidrolavadora",
+     "platform": "Prensa",
+     "author": "Mercado Libre",
+     "date": "2026-12-10",
+     "description": "Guía para elegir la mejor hidrolavadora",
+     "engagement": "Sin métricas de redes",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat300075/hidrolavadoras-y-accesorios/",
+     "platform": "Tienda",
+     "author": "Homecenter",
+     "date": "2026-12-10",
+     "description": "Categoría de hidrolavadoras y accesorios",
+     "engagement": "Sin métricas de redes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "laminas-pvc-bano-cocina",
+   "name": "Láminas de PVC para baño y cocina",
+   "subcategory": "remodelación",
+   "signal": "en crecimiento",
+   "why_trending": "Se repiten \"remodelar baño con láminas de pvc\" y \"remodelar cocina con pvc\" en Google y YouTube; se instalan sobre el azulejo existente.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsquedas de método sin obra en el autocompletar de Google y YouTube; sin precios vistos."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Baño renovado en un día sin romper, con costo total.",
+   "platforms": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://vivienda.com.co/15-trucos-para-remodelar-tu-bano-sin-obras/",
+     "platform": "Prensa",
+     "author": "vivienda.com.co",
+     "date": "2026-12-10",
+     "description": "15 trucos para remodelar tu baño sin obras",
+     "engagement": "Sin métricas de redes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "accesorios-parrilla-asado",
+   "name": "Parrillas y accesorios de asado",
+   "subcategory": "mejoramiento del hogar",
+   "signal": "estacional",
+   "why_trending": "Homecenter impulsa \"Días de Asados\" para novenas y fin de año.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Temporada de reuniones; sin datos de búsqueda de compra en las señales."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Kit parrillero para la final de la Liga.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 1,
+    "potential_reach": 1737,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "1.211 vistas en el mejor video",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=asZ7J_woyb0",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-12-07",
+     "description": "Accesorios de Días de Asados",
+     "engagement": "1.211 vistas",
+     "reach": 1211,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WaRcqSywwLY",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-12-07",
+     "description": "Estilo parrillero",
+     "engagement": "376 vistas",
+     "reach": 376,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=dehb6Se3smQ",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-12-07",
+     "description": "Novenas con sabor de maestro parrillero",
+     "engagement": "150 vistas",
+     "reach": 150,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "freidoras-de-aire",
+   "name": "Freidoras de aire digitales",
+   "subcategory": "electrodomésticos",
+   "signal": "viral",
+   "why_trending": "Kalley presentó una air fryer digital de 9 litros en edición limitada (2.651 likes); Alkosto y distribuidores la promocionan; sube \"mejor freidora de aire profeco 2026\".",
+   "drivers": [
+    "Menos aceite y recetas rápidas",
+    "Lanzamientos de edición limitada",
+    "Regalo de Navidad"
+   ],
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "autocomplete_new: \"mejor freidora de aire profeco 2026\"; promociones activas en Alkosto y distribuidores."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Comparativo de capacidades (4, 6 y 9 L) y recetas de novena.",
+   "platforms": [
+    "Instagram",
+    "TikTok",
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 1857,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Nota de Última Hora con 2.651 likes en Instagram",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/p/Dgp6_cIHdCT/",
+     "platform": "Instagram",
+     "author": "@ultimahoracol",
+     "date": "2026-12-07",
+     "description": "Kalley: air fryer digital de 9 litros, edición limitada",
+     "engagement": "2.651 likes · 30 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.tiktok.com/@distrijo/video/7715586496706661684",
+     "platform": "TikTok",
+     "author": "@distrijo",
+     "date": "2026-12-04",
+     "description": "Distrijo: freidora de aire con panel digital",
+     "engagement": "1.857 vistas · 35 likes · 0 comentarios · 3 compartidos",
+     "reach": 1857,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.facebook.com/AlkostoNarino/posts/prepara-tus-comidas-favoritas-con-menos-aceite-y-m%C3%A1s-sabor-freidora-de-aire-digi/1645050087664043/",
+     "platform": "Facebook",
+     "author": "@AlkostoNarino",
+     "date": null,
+     "description": "Alkosto Nariño: freidora de aire digital",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "neveras-haceb-electrolux",
+   "name": "Neveras (Haceb 294 L y línea Electrolux)",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Un comercio llama a la Haceb de 294 litros \"la nevera más viral en Colombia\"; Electrolux, TCL y neveras comerciales también publican contenido.",
+   "drivers": [
+    "Ahorro de energía y consumo",
+    "Bajada de voltaje en Colombia (Noticias Caracol, 47.847 vistas)",
+    "Reposición de modelos agotados"
+   ],
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Reposiciones anunciadas en TikTok; \"nevera\" sin crecimiento visible en Mercado Libre hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Guía de tamaño y consumo para apartamento.",
+   "platforms": [
+    "TikTok",
+    "Facebook",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 52190,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "TikTok con 3.271 vistas",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@fulgor.home/video/7717077010169826580",
+     "platform": "TikTok",
+     "author": "@fulgor.home",
+     "date": "2026-12-08",
+     "description": "Reposición de la nevera Haceb de 294 litros",
+     "engagement": "3.271 vistas · 108 likes · 4 comentarios · 30 compartidos",
+     "reach": 3271,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.facebook.com/ElectroluxColombia/videos/una-nevera-no-solo-conserva-alimentos-tambi%C3%A9n-acompa%C3%B1a-tu-rutina-todos-los-d%C3%ADasp/1067375793043330/",
+     "platform": "Facebook",
+     "author": "@ElectroluxColombia",
+     "date": null,
+     "description": "Electrolux: la nevera acompaña tu rutina",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WhFUcVwTTzk",
+     "platform": "YouTube",
+     "author": "TCL Colombia",
+     "date": "2026-12-05",
+     "description": "TCL Colombia: nevera de frescura natural",
+     "engagement": "1.072 vistas",
+     "reach": 1072,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wShkDnpGn0k",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": "2026-12-04",
+     "description": "Noticias Caracol: bajar el voltaje y los electrodomésticos",
+     "engagement": "47.847 vistas",
+     "reach": 47847,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "lavadoras-carga-superior",
+   "name": "Lavadoras automáticas de carga superior",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Reels de lavadora Samsung de 15 kg con Digital Inverter; sube \"lavadora mabe\" en autocompletar.",
+   "drivers": [
+    "Capacidad familiar y motor inverter",
+    "Marcas Mabe y Samsung"
+   ],
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "autocomplete_new: \"lavadora mabe\"; sin precios vistos."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Mito vs. realidad del consumo de lavadoras inverter.",
+   "platforms": [
+    "Instagram",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 2624,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Reel con 78 likes",
+    "source": "Publicaciones de chrome.json (10-dic) y videos de YouTube de signals.json (9-dic); IG/Facebook sin vistas visibles, por eso el alcance suma solo lo medible"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DgsLJClsa3j/",
+     "platform": "Instagram",
+     "author": "@naidahogar",
+     "date": "2026-12-08",
+     "description": "Lavadora Samsung de 15 kg con EcoBubble",
+     "engagement": "78 likes · 16 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=kTaAsVd_cZc",
+     "platform": "YouTube",
+     "author": "Día de Sol | By Laura Vásquez",
+     "date": "2026-12-09",
+     "description": "Vlogmas 09: truco con sal para la lavadora",
+     "engagement": "2.624 vistas",
+     "reach": 2624,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Kit para ver la final: parrilla, TV y sala lista",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "\"¿Listo para la final? Tu sala en 3 pasos\"",
+   "visual_hook": {
+    "category": "Sports",
+    "idea": "Intro con balón rodando que \"cae\" en la sala preparada",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Montaje de sala con TV, parrilla y accesorios para el partido; sin nombrar equipos.",
+   "products_to_feature": [
+    "Parrillas y accesorios de asado",
+    "Smart TV"
+   ],
+   "timing": "Hoy y antes de la final",
+   "why": "Santa Fe a la final; Win Sports concentra cientos de miles de vistas.",
+   "trend_ids": [
+    "liga-betplay-final-santa-fe",
+    "dias-de-asados-parrilla"
+   ],
+   "product_ids": [
+    "accesorios-parrilla-asado",
+    "smart-tv-consola-combo"
+   ]
+  },
+  {
+   "title": "Tu casa navideña en 30 minutos",
+   "priority": "alta",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hook": "\"Esta casa en Cali se hizo viral; aquí la versión de tu sala\"",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Revelado de luces encendiéndose tras un corte a oscuro",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Tutorial de luces LED, árbol y cortinas con costo total.",
+   "products_to_feature": [
+    "Luces LED y adornos navideños"
+   ],
+   "timing": "Esta semana, antes de novenas",
+   "why": "Casas y alumbrados dominan Navidad en YouTube y TikTok.",
+   "trend_ids": [
+    "casas-alumbrados-navidenos",
+    "decoracion-navidena-casa"
+   ],
+   "product_ids": [
+    "luces-led-adornos-navidenos"
+   ]
+  },
+  {
+   "title": "Remodela sin romper: presupuesto por ambiente",
+   "priority": "alta",
+   "format": "carrusel",
+   "channels": [
+    "Instagram"
+   ],
+   "hook": "\"Cocina y baño nuevos sin obra: lo que cuesta\"",
+   "description": "Antes y después con láminas de PVC, pintura y griferías; precios por ambiente.",
+   "products_to_feature": [
+    "Láminas de PVC"
+   ],
+   "timing": "Esta semana (primas)",
+   "why": "Subida de búsquedas de remodelar sin obra y a bajo costo.",
+   "trend_ids": [
+    "remodelar-apartamento-bajo-presupuesto"
+   ],
+   "product_ids": [
+    "laminas-pvc-bano-cocina"
+   ]
+  },
+  {
+   "title": "Guía del taladro: cuál necesitas",
+   "priority": "media",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok",
+    "Facebook"
+   ],
+   "hook": "\"No todos necesitan el mismo taladro\"",
+   "description": "Comparativo casa vs. profesional con precios y garantía.",
+   "products_to_feature": [
+    "Taladros"
+   ],
+   "timing": "Esta semana, ideal como regalo",
+   "why": "Búsquedas de mejor taladro y contenidos de ferreterías.",
+   "trend_ids": [
+    "herramientas-taladros-respaldo"
+   ],
+   "product_ids": [
+    "taladros"
+   ]
+  },
+  {
+   "title": "Freidora de aire: capacidades y recetas de novena",
+   "priority": "media",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hook": "\"¿4, 6 o 9 litros? Lo que cabe en tu cocina\"",
+   "visual_hook": {
+    "category": "Food",
+    "idea": "Corte de alimento crudo a plato listo",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Comparativo de tamaños y recetas navideñas.",
+   "products_to_feature": [
+    "Freidoras de aire"
+   ],
+   "timing": "Esta semana",
+   "why": "Lanzamientos y búsquedas de \"mejor freidora\".",
+   "trend_ids": [
+    "tiendas-descuento-hogar-ara-isimo"
+   ],
+   "product_ids": [
+    "freidoras-de-aire"
+   ]
+  },
+  {
+   "title": "Valor Homecenter vs. precio bajo",
+   "priority": "baja",
+   "format": "UGC con creador",
+   "channels": [
+    "YouTube",
+    "Instagram"
+   ],
+   "hook": "\"Compré en Homecenter y esto me ahorró\"",
+   "description": "Creadora compara garantía, asesoría y variedad.",
+   "products_to_feature": [
+    "Neveras",
+    "Lavadoras"
+   ],
+   "timing": "Antes del 24 de diciembre",
+   "why": "Tiendas Ara e Ísimo suman decenas de miles de vistas en hogar y electro.",
+   "trend_ids": [
+    "tiendas-descuento-hogar-ara-isimo"
+   ],
+   "product_ids": [
+    "neveras-haceb-electrolux",
+    "lavadoras-carga-superior"
+   ]
+  }
+ ],
+ "methodology": "Fuentes: chrome.json del 10-dic (17 TikTok, 8 Instagram, 5 Facebook leídos desde el navegador) y signals.json del 9-dic (el del 10-dic no existía), con Google Trends, X, YouTube, autocompletar y Mercado Libre; más 4 búsquedas web de apoyo que no devolvieron publicaciones nuevas de redes. Las menciones, autores y alcance son de la muestra vista, no del universo; en Instagram y Facebook las vistas casi nunca eran visibles, por lo que el alcance subestima. Señales de X y Google tienen un día de rezago. Se descartaron temas de orden público (Arsenal-decomisos) y se reportó solo uno político como evitar. AnswerThePublic sin sesión."
+}
