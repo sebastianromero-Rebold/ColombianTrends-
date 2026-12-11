@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-11",
+   "headline": "Final de la Liga BetPlay y casas navideñas siguen arriba; la prima (plazo 20-dic) abre la ventana de compra para Homecenter: luces LED, parrilla y remodelaciones sin obra",
+   "counts": {
+    "national_trends": 8,
+    "homecenter_trends": 5,
+    "products": 6,
+    "white_goods": 3,
+    "recommendations": 6
+   }
+  },
+  {
    "date": "2026-12-10",
    "headline": "Final de la Liga BetPlay y casas navideñas dominan el día; para Homecenter: kit de asado, luces LED y remodelaciones sin obra",
    "counts": {
