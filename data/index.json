@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-13",
+   "headline": "Navidad en casa y ahorro de energía por El Niño marcan el día; la final de la Liga BetPlay domina lo nacional",
+   "counts": {
+    "national_trends": 5,
+    "homecenter_trends": 5,
+    "products": 6,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-11",
    "headline": "Final de la Liga BetPlay y casas navideñas siguen arriba; la prima (plazo 20-dic) abre la ventana de compra para Homecenter: luces LED, parrilla y remodelaciones sin obra",
    "counts": {
