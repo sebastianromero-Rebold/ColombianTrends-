@@ -1,0 +1,1460 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T07:40:00-05:00",
+  "headline": "Navidad en casa, Días de Asados y el ahorro de energía por El Niño marcan el día; ojo: ataque en Ábrego y la JEP, temas a evitar",
+  "summary": [
+    "Hoy no hubo signals.json ni chrome.json del día: se usó la recolección del 13-dic (9:10 p. m.) y búsquedas web.",
+    "Decoración navideña lidera vistas (266 mil en un video) y Días de Asados de Homecenter suma 486 mil en cuatro videos.",
+    "El 'modo ahorro' por El Niño y la baja de voltaje sostienen la intención por electrodomésticos eficientes.",
+    "La final de Copa BetPlay (ida mañana 7:30 p. m.) abre un ángulo de 'parche en casa'.",
+    "Ábrego (ataque con drones), la JEP y la muerte de Lee Majors dominan X: brand safety 'evitar'."
+  ],
+  "national_trends": [
+    {
+      "id": "el-nino-ahorro-energia",
+      "title": "El Niño: ahorro de energía y baja de voltaje",
+      "topic": "clima",
+      "description": "XM advierte riesgos de abastecimiento por la intensidad de El Niño; el Gobierno aplicó reducción preventiva de tensión (3-dic) y pide mantener el ahorro hasta mayo de 2027. 'energía' está en Google Trends.",
+      "why_now": "Minenergía activó el 'modo ahorro' con reducción de voltaje (3-dic); los embalses están al 73,73 % y diciembre y enero son los meses más críticos; el ahorro podría extenderse hasta mayo de 2027.",
+      "brand_angle": "Eficiencia energética: neveras y lavadoras de bajo consumo, plantas portátiles y LED. Sin alarmismo.",
+      "homecenter_fit": "alto",
+      "brand_safety": "precaución",
+      "strength": 4,
+      "momentum": "subiendo",
+      "platforms": [
+        "Google",
+        "YouTube",
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 5,
+        "authors": 5,
+        "potential_reach": 25442,
+        "basis": "muestra",
+        "search_volume": "100+",
+        "visible_engagement": "Búsqueda 'energía' con 100+; video de planta eléctrica BLUETTI con 25.442 vistas",
+        "source": "Videos de YouTube de signals.json (12-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json); 4 notas de prensa sin alcance"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=374KKMEi2w4",
+          "platform": "YouTube",
+          "author": "santiGO",
+          "date": "2026-12-07",
+          "description": "¿Y si te quedas sin electricidad? BLUETTI FridgePower",
+          "engagement": "25.442 vistas",
+          "reach": 25442,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://caracol.com.co/2026/12/12/xm-advierte-riesgos-en-abastecimiento-de-energia-por-la-intensidad-del-fenomeno-de-el-nino/",
+          "platform": "Prensa",
+          "author": "Caracol Radio",
+          "date": "2026-12-12",
+          "description": "XM advierte riesgos de abastecimiento de energía por El Niño",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.larepublica.co/economia/defensoria-pidio-que-el-ahorro-de-energia-por-el-nino-no-afecte-el-consumo-de-hogares-4545643",
+          "platform": "Prensa",
+          "author": "La República",
+          "date": "2026-12-12",
+          "description": "Defensoría pidió que el ahorro de energía no afecte el consumo de hogares",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://cambiocolombia.com/economia/articulo/2026/12/gobierno-baja-el-voltaje-de-la-energia-del-pais-para-ahorrar-corren-riesgo-sus-electrodomesticos",
+          "platform": "Prensa",
+          "author": "Cambio",
+          "date": "2026-12-03",
+          "description": "El Gobierno baja el voltaje para ahorrar: ¿corren riesgo sus electrodomésticos?",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.noticiascaracol.com/economia/estos-son-los-electrodomesticos-que-mas-consumen-energia-en-2026-pilas-con-el-recibo-de-la-luz-so35",
+          "platform": "Prensa",
+          "author": "Noticias Caracol",
+          "date": "2026-12-10",
+          "description": "Los electrodomésticos que más consumen energía en 2026",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "casas-alumbrados-navidenos",
+      "title": "Navidad en Colombia: casas, árboles y alumbrados",
+      "topic": "estilo de vida",
+      "description": "Los videos de decoración navideña lideran las vistas de la semana: 266 mil para 'Decoramos la Navidad' y 104 mil para el Alumbrado de Medellín 2026; vloggers de Cali y Pasto muestran casas y alumbrados.",
+      "why_now": "Faltan 11 días para Navidad; las familias terminan de decorar tras las velitas.",
+      "brand_angle": "Alta afinidad: árboles, luces y adornos son categoría de Homecenter.",
+      "homecenter_fit": "alto",
+      "brand_safety": "segura",
+      "strength": 4,
+      "momentum": "pico",
+      "platforms": [
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 3,
+        "authors": 3,
+        "potential_reach": 383381,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "'Decoramos la Navidad' con 266.026 vistas",
+        "source": "Videos de YouTube de signals.json (13-dic, 9:10 p. m.) y búsquedas web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=AtOy49luLiM",
+          "platform": "YouTube",
+          "author": "Las Gemelas Del Free",
+          "date": "2026-12-08",
+          "description": "DECORAMOS LA NAVIDAD",
+          "engagement": "266.026 vistas",
+          "reach": 266026,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zwh9ZnId-DI",
+          "platform": "YouTube",
+          "author": "Valentina Tips",
+          "date": "2026-12-08",
+          "description": "Alumbrado de Medellín 2026",
+          "engagement": "104.349 vistas",
+          "reach": 104349,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=O3KLrPPUkE0",
+          "platform": "YouTube",
+          "author": "Bayron & Juli",
+          "date": "2026-12-12",
+          "description": "Las casas más lindas de Cali en Navidad 2026",
+          "engagement": "13.006 vistas",
+          "reach": 13006,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.eltiempo.com/cultura/gente/donde-es-mas-barato-comprar-un-arbolito-de-navidad-tiktoker-hizo-la-comparacion-828028",
+          "platform": "Prensa",
+          "author": "El Tiempo",
+          "date": "2026-12-12",
+          "description": "Tiktoker @elmandelosdescuentos compara dónde es más barato comprar un arbolito de Navidad (fecha de publicación no verificada)",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "jep-ministra-minas-politica",
+      "title": "JEP ordena arresto a la ministra de Minas y reacción del Gobierno",
+      "topic": "política",
+      "description": "La JEP ordenó un día de arresto a la ministra de Minas por inasistencias a audiencia; el Gobierno lo llama persecución política. 'jurisdicción especial para la paz' tiene 500+ en Google Trends y 'La JEP' lleva 6 de 6 horas en el top de X. También en X: Gregorio Eljach, Paz Electoral y Claudia López.",
+      "why_now": "El tema domina X y los videos de noticias superan 30 mil vistas.",
+      "brand_angle": "Ninguno: tema político; no intervenir ni vincular a la marca.",
+      "homecenter_fit": "ninguno",
+      "brand_safety": "evitar",
+      "strength": 4,
+      "momentum": "pico",
+      "platforms": [
+        "X",
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 4,
+        "authors": 4,
+        "potential_reach": 116359,
+        "basis": "muestra",
+        "search_volume": "500+",
+        "visible_engagement": "Noticias RCN 34.772 vistas; El Control 35.338; Vanguardia 11.249",
+        "source": "Videos de YouTube de signals.json (13-dic, 9:10 p. m.) y búsquedas web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=OsyRD4K9qro",
+          "platform": "YouTube",
+          "author": "El Control con María Andrea Nieto",
+          "date": "2026-12-12",
+          "description": "Análisis sobre la JEP",
+          "engagement": "35.338 vistas",
+          "reach": 35338,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1Rr8dWicXkM",
+          "platform": "YouTube",
+          "author": "Noticias RCN",
+          "date": "2026-12-12",
+          "description": "Gobierno cuestiona arresto de la JEP a ministra de Minas",
+          "engagement": "34.772 vistas",
+          "reach": 34772,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zp0QSw9hTsA",
+          "platform": "YouTube",
+          "author": "VANGUARDIA",
+          "date": "2026-12-11",
+          "description": "JEP ordena un día de arresto a la ministra de Minas",
+          "engagement": "11.249 vistas",
+          "reach": 11249,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wShkXdT2cdQ",
+          "platform": "YouTube",
+          "author": "Noticias Caracol",
+          "date": "2026-12-11",
+          "description": "Cobertura de la JEP",
+          "engagement": "6.367 vistas",
+          "reach": 6367,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.semana.com/politica/articulo/ministra-de-minas-le-responde-a-la-jep-por-orden-de-arresto-en-su-contra-decision-politica-y-desproporcionada/202635/",
+          "platform": "Prensa",
+          "author": "Revista Semana",
+          "date": "2026-12-13",
+          "description": "La ministra responde a la JEP",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "ataque-drones-abrego",
+      "title": "Ataque con drones en Ábrego, Norte de Santander",
+      "topic": "política",
+      "description": "Medios reportan un ataque del ELN con drones que dejó seis militares muertos en Ábrego; 'Ábrego' fue #1 en X con 6 de 6 horas en el top. Los videos de noticias suman decenas de miles de vistas.",
+      "why_now": "Ocurrió en las últimas 13 horas de la recolección.",
+      "brand_angle": "Ninguno: tragedia y orden público; pausar contenido promocional alegre en el tema y no pautar cerca de él.",
+      "homecenter_fit": "ninguno",
+      "brand_safety": "evitar",
+      "strength": 4,
+      "momentum": "pico",
+      "platforms": [
+        "X",
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 4,
+        "authors": 3,
+        "potential_reach": 164179,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "VANGUARDIA 67.618 vistas; RED MÁS Noticias 63.375",
+        "source": "Videos de YouTube de signals.json (13-dic, 9:10 p. m.) y búsquedas web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=pC2IcT7F8Ik",
+          "platform": "YouTube",
+          "author": "VANGUARDIA",
+          "date": "2026-12-13",
+          "description": "Cobertura del ataque en Ábrego",
+          "engagement": "67.618 vistas",
+          "reach": 67618,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yBMOw27G3Cw",
+          "platform": "YouTube",
+          "author": "RED MÁS Noticias",
+          "date": "2026-12-13",
+          "description": "Cobertura del ataque en Ábrego",
+          "engagement": "63.375 vistas",
+          "reach": 63375,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dXLDw--LOWQ",
+          "platform": "YouTube",
+          "author": "Blu Radio",
+          "date": "2026-12-13",
+          "description": "Ataque con drones del ELN deja seis militares muertos",
+          "engagement": "24.117 vistas",
+          "reach": 24117,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uWp-JgSPAkE",
+          "platform": "YouTube",
+          "author": "Noticias RCN",
+          "date": "2026-12-13",
+          "description": "Ataque con drones en Ábrego",
+          "engagement": "9.398 vistas",
+          "reach": 9398,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "final-copa-betplay-america-once-caldas",
+      "title": "Final de la Copa BetPlay: América vs Once Caldas",
+      "topic": "deportes",
+      "description": "América de Cali y Once Caldas definen la Copa BetPlay 2026; la ida es el martes 15-dic, 7:30 p. m., en el Pascual Guerrero. 'copa colombia' está en Google Trends (200+) y El Tiempo/Caracol hablan de que ambas hinchadas podrán asistir.",
+      "why_now": "La ida es mañana; hoy circulan boletería, precios y debate sobre hinchada visitante.",
+      "brand_angle": "Contenido de 'parche' para ver el partido: televisores, parrillas y mesas de asado, sin usar marcas de la competición.",
+      "homecenter_fit": "medio",
+      "brand_safety": "precaución",
+      "strength": 3,
+      "momentum": "subiendo",
+      "platforms": [
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 4,
+        "authors": 4,
+        "potential_reach": 18333,
+        "basis": "muestra",
+        "search_volume": "200+",
+        "visible_engagement": "Win Sports: 11.194 vistas; Américaenlared: 6.316",
+        "source": "Videos de YouTube de signals.json (13-dic, 9:10 p. m.) y búsquedas web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=QQef7-E-_po",
+          "platform": "YouTube",
+          "author": "Win Sports",
+          "date": "2026-12-13",
+          "description": "Arrieta: 'La final de Copa va a estar pareja'",
+          "engagement": "11.194 vistas",
+          "reach": 11194,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=MBt80foBUAg",
+          "platform": "YouTube",
+          "author": "Américaenlared",
+          "date": "2026-12-12",
+          "description": "América sacó la boletería para la final de Copa",
+          "engagement": "6.316 vistas",
+          "reach": 6316,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2Eyuhqo8-c8",
+          "platform": "YouTube",
+          "author": "Publimetro Colombia",
+          "date": "2026-12-11",
+          "description": "Fechas y horarios de las finales",
+          "engagement": "1.611 vistas",
+          "reach": 1611,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=kOVy4AWy9HM",
+          "platform": "YouTube",
+          "author": "Tropicana Colombia",
+          "date": "2026-12-12",
+          "description": "Así se jugarán las finales del fútbol colombiano",
+          "engagement": "212 vistas",
+          "reach": 212,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.clarosports.com/colombia/final-de-la-copa-betplay-2026-america-de-cali-vs-once-caldas-fechas-horarios-y-donde-ver-en-vivo-la-ida-y-vuelta-por-el-titulo/",
+          "platform": "Prensa",
+          "author": "Claro Sports",
+          "date": "2026-12-10",
+          "description": "Fechas, horarios y dónde ver la final",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "muerte-lee-majors",
+      "title": "Muere el actor Lee Majors ('El hombre nuclear')",
+      "topic": "entretenimiento",
+      "description": "Lee Majors murió a los 87 años; su nombre acumuló 74.290 tweets y 6 de 6 horas en el top de X Colombia; los videos suman cientos de miles de vistas.",
+      "why_now": "Noticia de las últimas 10 horas.",
+      "brand_angle": "Duelo: no usar como gancho comercial.",
+      "homecenter_fit": "ninguno",
+      "brand_safety": "evitar",
+      "strength": 3,
+      "momentum": "pico",
+      "platforms": [
+        "X",
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 4,
+        "authors": 4,
+        "potential_reach": 696789,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Tributes Archive 384.020 vistas; Entertainment Tonight 122.774",
+        "source": "Videos de YouTube de signals.json (13-dic, 9:10 p. m.) y búsquedas web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=5U_0PfpHqhA",
+          "platform": "YouTube",
+          "author": "Tributes Archive",
+          "date": "2026-12-13",
+          "description": "Últimos videos de Lee Majors",
+          "engagement": "384.020 vistas",
+          "reach": 384020,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bbw9NbBUnWI",
+          "platform": "YouTube",
+          "author": "Entertainment Tonight",
+          "date": "2026-12-13",
+          "description": "Lee Majors muere a los 87",
+          "engagement": "122.774 vistas",
+          "reach": 122774,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=y4x67qiC654",
+          "platform": "YouTube",
+          "author": "El Universal",
+          "date": "2026-12-13",
+          "description": "Muere Lee Majors, el actor de El hombre nuclear",
+          "engagement": "111.562 vistas",
+          "reach": 111562,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_vlQDaXTAiM",
+          "platform": "YouTube",
+          "author": "Entertainment World",
+          "date": "2026-12-13",
+          "description": "Lindsay Wagner rinde homenaje a Lee Majors",
+          "engagement": "78.431 vistas",
+          "reach": 78431,
+          "reach_basis": "vistas"
+        }
+      ]
+    }
+  ],
+  "homecenter_trends": [
+    {
+      "id": "decoracion-navidena-casa",
+      "title": "Decoración navideña en casa",
+      "subcategory": "decoración",
+      "conversation_type": "idea",
+      "description": "Ideas de árbol, luces y adornos concentran las vistas: 257 mil en 'Decoramos la Navidad', 32 mil en ideas de árbol 2026. Homecenter destaca árboles nevados, luces LED y pesebres.",
+      "why_now": "Última quincena antes de Navidad con prima de diciembre en mano.",
+      "opportunity": "Guía de tendencias de árbol y mesa navideña con productos y precio; comparativo de luces LED.",
+      "strength": 4,
+      "momentum": "pico",
+      "platforms": [
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 3,
+        "authors": 3,
+        "potential_reach": 383381,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "'Decoramos la Navidad' con 266.026 vistas; Alumbrado de Medellín 104.349",
+        "source": "Videos de YouTube de signals.json (13-dic, 9:10 p. m.) y búsquedas web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=AtOy49luLiM",
+          "platform": "YouTube",
+          "author": "Las Gemelas Del Free",
+          "date": "2026-12-08",
+          "description": "DECORAMOS LA NAVIDAD",
+          "engagement": "266.026 vistas",
+          "reach": 266026,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zwh9ZnId-DI",
+          "platform": "YouTube",
+          "author": "Valentina Tips",
+          "date": "2026-12-08",
+          "description": "Alumbrado de Medellín 2026",
+          "engagement": "104.349 vistas",
+          "reach": 104349,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=O3KLrPPUkE0",
+          "platform": "YouTube",
+          "author": "Bayron & Juli",
+          "date": "2026-12-12",
+          "description": "Las casas más lindas de Cali en Navidad 2026",
+          "engagement": "13.006 vistas",
+          "reach": 13006,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.eltiempo.com/cultura/gente/donde-es-mas-barato-comprar-un-arbolito-de-navidad-tiktoker-hizo-la-comparacion-828028",
+          "platform": "Prensa",
+          "author": "El Tiempo",
+          "date": "2026-12-12",
+          "description": "Tiktoker @elmandelosdescuentos compara dónde es más barato comprar un arbolito de Navidad (fecha de publicación no verificada)",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/content/navidad-homecenter/",
+          "platform": "Web",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-12",
+          "description": "Página de Navidad de Homecenter: árboles, luces LED, adornos, pesebres",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "dias-de-asados-parrilla",
+      "title": "Días de Asados: parrilla para novenas y fin de año",
+      "subcategory": "mejoramiento del hogar",
+      "conversation_type": "producto",
+      "description": "Tres videos de Homecenter Colombia de la campaña Días de Asados suman 245 mil vistas en la semana.",
+      "why_now": "Novenas, Navidad y fin de año: temporada de reunión y asado.",
+      "opportunity": "Reforzar con UGC de asadores y comparativo de parrillas y accesorios antes del 24-dic.",
+      "strength": 3,
+      "momentum": "estable",
+      "platforms": [
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 4,
+        "authors": 1,
+        "potential_reach": 486770,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Video principal con 154.581 vistas (canal propio de Homecenter)",
+        "source": "Videos de YouTube de signals.json (13-dic, 9:10 p. m.) y búsquedas web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=pQjrlP2-6-c",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-08",
+          "description": "Días de Asados: el plan aparece y tu parrilla está lista",
+          "engagement": "154.581 vistas",
+          "reach": 154581,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dehb6Se3smQ",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-08",
+          "description": "Novenas y fin de año con sabor de maestro parrillero",
+          "engagement": "117.590 vistas",
+          "reach": 117590,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WaRcqSywwLY",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-08",
+          "description": "Descubre tu estilo parrillero",
+          "engagement": "111.593 vistas",
+          "reach": 111593,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=asZ7J_woyb0",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-08",
+          "description": "Accesorios de Días de Asados",
+          "engagement": "103.006 vistas",
+          "reach": 103006,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "eficiencia-energetica-hogar",
+      "title": "Eficiencia energética en el hogar por El Niño",
+      "subcategory": "mejoramiento del hogar",
+      "conversation_type": "recomendación",
+      "description": "Con el ahorro obligatorio y la baja de voltaje, crece la búsqueda de cómo reducir el consumo: electrodomésticos, plantas portátiles y LED.",
+      "why_now": "XM y la Defensoría hablaron de riesgos el 12-dic; el ahorro se extendería hasta mayo de 2027.",
+      "opportunity": "Contenido útil 'cuánto gasta cada aparato' con productos eficientes y plantas portátiles.",
+      "strength": 3,
+      "momentum": "subiendo",
+      "platforms": [
+        "YouTube",
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 4,
+        "authors": 4,
+        "potential_reach": 25442,
+        "basis": "muestra",
+        "search_volume": "100+",
+        "visible_engagement": "Video BLUETTI con 25.442 vistas",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json); 3 notas de prensa sin alcance"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=374KKMEi2w4",
+          "platform": "YouTube",
+          "author": "santiGO",
+          "date": "2026-12-07",
+          "description": "¿Y si te quedas sin electricidad? BLUETTI FridgePower",
+          "engagement": "25.442 vistas",
+          "reach": 25442,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/economia/estos-son-los-electrodomesticos-que-mas-consumen-energia-en-2026-pilas-con-el-recibo-de-la-luz-so35",
+          "platform": "Prensa",
+          "author": "Noticias Caracol",
+          "date": "2026-12-10",
+          "description": "Los electrodomésticos que más consumen energía en 2026",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://cambiocolombia.com/economia/articulo/2026/12/gobierno-baja-el-voltaje-de-la-energia-del-pais-para-ahorrar-corren-riesgo-sus-electrodomesticos",
+          "platform": "Prensa",
+          "author": "Cambio",
+          "date": "2026-12-03",
+          "description": "El Gobierno baja el voltaje para ahorrar: ¿corren riesgo sus electrodomésticos?",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://caracol.com.co/2026/12/12/xm-advierte-riesgos-en-abastecimiento-de-energia-por-la-intensidad-del-fenomeno-de-el-nino/",
+          "platform": "Prensa",
+          "author": "Caracol Radio",
+          "date": "2026-12-12",
+          "description": "XM advierte riesgos de abastecimiento de energía por El Niño",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "remodelar-apartamento-bajo-presupuesto",
+      "title": "Remodelar baño y apartamento sin obra y con poco dinero",
+      "subcategory": "remodelación",
+      "conversation_type": "idea",
+      "description": "El autocompletar de Google y YouTube repite 'remodelar baño sin obra', 'con pvc', 'sin cambiar azulejos' y 'remodelar apartamento vis'. Prensa explica paneles PVC y vinilos.",
+      "why_now": "Quienes reciben prima buscan arreglos rápidos antes de fin de año; 'sin cambiar azulejos' es búsqueda nueva hoy.",
+      "opportunity": "Tutorial antes y después de baño sin obra con láminas PVC y griferías, con presupuesto.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "platforms": [
+        "Google",
+        "YouTube"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 3,
+        "authors": 2,
+        "potential_reach": 47,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Poca tracción en video (47 vistas); señal fuerte en autocompletar",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json); 2 artículos sin alcance"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=l4B--ZVdwXM",
+          "platform": "YouTube",
+          "author": "CashinAI",
+          "date": "2026-12-06",
+          "description": "Obra gris o usado: cuál sale más caro remodelar",
+          "engagement": "47 vistas",
+          "reach": 47,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://vivienda.com.co/15-trucos-para-remodelar-tu-bano-sin-obras/",
+          "platform": "Prensa",
+          "author": "vivienda.com.co",
+          "date": "2026-12-12",
+          "description": "15 trucos para remodelar tu baño sin obras (paneles PVC, vinilos, piso sobre piso)",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.portafolio.co/tendencias/sociales/confirmado-por-la-ia-esto-es-lo-que-cuesta-remodelar-un-bano-en-colombia-636701",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": "2026-12-12",
+          "description": "Lo que cuesta remodelar un baño en Colombia",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat9690004/banos-remodelacion/?cid=vtrhom1008670",
+          "platform": "Web",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-12",
+          "description": "Categoría baños y remodelación de Homecenter",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "herramientas-taladros-respaldo",
+      "title": "Herramientas: taladros y pulidoras",
+      "subcategory": "herramientas",
+      "conversation_type": "experiencia de compra",
+      "description": "Aparecen búsquedas nuevas como 'mejor taladro de impacto', 'taladros inalámbricos' y 'precio pulidora dewalt homecenter'; un video de herramientas baratas de Bogotá tiene 5.271 vistas.",
+      "why_now": "Regalos de Navidad y arreglos de fin de año; búsquedas nuevas hoy en autocompletar.",
+      "opportunity": "Comparativo de taladros por uso y precio, con garantía y respaldo.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "platforms": [
+        "YouTube",
+        "Google"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 1,
+        "authors": 1,
+        "potential_reach": 5271,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "5.271 vistas",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=ZmJCdd4q8w0",
+          "platform": "YouTube",
+          "author": "Modo Brandon",
+          "date": "2026-12-11",
+          "description": "Compré las herramientas más baratas de Bogotá",
+          "engagement": "5.271 vistas",
+          "reach": 5271,
+          "reach_basis": "vistas"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "luces-led-adornos-navidenos",
+      "name": "Luces LED y adornos navideños",
+      "subcategory": "decoración",
+      "signal": "estacional",
+      "why_trending": "Decoración navideña lidera vistas; Homecenter destaca luces LED y adornos metálicos.",
+      "strength": 4,
+      "momentum": "pico",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Categorías de Navidad activas en Homecenter y autocompletar 'cortinas navideñas para sala', 'decoración navidad con globos' nuevas hoy."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Tres looks de árbol con luces LED en reel con precios.",
+      "platforms": [
+        "YouTube"
+      ],
+      "metrics": {
+        "mentions": 3,
+        "authors": 3,
+        "potential_reach": 383381,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "266.026 vistas",
+        "source": "Videos de YouTube de signals.json (13-dic, 9:10 p. m.) y búsquedas web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=AtOy49luLiM",
+          "platform": "YouTube",
+          "author": "Las Gemelas Del Free",
+          "date": "2026-12-08",
+          "description": "DECORAMOS LA NAVIDAD",
+          "engagement": "266.026 vistas",
+          "reach": 266026,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zwh9ZnId-DI",
+          "platform": "YouTube",
+          "author": "Valentina Tips",
+          "date": "2026-12-08",
+          "description": "Alumbrado de Medellín 2026",
+          "engagement": "104.349 vistas",
+          "reach": 104349,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=O3KLrPPUkE0",
+          "platform": "YouTube",
+          "author": "Bayron & Juli",
+          "date": "2026-12-12",
+          "description": "Las casas más lindas de Cali en Navidad 2026",
+          "engagement": "13.006 vistas",
+          "reach": 13006,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "accesorios-parrilla-asado",
+      "name": "Parrillas y accesorios de asado",
+      "subcategory": "jardinería",
+      "signal": "estacional",
+      "why_trending": "Campaña Días de Asados con 245 mil vistas entre tres videos.",
+      "strength": 3,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Videos de la campaña con hasta 99.457 vistas; sin búsquedas de precio en la muestra."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Kit de asado para novena: lista de accesorios.",
+      "platforms": [
+        "YouTube"
+      ],
+      "metrics": {
+        "mentions": 3,
+        "authors": 1,
+        "potential_reach": 383764,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "154.581 vistas",
+        "source": "Videos de YouTube de signals.json (13-dic, 9:10 p. m.) y búsquedas web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=pQjrlP2-6-c",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-08",
+          "description": "Días de Asados: el plan aparece y tu parrilla está lista",
+          "engagement": "154.581 vistas",
+          "reach": 154581,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dehb6Se3smQ",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-08",
+          "description": "Novenas y fin de año con sabor de maestro parrillero",
+          "engagement": "117.590 vistas",
+          "reach": 117590,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WaRcqSywwLY",
+          "platform": "YouTube",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-08",
+          "description": "Descubre tu estilo parrillero",
+          "engagement": "111.593 vistas",
+          "reach": 111593,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "arboles-de-navidad",
+      "name": "Árboles de Navidad",
+      "subcategory": "decoración",
+      "signal": "estacional",
+      "why_trending": "Video de ideas de árbol 2026 (32.025 vistas) y comparativos de precio de arbolitos por tiktoker.",
+      "strength": 3,
+      "momentum": "pico",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Comparativo de precios por creador en prensa y video con 32.025 vistas."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Comparativo de tamaños y precios de árboles Homecenter.",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": 32025,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "32.025 vistas",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json); 1 nota sin alcance"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=iiG_CCn_hPA",
+          "platform": "YouTube",
+          "author": "IDEAS QUE SIRVEN",
+          "date": "2026-12-06",
+          "description": "6 ideas para decorar tu árbol de Navidad 2026",
+          "engagement": "32.025 vistas",
+          "reach": 32025,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.eltiempo.com/cultura/gente/donde-es-mas-barato-comprar-un-arbolito-de-navidad-tiktoker-hizo-la-comparacion-828028",
+          "platform": "Prensa",
+          "author": "El Tiempo",
+          "date": "2026-12-12",
+          "description": "Tiktoker @elmandelosdescuentos compara dónde es más barato comprar un arbolito de Navidad (fecha de publicación no verificada)",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/content/navidad-homecenter/",
+          "platform": "Web",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-12",
+          "description": "Página de Navidad de Homecenter: árboles, luces LED, adornos, pesebres",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "taladros-inalambricos",
+      "name": "Taladros inalámbricos y de impacto",
+      "subcategory": "herramientas",
+      "signal": "en crecimiento",
+      "why_trending": "Búsquedas nuevas: 'mejor taladro de impacto' y 'taladros inalambricos'.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "autocomplete_new: 'mejor taladro de impacto', 'precio pulidora dewalt homecenter'."
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Guía 'qué taladro comprar según tu proyecto'.",
+      "platforms": [
+        "YouTube",
+        "Google"
+      ],
+      "metrics": {
+        "mentions": 1,
+        "authors": 1,
+        "potential_reach": 5271,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "5.271 vistas",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=ZmJCdd4q8w0",
+          "platform": "YouTube",
+          "author": "Modo Brandon",
+          "date": "2026-12-11",
+          "description": "Compré las herramientas más baratas de Bogotá",
+          "engagement": "5.271 vistas",
+          "reach": 5271,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "laminas-pvc-bano-cocina",
+      "name": "Láminas PVC para baño y cocina",
+      "subcategory": "remodelación",
+      "signal": "en crecimiento",
+      "why_trending": "Aparece 'remodelar baño con láminas de pvc' en Google y YouTube; prensa las recomienda como alternativa sin obra.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Autocompletar de Google y YouTube: 'remodelar baño con laminas pvc', 'remodelar cocina con pvc'."
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Baño renovado en un día con láminas PVC.",
+      "platforms": [
+        "Google",
+        "YouTube"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Señal sobre todo en autocompletar",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json); artículos sin alcance"
+      },
+      "examples": [
+        {
+          "url": "https://vivienda.com.co/15-trucos-para-remodelar-tu-bano-sin-obras/",
+          "platform": "Prensa",
+          "author": "vivienda.com.co",
+          "date": "2026-12-12",
+          "description": "15 trucos para remodelar tu baño sin obras (paneles PVC, vinilos, piso sobre piso)",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat9690004/banos-remodelacion/?cid=vtrhom1008670",
+          "platform": "Web",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-12",
+          "description": "Categoría baños y remodelación de Homecenter",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.portafolio.co/tendencias/sociales/confirmado-por-la-ia-esto-es-lo-que-cuesta-remodelar-un-bano-en-colombia-636701",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": "2026-12-12",
+          "description": "Lo que cuesta remodelar un baño en Colombia",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "estaciones-energia-portatiles",
+      "name": "Plantas y estaciones de energía portátiles",
+      "subcategory": "mejoramiento del hogar",
+      "signal": "en crecimiento",
+      "why_trending": "Video 'Y si te quedas sin electricidad' (BLUETTI) con 25.442 vistas; contexto de ahorro y riesgo de abastecimiento.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "25.442 vistas en reseña y XM advierte riesgos de abastecimiento."
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Qué conectar a una estación portátil: nevera, router, luces.",
+      "platforms": [
+        "YouTube"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": 25442,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "25.442 vistas",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json); 1 nota sin alcance"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=374KKMEi2w4",
+          "platform": "YouTube",
+          "author": "santiGO",
+          "date": "2026-12-07",
+          "description": "¿Y si te quedas sin electricidad? BLUETTI FridgePower",
+          "engagement": "25.442 vistas",
+          "reach": 25442,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://caracol.com.co/2026/12/12/xm-advierte-riesgos-en-abastecimiento-de-energia-por-la-intensidad-del-fenomeno-de-el-nino/",
+          "platform": "Prensa",
+          "author": "Caracol Radio",
+          "date": "2026-12-12",
+          "description": "XM advierte riesgos de abastecimiento de energía por El Niño",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "white_goods": [
+    {
+      "id": "freidoras-de-aire",
+      "name": "Freidoras de aire",
+      "subcategory": "electrodomésticos",
+      "signal": "recomendado",
+      "why_trending": "Alta oferta en Homecenter, Alkosto, Falabella y Mercado Libre; regalo de Navidad.",
+      "drivers": [
+        "Regalo de Navidad",
+        "Comparativos de capacidad",
+        "Promociones en varias tiendas"
+      ],
+      "strength": 3,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Múltiples listados y precios activos en retailers (búsqueda de hoy)."
+      },
+      "price_range": "Falabella: desde $194.900 (3,8 L) hasta $479.000 (Oster 7,5 L); Ninja 7,5 L $699.900 en Mercado Libre; Xiaomi 6,5 L a $319.900 en Homecenter (promo vencida el 23-nov)",
+      "homecenter_availability": "lo vende",
+      "content_idea": "Comparativo 4, 6 y 9 L con recetas de novena.",
+      "platforms": [
+        "Web"
+      ],
+      "metrics": {
+        "mentions": 5,
+        "authors": 5,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones sociales vistas hoy",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; resultados de búsqueda en retailers"
+      },
+      "examples": [
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/category/cat10408/freidoras-de-aire-y-air-fryer/?cid=_lnd_1253426",
+          "platform": "Web",
+          "author": "Homecenter Colombia",
+          "date": "2026-12-12",
+          "description": "Categoría freidoras de aire de Homecenter",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.alkosto.com/freidora-aire-phiilips-25-litros-rapid-air-hd9218-negro/p/8710103934011",
+          "platform": "Web",
+          "author": "Alkosto",
+          "date": "2026-12-12",
+          "description": "Freidora de aire Philips 2,5 L en Alkosto",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.falabella.com.co/falabella-co/search?Ntt=freidora+de+aire",
+          "platform": "Web",
+          "author": "Falabella",
+          "date": "2026-12-12",
+          "description": "Resultados de freidoras de aire en Falabella",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://listado.mercadolibre.com.co/frayer-ninja",
+          "platform": "Web",
+          "author": "Mercado Libre",
+          "date": "2026-12-12",
+          "description": "Listado de freidoras Ninja en Mercado Libre",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.homecenter.com.co/homecenter-co/product/3064520/freidora-de-aire-xiaomi-65l-interior-metalico-negro/3064520/",
+          "platform": "Web",
+          "author": "Homecenter Colombia",
+          "date": "2026-11-14",
+          "description": "Freidora de aire Xiaomi 6,5 L en Homecenter (promo del 14 al 23 nov, ya vencida)",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "lavadoras-bajo-voltaje",
+      "name": "Lavadoras (ciclos y bajo voltaje)",
+      "subcategory": "electrodomésticos",
+      "signal": "en crecimiento",
+      "why_trending": "La baja de voltaje podría alargar ciclos de lavadoras y secadoras; videos de fallas y marcas.",
+      "drivers": [
+        "Baja de voltaje por El Niño",
+        "Fallas frecuentes",
+        "Comparativo de marcas"
+      ],
+      "strength": 2,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Autocompletar: 'mejor lavadora carga superior', 'lavadora electrolux'."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Cómo cuidar la lavadora con baja de voltaje.",
+      "platforms": [
+        "YouTube"
+      ],
+      "metrics": {
+        "mentions": 3,
+        "authors": 3,
+        "potential_reach": 1223,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "909 vistas máximo en videos de lavadoras",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://www.youtube.com/watch?v=0tZdwS0SRto",
+          "platform": "YouTube",
+          "author": "REFRILAVADORAS",
+          "date": "2026-12-12",
+          "description": "Lavadora Samsung: problemas con la puerta, así lo solucionamos",
+          "engagement": "909 vistas",
+          "reach": 909,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eFvjXtTbih0",
+          "platform": "YouTube",
+          "author": "TCL Colombia",
+          "date": "2026-12-10",
+          "description": "Lavadora TCL: limpieza y tecnología",
+          "engagement": "314 vistas",
+          "reach": 314,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://cambiocolombia.com/economia/articulo/2026/12/gobierno-baja-el-voltaje-de-la-energia-del-pais-para-ahorrar-corren-riesgo-sus-electrodomesticos",
+          "platform": "Prensa",
+          "author": "Cambio",
+          "date": "2026-12-03",
+          "description": "El Gobierno baja el voltaje para ahorrar: ¿corren riesgo sus electrodomésticos?",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "neveras-bajo-consumo",
+      "name": "Neveras eficientes",
+      "subcategory": "electrodomésticos",
+      "signal": "en crecimiento",
+      "why_trending": "Con calor y ahorro, se pide cuidar el consumo de la nevera.",
+      "drivers": [
+        "Ahorro de energía",
+        "Calor",
+        "Tamaño para apartamento"
+      ],
+      "strength": 2,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Autocompletar nuevo: 'nevera lg', 'precio congelador 200 litros'."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Mitos y errores de consumo de la nevera.",
+      "platforms": [
+        "Prensa"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin alcance visible",
+        "source": "Videos de YouTube de signals.json (13-dic) y resultados de búsqueda web de hoy; sin publicaciones de TikTok/Instagram/Facebook (no hubo chrome.json)"
+      },
+      "examples": [
+        {
+          "url": "https://lakalle.bluradio.com/noticias/tecnologia/el-error-que-hace-que-tus-electrodomesticos-consuman-mas-energia-durante-cuando-hace-calor-so35",
+          "platform": "Prensa",
+          "author": "Blu Radio La Kalle",
+          "date": "2026-12-10",
+          "description": "El error que hace que tus electrodomésticos consuman más con calor",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.noticiascaracol.com/economia/estos-son-los-electrodomesticos-que-mas-consumen-energia-en-2026-pilas-con-el-recibo-de-la-luz-so35",
+          "platform": "Prensa",
+          "author": "Noticias Caracol",
+          "date": "2026-12-10",
+          "description": "Los electrodomésticos que más consumen energía en 2026",
+          "engagement": "Sin métricas visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Guía de árbol y luces LED con precios",
+      "priority": "alta",
+      "format": "Reel",
+      "channels": [
+        "Instagram",
+        "TikTok"
+      ],
+      "hook": "3 árboles, 3 presupuestos",
+      "description": "Tres looks con precios Homecenter.",
+      "products_to_feature": [
+        "Luces LED",
+        "Árboles"
+      ],
+      "timing": "Hoy y mañana",
+      "why": "Decoración navideña lidera vistas (257 mil).",
+      "trend_ids": [
+        "casas-alumbrados-navidenos",
+        "decoracion-navidena-casa"
+      ],
+      "product_ids": [
+        "luces-led-adornos-navidenos",
+        "arboles-de-navidad"
+      ],
+      "visual_hook": {
+        "category": "Surprise",
+        "idea": "Revelado de árbol encendido.",
+        "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+      }
+    },
+    {
+      "title": "Kit de asado para la novena",
+      "priority": "alta",
+      "format": "carrusel",
+      "channels": [
+        "Instagram",
+        "Facebook"
+      ],
+      "hook": "Lista de compras para el asado",
+      "description": "Parrilla y accesorios.",
+      "products_to_feature": [
+        "Parrilla"
+      ],
+      "timing": "Esta semana",
+      "why": "Campaña Días de Asados con 245 mil vistas.",
+      "trend_ids": [
+        "dias-de-asados-parrilla"
+      ],
+      "product_ids": [
+        "accesorios-parrilla-asado"
+      ]
+    },
+    {
+      "title": "¿Cuánto gasta cada electrodoméstico?",
+      "priority": "alta",
+      "format": "TikTok",
+      "channels": [
+        "TikTok",
+        "Instagram"
+      ],
+      "hook": "Tu nevera gasta más cuando…",
+      "description": "Consejos de consumo con equipos eficientes.",
+      "products_to_feature": [
+        "Neveras",
+        "Lavadoras"
+      ],
+      "timing": "Esta semana",
+      "why": "El Niño y baja de voltaje.",
+      "trend_ids": [
+        "el-nino-ahorro-energia",
+        "eficiencia-energetica-hogar"
+      ],
+      "product_ids": [
+        "neveras-bajo-consumo",
+        "lavadoras-bajo-voltaje"
+      ]
+    },
+    {
+      "title": "Baño nuevo en un día sin obra",
+      "priority": "media",
+      "format": "Reel",
+      "channels": [
+        "Instagram",
+        "TikTok"
+      ],
+      "hook": "Sin romper un azulejo",
+      "description": "Antes y después con láminas PVC.",
+      "products_to_feature": [
+        "Láminas PVC"
+      ],
+      "timing": "Antes de la quincena",
+      "why": "Búsquedas de remodelar sin obra.",
+      "trend_ids": [
+        "remodelar-apartamento-bajo-presupuesto"
+      ],
+      "product_ids": [
+        "laminas-pvc-bano-cocina"
+      ],
+      "visual_hook": {
+        "category": "Surprise",
+        "idea": "Corte de antes y después.",
+        "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+      }
+    },
+    {
+      "title": "Regalo de herramientas: qué taladro elegir",
+      "priority": "media",
+      "format": "carrusel",
+      "channels": [
+        "Instagram",
+        "Facebook"
+      ],
+      "hook": "El regalo para el que arregla todo",
+      "description": "Guía por uso.",
+      "products_to_feature": [
+        "Taladros"
+      ],
+      "timing": "Esta semana",
+      "why": "Búsquedas nuevas de taladros.",
+      "trend_ids": [
+        "herramientas-taladros-respaldo"
+      ],
+      "product_ids": [
+        "taladros-inalambricos"
+      ]
+    },
+    {
+      "title": "Parche de final de Copa: asado y TV",
+      "priority": "media",
+      "format": "Reel",
+      "channels": [
+        "Instagram",
+        "TikTok"
+      ],
+      "hook": "Martes 7:30 p. m.: ¿tu sala y tu parrilla están listas?",
+      "description": "Reel corto con kit para ver la final en casa (accesorios de asado, mesas, luces), sin usar logos ni nombres oficiales de la competición.",
+      "products_to_feature": [
+        "Accesorios de parrilla"
+      ],
+      "timing": "Hoy y mañana, antes del partido de las 7:30 p. m.",
+      "why": "La ida de la final de Copa es mañana y Días de Asados ya suma 486 mil vistas en YouTube.",
+      "trend_ids": [
+        "final-copa-betplay-america-once-caldas",
+        "dias-de-asados-parrilla"
+      ],
+      "product_ids": [
+        "accesorios-parrilla-asado"
+      ]
+    }
+  ],
+  "methodology": "No existían signals.json ni chrome.json del 14-dic; se usó el signals.json del 13-dic (recolectado 9:10 p. m. hora Colombia, Google Trends, X, YouTube) y búsquedas web de hoy (Claro Sports, Minenergía/Cambio sobre El Niño). No hubo publicaciones de TikTok, Instagram ni Facebook (el operador site: no devolvió resultados), por eso los ejemplos son de YouTube, prensa y páginas de tiendas. Mercado Libre vino vacío. Las métricas 'muestra' cuentan solo lo visto, no el total de la conversación. Productos y línea blanca se mantienen de ayer con evidencia aún vigente."
+}
