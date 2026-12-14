@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-14",
+   "headline": "Navidad en casa, Días de Asados y el ahorro de energía por El Niño marcan el día; ojo: ataque en Ábrego y la JEP, temas a evitar",
+   "counts": {
+    "national_trends": 6,
+    "homecenter_trends": 5,
+    "products": 6,
+    "white_goods": 3,
+    "recommendations": 6
+   }
+  },
+  {
    "date": "2026-12-13",
    "headline": "Navidad en casa y ahorro de energía por El Niño marcan el día; la final de la Liga BetPlay domina lo nacional",
    "counts": {
