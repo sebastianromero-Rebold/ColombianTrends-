@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-15",
+   "headline": "Navidad en casa y el ahorro de energía por El Niño marcan el día; la política (Cuba y Nicaragua, Padilla) domina X pero es tema a evitar",
+   "counts": {
+    "national_trends": 6,
+    "homecenter_trends": 5,
+    "products": 6,
+    "white_goods": 4,
+    "recommendations": 6
+   }
+  },
+  {
    "date": "2026-12-14",
    "headline": "Navidad en casa, Días de Asados y el ahorro de energía por El Niño marcan el día; ojo: ataque en Ábrego y la JEP, temas a evitar",
    "counts": {
