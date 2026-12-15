@@ -1,0 +1,4698 @@
+{
+ "date": "2026-12-15",
+ "collected_at": "2026-12-15T02:55:53-05:00",
+ "errors": {},
+ "google_trends": [
+  {
+   "query": "gasto público",
+   "approx_traffic": "200+",
+   "started": "Mon, 14 Dec 2026 20:20:00 -0800",
+   "news": [
+    {
+     "title": "Abelardo le insiste al Congreso en tener poderes extras para el recorte fiscal",
+     "url": "https://www.lasillavacia.com/en-vivo/abelardo-le-insiste-al-congreso-en-tener-poderes-extras-para-el-recorte-fiscal/",
+     "source": "La Silla Vacía"
+    },
+    {
+     "title": "Presidente De La Espriella anuncia nuevo recorte de $3,2 billones al gasto público: pide facultades al Congreso para reducir tamaño del Estado en 40 %",
+     "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-anuncia-nuevo-recorte-de-3-2-billones-al-gasto-publico-pide-facultades-al-congreso-para-reducir-tamano-del-estado-en-3609371",
+     "source": "El Tiempo"
+    },
+    {
+     "title": "Presidente anuncia nuevo recorte de $3,2 billones al gasto público: ajuste llega a $17,06 billones",
+     "url": "https://www.elcolombiano.com/negocios/abelardo-de-la-espriella-recorte-gasto-publico-reduccion-estado-HL44830373",
+     "source": "El Colombiano"
+    }
+   ]
+  },
+  {
+   "query": "ivanka trump",
+   "approx_traffic": "100+",
+   "started": "Mon, 14 Dec 2026 19:50:00 -0800",
+   "news": [
+    {
+     "title": "Ivanka Trump, firmly out of her father’s political orbit, declines UN post",
+     "url": "https://www.cnn.com/2026/12/14/politics/ivanka-trump-un-ambassador",
+     "source": "CNN"
+    },
+    {
+     "title": "Trump suggests Ivanka or Melania for U.N. ambassador; Ivanka rules herself out",
+     "url": "https://www.washingtonpost.com/politics/2026/12/14/trump-suggests-ivanka-or-melania-un-ambassador-ivanka-rules-herself-out/",
+     "source": "The Washington Post"
+    },
+    {
+     "title": "Trump mulls tapping daughter Ivanka for UN ambassador post: ‘Peace all over the world’",
+     "url": "https://nypost.com/2026/12/13/us-news/trump-mulls-tapping-daughter-ivanka-for-un-ambassador-post/",
+     "source": "New York Post"
+    }
+   ]
+  },
+  {
+   "query": "farah",
+   "approx_traffic": "200+",
+   "started": "Mon, 14 Dec 2026 19:40:00 -0800",
+   "news": [
+    {
+     "title": "Mo Farah: ‘Super Saturday? We were all terrified! But you couldn’t say it. We had to do it’",
+     "url": "https://www.theguardian.com/sport/2026/dec/10/mo-farah-athletics-london-2012-super-saturday-josh-kerr",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Mum dropped me at school - two hours later she was raped and murdered",
+     "url": "https://www.bbc.com/news/articles/crz6qypjeq5lo",
+     "source": "BBC"
+    },
+    {
+     "title": "Carolina Cruz sorprendió a Jamil Farah con romántico mensaje en fecha especial: “Empezó como algo pasajero”",
+     "url": "https://www.semana.com/gente/articulo/carolina-cruz-sorprendio-a-jamil-farah-con-romantico-mensaje-en-fecha-especial-empezo-como-algo-pasajero/202659/",
+     "source": "Revista Semana"
+    }
+   ]
+  },
+  {
+   "query": "jazz - timberwolves",
+   "approx_traffic": "100+",
+   "started": "Mon, 14 Dec 2026 19:20:00 -0800",
+   "news": [
+    {
+     "title": "LaMelo Ball News: Dominant from deep in return",
+     "url": "https://www.rotowire.com/basketball/headlines/lamelo-ball-news-dominant-from-deep-in-return-543671",
+     "source": "RotoWire"
+    },
+    {
+     "title": "Utah Jazz vs. Minnesota Timberwolves - 4th Quarter Highlights",
+     "url": "https://www.nba.com/watch/video/utah-jazz-vs-minnesota-timberwolves-4th-quarter-highlights-3",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Jazz's Jaren Jackson: Adds 13 points in return",
+     "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-jaren-jackson-adds-13-points-in-return/",
+     "source": "CBS Sports"
+    }
+   ]
+  },
+  {
+   "query": "nicaragua",
+   "approx_traffic": "5000+",
+   "started": "Mon, 14 Dec 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+     "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo",
+     "source": "BBC"
+    },
+    {
+     "title": "Abelardo de la Espriella rompe relaciones con Cuba y Nicaragua",
+     "url": "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html",
+     "source": "EL PAÍS"
+    },
+    {
+     "title": "De la Espriella anuncia que Colombia rompe formalmente relaciones con Cuba y Nicaragua",
+     "url": "https://www.dw.com/es/colombia-rompe-formalmente-relaciones-con-cuba-y-nicaragua/a-80225545",
+     "source": "DW.com"
+    }
+   ]
+  },
+  {
+   "query": "lakers - pelicans",
+   "approx_traffic": "1000+",
+   "started": "Mon, 14 Dec 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "Pelicans visit Lakers on back-to-back with Luka Doncic out for Los Angeles",
+     "url": "https://m.dongqiudi.com/en/news/428645",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Austin Reaves leads Lakers with 31 points Monday",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/austin-reaves-leads-lakers-with-31-points-monday",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Game Recap: Lakers 111, Pelicans 103 (Dec. 14)",
+     "url": "https://www.nba.com/watch/video/game-recap-lakers-111-pelicans-103-dec-14?plsrc=nba&collection=2026-27-game-recaps",
+     "source": "NBA.com"
+    }
+   ]
+  },
+  {
+   "query": "openai",
+   "approx_traffic": "200+",
+   "started": "Mon, 14 Dec 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive/",
+     "source": "OpenAI"
+    },
+    {
+     "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed",
+     "source": "Bloomberg"
+    },
+    {
+     "title": "OpenAI launches AI tool allowing users to control their computer by voice",
+     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
+     "source": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "query": "rockets - knicks",
+   "approx_traffic": "200+",
+   "started": "Mon, 14 Dec 2026 18:20:00 -0800",
+   "news": [
+    {
+     "title": "Knicks vs. Rockets Predictions, Player Props & Best Bets",
+     "url": "https://news.bet365.com/en-us/article/nba-knicks-rockets-predictions-player-props-best-bets/2026121414111656345",
+     "source": "bet365"
+    },
+    {
+     "title": "Licensable picture: NBA: New York Knicks at Houston Rockets",
+     "url": "https://www.reutersconnect.com/item/nba-new-york-knicks-at-houston-rockets/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1OTE4OTI",
+     "source": "Reuters Connect"
+    },
+    {
+     "title": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on New York Knicks at Houston Rockets",
+     "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261214-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-new-york-knicks-at-houston-rockets",
+     "source": "Oddschecker"
+    }
+   ]
+  },
+  {
+   "query": "maría josé vargas",
+   "approx_traffic": "200+",
+   "started": "Mon, 14 Dec 2026 18:20:00 -0800",
+   "news": [
+    {
+     "title": "María José Vargas, la primera mujer trans en alcanzar el grado oficial de la Policía Nacional: ahora quiere ser general",
+     "url": "https://www.eltiempo.com/cultura/gente/maria-jose-vargas-la-primera-mujer-trans-en-alcanzar-el-grado-oficial-de-la-policia-nacional-ahora-quiere-ser-general-3609202",
+     "source": "El Tiempo"
+    },
+    {
+     "title": "María José Vargas: la primera oficial trans de la Policía contó cómo comenzó su historia",
+     "url": "https://hsbnoticias.com/noticias/maria-jose-vargas-la-primera-oficial-trans-de-la-policia-conto-como-comenzo-su-historia",
+     "source": "HSB Noticias"
+    },
+    {
+     "title": "Por primera vez una mujer trans se convierte en oficial de la Policía en Colombia: ella es María José Vargas",
+     "url": "https://www.viveelmeta.com/por-primera-vez-una-mujer-trans-se-convierte-en-oficial-de-la-policia-en-colombia-ella-es-maria-jose-vargas-53579/",
+     "source": "viveelmeta.com"
+    }
+   ]
+  },
+  {
+   "query": "pautips",
+   "approx_traffic": "200+",
+   "started": "Mon, 14 Dec 2026 18:20:00 -0800",
+   "news": [
+    {
+     "title": "Pautips respondió a las críticas por su reacción al ver a su esposo en ‘MasterChef Celebrity Colombia’: “Lo que hay es lo que vieron”",
+     "url": "https://www.infobae.com/colombia/2026/12/14/pautips-respondio-a-las-criticas-por-su-reaccion-al-ver-a-su-esposo-en-masterchef-celebrity-colombia-casi-se-priva-de-la-emocion/",
+     "source": "Infobae"
+    },
+    {
+     "title": "“Siempre serás un ganador”: el mensaje de la mamá de Emiro que conmovió las redes sociales",
+     "url": "https://www.colombia.com/entretenimiento/noticias/masterchef-celebrity-colombia-por-que-lloro-emiro-navarro-en-el-reality-616680",
+     "source": "Colombia.com"
+    },
+    {
+     "title": "Varios internautas compartieron la imagen con comentarios sarcásticos sobre la forma en que la creadora de contenido miró a su pareja. Otros la defendieron y aseguraron que así son las relaciones",
+     "url": "https://www.facebook.com/infobaecolombia/posts/varios-internautas-compartieron-la-imagen-con-comentarios-sarc%C3%A1sticos-sobre-la-f/1633701778772578/",
+     "source": "Facebook"
+    }
+   ]
+  }
+ ],
+ "x_trends": [
+  {
+   "name": "China",
+   "hours_in_top": 6,
+   "best_rank": 1,
+   "tweets": 259174
+  },
+  {
+   "name": "Padilla",
+   "hours_in_top": 6,
+   "best_rank": 3,
+   "tweets": 25499
+  },
+  {
+   "name": "#MasterChefCelebrityColombia",
+   "hours_in_top": 6,
+   "best_rank": 3,
+   "tweets": null
+  },
+  {
+   "name": "OFAC",
+   "hours_in_top": 6,
+   "best_rank": 4,
+   "tweets": null
+  },
+  {
+   "name": "Omar Bula",
+   "hours_in_top": 6,
+   "best_rank": 6,
+   "tweets": 15316
+  },
+  {
+   "name": "Yarumales",
+   "hours_in_top": 6,
+   "best_rank": 7,
+   "tweets": null
+  },
+  {
+   "name": "EEUU",
+   "hours_in_top": 6,
+   "best_rank": 7,
+   "tweets": 41352
+  },
+  {
+   "name": "Bucaramanga",
+   "hours_in_top": 6,
+   "best_rank": 7,
+   "tweets": 10347
+  },
+  {
+   "name": "Julieta",
+   "hours_in_top": 6,
+   "best_rank": 8,
+   "tweets": 11114
+  },
+  {
+   "name": "Estados Unidos",
+   "hours_in_top": 6,
+   "best_rank": 10,
+   "tweets": 78382
+  },
+  {
+   "name": "Embajador",
+   "hours_in_top": 6,
+   "best_rank": 11,
+   "tweets": 12186
+  },
+  {
+   "name": "WhatsApp",
+   "hours_in_top": 6,
+   "best_rank": 13,
+   "tweets": 177621
+  },
+  {
+   "name": "Metro",
+   "hours_in_top": 6,
+   "best_rank": 14,
+   "tweets": 61215
+  },
+  {
+   "name": "Emiro",
+   "hours_in_top": 6,
+   "best_rank": 14,
+   "tweets": null
+  },
+  {
+   "name": "Santa Fe",
+   "hours_in_top": 6,
+   "best_rank": 15,
+   "tweets": 12540
+  },
+  {
+   "name": "Tolima 2018",
+   "hours_in_top": 6,
+   "best_rank": 18,
+   "tweets": null
+  },
+  {
+   "name": "Clinton",
+   "hours_in_top": 6,
+   "best_rank": 19,
+   "tweets": 29170
+  },
+  {
+   "name": "Pereira",
+   "hours_in_top": 6,
+   "best_rank": 20,
+   "tweets": 48312
+  },
+  {
+   "name": "Fabi",
+   "hours_in_top": 6,
+   "best_rank": 22,
+   "tweets": 10319
+  },
+  {
+   "name": "Ewil",
+   "hours_in_top": 6,
+   "best_rank": 24,
+   "tweets": null
+  },
+  {
+   "name": "Falsos",
+   "hours_in_top": 6,
+   "best_rank": 25,
+   "tweets": 15723
+  },
+  {
+   "name": "Jaime Saade",
+   "hours_in_top": 6,
+   "best_rank": 26,
+   "tweets": null
+  },
+  {
+   "name": "Daniel Torres",
+   "hours_in_top": 6,
+   "best_rank": 29,
+   "tweets": null
+  },
+  {
+   "name": "Cancino",
+   "hours_in_top": 6,
+   "best_rank": 31,
+   "tweets": null
+  },
+  {
+   "name": "Junior 2004",
+   "hours_in_top": 6,
+   "best_rank": 33,
+   "tweets": null
+  },
+  {
+   "name": "Masacre",
+   "hours_in_top": 6,
+   "best_rank": 36,
+   "tweets": 18683
+  },
+  {
+   "name": "Universidad Santiago de Cali",
+   "hours_in_top": 6,
+   "best_rank": 38,
+   "tweets": null
+  },
+  {
+   "name": "Nancy Mestre",
+   "hours_in_top": 6,
+   "best_rank": 39,
+   "tweets": null
+  },
+  {
+   "name": "Lazio",
+   "hours_in_top": 6,
+   "best_rank": 39,
+   "tweets": 12590
+  },
+  {
+   "name": "David Barguil",
+   "hours_in_top": 6,
+   "best_rank": 40,
+   "tweets": null
+  },
+  {
+   "name": "Lee Majors",
+   "hours_in_top": 6,
+   "best_rank": 41,
+   "tweets": 17723
+  },
+  {
+   "name": "#SinDianNoHayRescate",
+   "hours_in_top": 5,
+   "best_rank": 5,
+   "tweets": null
+  },
+  {
+   "name": "Farah",
+   "hours_in_top": 5,
+   "best_rank": 7,
+   "tweets": 10018
+  },
+  {
+   "name": "River 2014",
+   "hours_in_top": 5,
+   "best_rank": 21,
+   "tweets": null
+  },
+  {
+   "name": "Defensora",
+   "hours_in_top": 5,
+   "best_rank": 43,
+   "tweets": 12589
+  },
+  {
+   "name": "Nicaragua",
+   "hours_in_top": 4,
+   "best_rank": 1,
+   "tweets": 23575
+  },
+  {
+   "name": "#ESPNF90Colombia",
+   "hours_in_top": 4,
+   "best_rank": 7,
+   "tweets": null
+  },
+  {
+   "name": "Canciller",
+   "hours_in_top": 4,
+   "best_rank": 10,
+   "tweets": 25160
+  },
+  {
+   "name": "Caguaripano",
+   "hours_in_top": 4,
+   "best_rank": 17,
+   "tweets": 28969
+  },
+  {
+   "name": "#JohnCenaClassic",
+   "hours_in_top": 4,
+   "best_rank": 19,
+   "tweets": 40748
+  }
+ ],
+ "mercadolibre": {},
+ "autocomplete": {
+  "remodelación": [
+   {
+    "query": "remodelar cocina",
+    "google": [
+     "remodelar cocina",
+     "remodelar cocina a bajo costo",
+     "remodelar cocina con ia",
+     "remodelar cocina sin obra",
+     "remodelar cocina precio",
+     "remodelar cocina integral",
+     "remodelar cocina con ia gratis",
+     "remodelar cocina pequeña precio"
+    ],
+    "youtube": [
+     "remodelar cocina",
+     "remodelar cocina pequeña",
+     "remodelar cocina sin obra",
+     "remodelar cocina integral",
+     "remodelar cocina antigua",
+     "remodelar cocinas pequeñas con poco dinero",
+     "remodelar cocina con poco dinero",
+     "remodelar cocina con pvc",
+     "remodelar cocina de madera",
+     "remodelar cocina con bajo presupuesto"
+    ]
+   },
+   {
+    "query": "mejor remodelar cocina",
+    "google": [],
+    "youtube": [
+     "mejor encimera de cocina",
+     "remodelar mesada de cocina",
+     "remodelar cocinas con poco dinero",
+     "remodelar cocina integral"
+    ]
+   },
+   {
+    "query": "remodelar baño",
+    "google": [
+     "remodelar baño",
+     "remodelar baños pequeños",
+     "remodelar baños sin obra",
+     "remodelar baño con laminas de pvc",
+     "remodelar baños pequeños 2026",
+     "remodelar baño con poco dinero",
+     "remodelar baños viejos",
+     "remodelar baño sin romper",
+     "remodelar baño completo",
+     "remodelar baño sin cambiar azulejos"
+    ],
+    "youtube": [
+     "remodelar baño pequeño",
+     "remodelar baño",
+     "remodelar baño sin obra",
+     "remodelar baño con pvc",
+     "remodelar baño pequeño sin obra",
+     "remodelar baños modernos",
+     "remodelar baño con pintura",
+     "remodelar baño con papel tapiz",
+     "remodelar baño con laminas pvc",
+     "remodelar baño con poco dinero"
+    ]
+   },
+   {
+    "query": "mejor remodelar baño",
+    "google": [],
+    "youtube": [
+     "quiero remodelar mi baño",
+     "mejor piso para baño",
+     "ideas para remodelar baño"
+    ]
+   },
+   {
+    "query": "remodelar apartamento",
+    "google": [
+     "remodelar apartamento",
+     "remodelar apartamento pequeño",
+     "remodelar apartamento bogota",
+     "remodelar apartamento en ingles",
+     "remodelar apartamento obra gris",
+     "remodelar apartamento vis",
+     "remodelar apartamento ia",
+     "remodelar apartamento medellin",
+     "remodelar apartamento t2",
+     "remodelar apartamento lisboa"
+    ],
+    "youtube": [
+     "remodelar apartamento vis",
+     "remodelar apartamento",
+     "remodelar apartamento pequeño",
+     "remodelar apartamento portugal",
+     "ideas para remodelar apartamento pequeño"
+    ]
+   },
+   {
+    "query": "mejor remodelar apartamento",
+    "google": [],
+    "youtube": [
+     "remodelar apartamento",
+     "remodelar apartamento pequeño",
+     "ideas para remodelar apartamento pequeño",
+     "remodelacion apartamento vis"
+    ]
+   }
+  ],
+  "decoración": [
+   {
+    "query": "decoración sala",
+    "google": [
+     "decoración salas modernas",
+     "decoración sala",
+     "decoración sala tv",
+     "decoración sala navidad",
+     "decoracion sala pequeña",
+     "decoración sala comedor",
+     "decoración sala moderna 2026",
+     "decoración sala comedor espacios pequeños",
+     "decoración sala pequeña y alargada",
+     "decoración sala navidad 2026"
+    ],
+    "youtube": [
+     "decoración sala",
+     "decoración salas modernas",
+     "decoracion salas pequeñas",
+     "decoración sala comedor",
+     "decoración sala de estar",
+     "decoración sala de cofres",
+     "decoración sala comedor espacios pequeños"
+    ]
+   },
+   {
+    "query": "mejor decoración sala",
+    "google": [],
+    "youtube": [
+     "mesas de decoración",
+     "decoracion moderna de salas",
+     "muebles grises decoracion"
+    ]
+   },
+   {
+    "query": "decoración navidad",
+    "google": [
+     "decoración navidad 2026",
+     "decoración navidad",
+     "decoración navidad oficina",
+     "decoración navidad puerta",
+     "decoración navidad exterior",
+     "decoración navidad 2026 tendencias",
+     "decoración navidad ventana",
+     "decoración navidad manualidades",
+     "decoración navidad 2026 exterior",
+     "decoración navidad grinch"
+    ],
+    "youtube": [
+     "decoración navidad 2026",
+     "decoración navidad",
+     "decoración navidad a crochet",
+     "decoración navidad manualidades",
+     "decoración navidad puertas",
+     "decoración navidad 2025",
+     "decoración navidad para puertas",
+     "decoración navidad con globos",
+     "decoración navidad casa pequeña",
+     "decoración navidad para ventanas"
+    ]
+   },
+   {
+    "query": "mejor decoración navidad",
+    "google": [
+     "mejor decoracion navidad",
+     "mejor decoracion de navidad en españa",
+     "mejor decoracion arbol de navidad",
+     "decoracion navidad mejor valorados"
+    ],
+    "youtube": [
+     "la mejor decoración de navidad"
+    ]
+   },
+   {
+    "query": "ideas decoración",
+    "google": [
+     "ideas decoración navidad",
+     "ideas decoración halloween",
+     "ideas decoración cumpleaños mujer",
+     "ideas decoración navideña oficina",
+     "ideas decoración arbol de navidad",
+     "ideas decoración navidad 2026",
+     "ideas decoración puertas navidad",
+     "ideas decoración puerta halloween",
+     "ideas decoración baby shower",
+     "ideas decoración halloween oficina"
+    ],
+    "youtube": [
+     "ideas decoración navidad",
+     "ideas decoración de halloween",
+     "ideas decoración",
+     "ideas decoracion navideña",
+     "ideas decoración habitación",
+     "ideas decoración minecraft",
+     "ideas decoración para navidad",
+     "ideas decoración hogar",
+     "ideas decoración divertida",
+     "ideas decoración para halloween"
+    ]
+   },
+   {
+    "query": "mejor ideas decoración",
+    "google": [],
+    "youtube": []
+   }
+  ],
+  "construcción": [
+   {
+    "query": "pintura para",
+    "google": [
+     "pintura para madera",
+     "pintura para pisos",
+     "pintura para tela",
+     "pintura para pisos de cemento",
+     "pintura para interiores",
+     "pintura para exteriores",
+     "pintura para pared",
+     "pintura para exterior de casa",
+     "pintura para madera colores",
+     "pintura para tela dollarcity"
+    ],
+    "youtube": [
+     "pintura para piso",
+     "pintura para madera",
+     "pintura para niños",
+     "pintura para casa",
+     "pintura para piso de cemento",
+     "pintura para tela",
+     "pintura para pisos pinton",
+     "pintura para motos",
+     "pintura para pisos rústicos",
+     "pintura para exosto de moto"
+    ]
+   },
+   {
+    "query": "mejor pintura para",
+    "google": [
+     "mejor pintura para fachadas exteriores",
+     "mejor pintura para interiores",
+     "mejor pintura para rejas de hierro exteriores",
+     "mejor pintura para pintar muebles de madera",
+     "mejor pintura para madera",
+     "mejor pintura para exteriores",
+     "mejor pintura para ladrillos exterior",
+     "mejor pintura para puertas de madera",
+     "mejor pintura para metales exterior",
+     "mejor pintura para el cabello"
+    ],
+    "youtube": [
+     "mejor pintura para interiores",
+     "mejor pintura para pintar moto",
+     "mejor pintura para carro",
+     "mejor pintura para exterior",
+     "mejor pintura para el fennec",
+     "mejor pintura para tela",
+     "mejor pintura para pared",
+     "mejor pintura para madera",
+     "mejor pintura para metal",
+     "mejor pintura para madera exterior"
+    ]
+   },
+   {
+    "query": "piso para",
+    "google": [
+     "piso para baño",
+     "piso para gimnasio",
+     "piso para exteriores",
+     "piso para baño antideslizante",
+     "piso para patio",
+     "piso para cocina",
+     "piso para exterior antideslizante",
+     "piso paramo gris",
+     "piso para terraza exterior",
+     "piso para terraza"
+    ],
+    "youtube": [
+     "piso para baño",
+     "piso para patio",
+     "piso para exteriores",
+     "piso para casa prefabricada",
+     "piso para parqueadero",
+     "piso para cocina",
+     "piso para patios exteriores",
+     "piso para gimnasio",
+     "piso para taller mecanico",
+     "piso para realidad virtual"
+    ]
+   },
+   {
+    "query": "mejor piso para",
+    "google": [
+     "mejor piso para apartamento",
+     "mejor piso para vivir en un edificio",
+     "mejor piso para farmear hierro stardew valley",
+     "mejor piso para casa",
+     "mejor piso para baño",
+     "mejor piso para cocina",
+     "mejor piso para dormitorio",
+     "mejor piso para carbon stardew valley",
+     "mejor piso para terraza exterior",
+     "mejor piso para departamento"
+    ],
+    "youtube": [
+     "mejor piso para casa",
+     "mejor piso para gallinero",
+     "mejor piso para baño",
+     "mejor piso para dormitorio",
+     "mejor perro para piso",
+     "mejor pegamento para piso vinilico",
+     "cual es el mejor piso para vivir en un apartamento",
+     "cual es el mejor piso para cocina"
+    ]
+   },
+   {
+    "query": "impermeabilizante",
+    "google": [
+     "impermeabilizante",
+     "impermeabilizante para terrazas",
+     "impermeabilizante para paredes",
+     "impermeabilizante sika",
+     "impermeabilizante para techos",
+     "impermeabilizante para concreto",
+     "impermeabilizante bronco",
+     "impermeabilizante paraguas de corona",
+     "impermeabilizante paredes",
+     "impermeabilizante para piscinas"
+    ],
+    "youtube": [
+     "impermeabilizante para paredes",
+     "impermeabilizante para terrazas",
+     "impermeabilizante casero",
+     "impermeabilizante",
+     "impermeabilizante paraguas corona",
+     "impermeabilizante con icopor",
+     "impermeabilizante aguacero",
+     "impermeabilizante para paredes casero",
+     "impermeabilizante para piscinas",
+     "impermeabilizante sika"
+    ]
+   },
+   {
+    "query": "mejor impermeabilizante",
+    "google": [
+     "mejor impermeabilizante para paredes",
+     "mejor impermeabilizante para muros exteriores",
+     "mejor impermeabilizante para terrazas transitables",
+     "mejor impermeabilizante para techos de concreto",
+     "mejor impermeabilizante para terrazas",
+     "mejor impermeabilizante",
+     "mejor impermeabilizante casero",
+     "mejor impermeabilizante para paredes exteriores",
+     "mejor impermeabilizante para piscinas",
+     "mejor impermeabilizante profeco 2026"
+    ],
+    "youtube": [
+     "mejor impermeabilizante para techo",
+     "mejor impermeabilizante para paredes",
+     "mejor impermeabilizante para terrazas",
+     "mejor impermeabilizante",
+     "mejor impermeabilizante segun profeco",
+     "mejor impermeabilizante para techos en mexico 2026",
+     "mejor impermeabilizante profeco 2025",
+     "mejor impermeabilizante para techos argentina",
+     "mejor impermeabilizante para techos en mexico segun profeco",
+     "mejor impermeabilizante casero"
+    ]
+   }
+  ],
+  "ferretería": [
+   {
+    "query": "ferretería",
+    "google": [
+     "ferretería washington",
+     "ferretería montana",
+     "ferretería",
+     "ferretería cerca de mi",
+     "ferretería cerca de mi ubicación",
+     "ferretería samir",
+     "ferretería cerca",
+     "ferretería master palmira",
+     "ferretería luis penagos",
+     "ferretería argentina pasto catálogo"
+    ],
+    "youtube": [
+     "ferretería",
+     "ferretería el clavo",
+     "ferretería luis penagos",
+     "ferreterías grandes",
+     "ferreterías modernas",
+     "ferretería pierde",
+     "ferretería el constructor",
+     "ferretería silva",
+     "ferretería argentina",
+     "ferretería ferreira"
+    ]
+   },
+   {
+    "query": "mejor ferretería",
+    "google": [
+     "mejor ferretería online",
+     "mejor ferretería de madrid",
+     "mejor ferretería",
+     "ferretería mejor valorados",
+     "mejor ferreteria barcelona",
+     "mejor ferreteria sevilla",
+     "mejor ferreteria de españa",
+     "mejor ferreteria valencia",
+     "mejor ferreteria cerca de mi",
+     "mejor ferreteria en el salvador"
+    ],
+    "youtube": []
+   },
+   {
+    "query": "tornillos para",
+    "google": [
+     "tornillos para drywall",
+     "tornillos para madera",
+     "tornillos para superboard",
+     "tornillos para repisas flotantes",
+     "tornillos para concreto",
+     "tornillos para teja upvc",
+     "tornillos para tapa de sanitario corona",
+     "tornillos para cielo raso pvc",
+     "tornillos para pvc",
+     "tornillos para estructura de drywall"
+    ],
+    "youtube": [
+     "tornillos para drywall",
+     "tornillos para madera",
+     "tornillos para concreto",
+     "tornillos para melamina",
+     "tornillos para despinchar",
+     "tornillos para cielo raso pvc",
+     "tornillos para superboard",
+     "tornillos para melamina de 15mm",
+     "tornillos para pvc",
+     "tornillos para repisas flotantes"
+    ]
+   },
+   {
+    "query": "mejor tornillos para",
+    "google": [
+     "mejor tornillos para madera",
+     "mejor marca para tornillos estabilizadores",
+     "mejor material para tornillos",
+     "mejor marca de tornillos para madera",
+     "mejor pegamento para tornillos"
+    ],
+    "youtube": [
+     "tornillos para maderas",
+     "tornillos para hierro"
+    ]
+   }
+  ],
+  "herramientas": [
+   {
+    "query": "taladro",
+    "google": [
+     "taladro inalambrico",
+     "taladro",
+     "taladro percutor",
+     "taladro inalambrico dewalt",
+     "taladro dewalt",
+     "taladro inalambrico total",
+     "taladro de impacto",
+     "taladro rotomartillo",
+     "taladro inalambrico makita",
+     "taladro bosch"
+    ],
+    "youtube": [
+     "taladro",
+     "taladro inalambrico",
+     "taladro talala",
+     "taladro dewalt",
+     "taladro percutor",
+     "taladro de impacto",
+     "taladro tralala",
+     "taladro total",
+     "taladro black & decker",
+     "taladro rotomartillo"
+    ]
+   },
+   {
+    "query": "mejor taladro",
+    "google": [
+     "mejor taladro inalambrico",
+     "mejor taladro inalámbrico calidad precio",
+     "mejor taladro percutor",
+     "mejor taladro",
+     "mejor taladro calidad precio",
+     "mejor taladro rotomartillo",
+     "mejor taladro percutor inalámbrico",
+     "mejor taladro percutor profesional con cable",
+     "mejor taladro atornillador calidad precio",
+     "mejor taladro percutor a bateria"
+    ],
+    "youtube": [
+     "mejor taladro inalambrico",
+     "mejor taladro percutor inalambrico",
+     "mejor taladro calidad precio",
+     "mejor taladro de temu",
+     "mejor taladro",
+     "mejor taladro rotomartillo",
+     "mejor taladro para concreto",
+     "mejor taladro percutor",
+     "mejor taladro inalambrico calidad precio",
+     "mejor taladro de impacto"
+    ]
+   },
+   {
+    "query": "precio taladro",
+    "google": [
+     "precio taladro inalambrico",
+     "precio taladro",
+     "precio taladro inalambrico dewalt",
+     "precio taladro percutor",
+     "precio taladro inalambrico makita",
+     "precio taladro dewalt",
+     "precio taladro percutor dewalt",
+     "precio taladro bosch",
+     "precio taladro makita",
+     "precio taladro black decker"
+    ],
+    "youtube": [
+     "precio taladros dewalt 20 voltios",
+     "precio de taladro rotomartillo",
+     "precio de taladro milwaukee",
+     "precio de taladro makita",
+     "precio de taladro bosch",
+     "precio de taladro truper",
+     "precio de taladro black and decker",
+     "precio de taladro dewalt",
+     "precio de taladro total",
+     "precio de taladro percutor"
+    ]
+   },
+   {
+    "query": "cómo taladro",
+    "google": [
+     "taladro como se usa",
+     "taladro como funciona",
+     "taladro como poner broca",
+     "taladro como cambiar broca",
+     "taladro como se dice en ingles",
+     "taladro cómo se escribe",
+     "taladro cómo dibujar",
+     "como usar taladro inalambrico",
+     "como usar taladro percutor",
+     "como usar taladro para paredes"
+    ],
+    "youtube": [
+     "taladro como usar",
+     "taladro como cambiar broca",
+     "taladro como poner broca",
+     "taladro como utilizar",
+     "como reparar taladro inalambrico",
+     "como desarmar taladro inalambrico",
+     "como hacer taladro de banco casero",
+     "como usar taladro inalambrico total",
+     "como destrabar taladro inalambrico",
+     "como aflojar taladro sin llave"
+    ]
+   },
+   {
+    "query": "pulidora",
+    "google": [
+     "pulidora",
+     "pulidora inalambrica",
+     "pulidora dewalt",
+     "pulidora homecenter",
+     "pulidora makita",
+     "pulidora total",
+     "pulidora inalambrica total",
+     "pulidora black and decker",
+     "pulidora bosch",
+     "pulidora truper"
+    ],
+    "youtube": [
+     "pulidora",
+     "pulidora inalambrica",
+     "pulidora dewalt",
+     "pulidora inalambrica total",
+     "pulidora total",
+     "pulidora black & decker",
+     "pulidora bauker",
+     "pulidora truper",
+     "pulidora inalambrica dewalt",
+     "pulidora bosch"
+    ]
+   },
+   {
+    "query": "mejor pulidora",
+    "google": [
+     "mejor pulidora inalambrica",
+     "mejor pulidora para autos",
+     "mejor pulidora coche calidad precio",
+     "mejor pulidora coche",
+     "mejor pulidora",
+     "mejor pulidora orbital coche",
+     "mejor pulidora de autos",
+     "mejor pulidora calidad precio",
+     "mejor pulidora orbital",
+     "mejor pulidora roto orbital"
+    ],
+    "youtube": [
+     "mejor pulidora",
+     "mejor pulidora inalambrica",
+     "mejor caladora",
+     "mejor caladora calidad precio",
+     "mejor pulidora para autos",
+     "mejor pulidora orbital",
+     "mejor pulidora roto orbital",
+     "mejor pulidora para detailing",
+     "mejor caladora para madera",
+     "la mejor pulidora para madera"
+    ]
+   },
+   {
+    "query": "precio pulidora",
+    "google": [
+     "precio pulidora",
+     "precio pulidora dewalt",
+     "precio pulidora pequeña",
+     "precio pulidora homecenter",
+     "precio pulidora inalámbrica",
+     "precio pulidora makita",
+     "precio pulidora black decker",
+     "precio pulidora total",
+     "precio pulidora truper",
+     "precio pulidora dewalt homecenter"
+    ],
+    "youtube": [
+     "precio de pulidora truper",
+     "precio de pulidoras",
+     "precio de pulidora makita",
+     "precio de pulidora dewalt",
+     "precio de pulidora black decker pequeña",
+     "precios de esmeriles"
+    ]
+   },
+   {
+    "query": "cómo pulidora",
+    "google": [
+     "pulidora como se usa",
+     "pulidora como funciona",
+     "pulidora como se dice en ingles",
+     "pulidora como se llama",
+     "pulidora como es",
+     "como usar pulidora de autos",
+     "como hacer pulidora minecraft",
+     "como desarmar pulidora dewalt",
+     "como usar pulidora de pisos",
+     "como usar pulidora orbital"
+    ],
+    "youtube": [
+     "pulidora como usar",
+     "pulidora como se usa",
+     "como usar pulidora de autos",
+     "como usar pulidora de pisos",
+     "como usar pulidora orbital",
+     "como desarmar pulidora dewalt",
+     "como usar pulidora roto orbital",
+     "como desarmar pulidora truper",
+     "como arreglar pulidora dewalt",
+     "como usar pulidora rotativa"
+    ]
+   },
+   {
+    "query": "herramientas",
+    "google": [
+     "herramientas",
+     "herramientas ofimaticas",
+     "herramientas total",
+     "herramientas digitales",
+     "herramientas del idioma",
+     "herramientas manuales",
+     "herramientas de ia",
+     "herramientas tic",
+     "herramientas de word",
+     "herramientas milwaukee"
+    ],
+    "youtube": [
+     "herramientas",
+     "herramientas silksong",
+     "herramientas total",
+     "herramientas de temu",
+     "herramientas ofimáticas",
+     "herramientas de ia",
+     "herramientas para niños",
+     "herramientas digitales",
+     "herramientas para el exito",
+     "herramientas de carpinteria"
+    ]
+   },
+   {
+    "query": "mejor herramientas",
+    "google": [
+     "mejor herramientas",
+     "mejor herramientas minecraft",
+     "mejor herramientas del mundo",
+     "mejor herramientas de electricista",
+     "mejor herramientas silksong",
+     "herramientas mejor marca",
+     "herramientas mejor que chatgpt",
+     "herramientas mejor precio",
+     "herramientas mejor valorados",
+     "herramientas mejor que excel"
+    ],
+    "youtube": [
+     "mejor herramientas de minecraft",
+     "mejor caja de herramientas calidad precio",
+     "mejor marca de herramientas",
+     "mejor kit de herramientas mecanicas",
+     "mejor encantamiento para herramientas minecraft",
+     "mejor caja de herramientas",
+     "mejor mochila para herramientas",
+     "mejor marca de herramientas inalambricas",
+     "mejor kit de herramientas",
+     "mejor carro de herramientas calidad precio"
+    ]
+   },
+   {
+    "query": "precio herramientas",
+    "google": [
+     "precio herramientas",
+     "precio herramientas total",
+     "precio herramientas de mano",
+     "precio herramientas milwaukee",
+     "precio herramientas dewalt",
+     "precio herramientas makita",
+     "precio herramientas ingco",
+     "precio herramientas bahco",
+     "precio herramientas husky",
+     "precio herramientas porta insertos para torno"
+    ],
+    "youtube": []
+   },
+   {
+    "query": "cómo herramientas",
+    "google": [
+     "como herramientas",
+     "herramientas como se escribe",
+     "herramientas como chatgpt",
+     "herramientas como kahoot",
+     "herramientas como extensión del cuerpo humano",
+     "herramientas como canva",
+     "herramientas como extensión corporal",
+     "herramientas como power bi",
+     "herramientas como trello",
+     "herramientas como chatgpt o gemini se basan en una tecnología llamada"
+    ],
+    "youtube": [
+     "como limpiar herramientas oxidadas",
+     "como hacer herramientas de netherite 1.21 bedrock",
+     "como esterilizar herramientas de uñas",
+     "como reparar herramientas en minecraft",
+     "como organizar herramientas",
+     "como conseguir herramientas de diamante con aldeanos",
+     "como hacer herramientas casera",
+     "como hacer herramientas en minecraft",
+     "como limpiar herramientas electricas",
+     "como subir herramientas albion"
+    ]
+   }
+  ],
+  "muebles": [
+   {
+    "query": "mueble para",
+    "google": [
+     "mueble para tv",
+     "mueble para baño",
+     "mueble para cocina",
+     "mueble para lavamanos",
+     "mueble para baño lavamanos",
+     "mueble para zapatos",
+     "mueble para tv flotante",
+     "mueble para sala",
+     "mueble para tv alkosto",
+     "mueble para microondas"
+    ],
+    "youtube": [
+     "mueble para tv",
+     "mueble para lavamanos",
+     "mueble para baño",
+     "mueble para televisor",
+     "mueble para zapatos",
+     "mueble para cocina",
+     "mueble para maquina de coser",
+     "mueble para lavamanos de baño",
+     "mueble para tv en drywall",
+     "mueble para tv en pvc"
+    ]
+   },
+   {
+    "query": "mejor mueble para",
+    "google": [
+     "mejor mueble para impresora 3d",
+     "mejor mueble para cocina",
+     "mejor mueble para tv",
+     "mejor mueble para vinilos",
+     "el mejor mueble para guardar juguetes",
+     "mejor material para mueble de cocina",
+     "mejor madera para mueble camper",
+     "mejor material para mueble de baño",
+     "mejor.madera para mueble",
+     "mejor madera para mueble de cocina"
+    ],
+    "youtube": [
+     "el mejor mueble para tv",
+     "el mejor mueble para el taller"
+    ]
+   },
+   {
+    "query": "closet",
+    "google": [
+     "closet",
+     "closet homecenter",
+     "closet de madera",
+     "closet alkosto",
+     "closet armable",
+     "closet modernos",
+     "closet pequeño",
+     "closet de pared",
+     "closet tienda",
+     "closet plastico"
+    ],
+    "youtube": [
+     "closet",
+     "closet en drywall",
+     "closet en pvc",
+     "closet de madera",
+     "closet de melamina",
+     "closet michael jackson",
+     "closet armable",
+     "closet con puertas corredizas",
+     "closets modernos",
+     "closet homecenter"
+    ]
+   },
+   {
+    "query": "mejor closet",
+    "google": [
+     "mejor closet",
+     "closet mejor valorados",
+     "closet mejor precio",
+     "closet mejor calidad",
+     "el mejor closet del mundo",
+     "el mejor closet armable",
+     "que es mejor closet de madera o tablaroca",
+     "mejor material para closet",
+     "mejor madera para closet",
+     "que es mejor closet de melamina o tablaroca"
+    ],
+    "youtube": []
+   },
+   {
+    "query": "escritorio",
+    "google": [
+     "escritorio",
+     "escritorios homecenter",
+     "escritorio remoto",
+     "escritorio remoto de chrome",
+     "escritorio en l",
+     "escritorio para niños",
+     "escritorio gamer",
+     "escritorio ikea",
+     "escritorios de oficina",
+     "escritorio pequeño"
+    ],
+    "youtube": [
+     "escritorio",
+     "escritorio plegable",
+     "escritorio gamer",
+     "escritorio de madera",
+     "escritorio flotante",
+     "escritorios modernos",
+     "escritorio elevable",
+     "escritorio remoto chrome",
+     "escritorio en l",
+     "escritorio remoto windows 11"
+    ]
+   },
+   {
+    "query": "mejor escritorio",
+    "google": [
+     "mejor escritorio elevable",
+     "mejor escritorio gamer",
+     "mejor escritorio elevable calidad precio",
+     "mejor escritorio remoto",
+     "mejor escritorio remoto gratuito",
+     "mejor escritorio",
+     "mejor escritorio linux",
+     "mejor escritorio elevable 2026",
+     "mejor escritorio calidad precio",
+     "mejor escritorio ikea"
+    ],
+    "youtube": [
+     "mejor escritorio gamer",
+     "mejor escritorio para pc",
+     "mejor escritorio linux",
+     "mejor escritorio cachyos",
+     "mejor escritorio",
+     "mejor escritorio elevable",
+     "mejor escritorio remoto",
+     "mejor escritorio gamer calidad precio",
+     "mejor escritorio para arch linux",
+     "mejor escritorio ikea"
+    ]
+   }
+  ],
+  "jardinería": [
+   {
+    "query": "plantas de interior",
+    "google": [
+     "plantas de interior",
+     "plantas de interior poca luz",
+     "plantas de interior y sus nombres",
+     "plantas de interior grandes",
+     "plantas de interior resistentes",
+     "plantas de interior con flores",
+     "plantas de interior fotos y nombres",
+     "plantas de interior que no necesitan luz",
+     "plantas de interior no toxicas para gatos",
+     "plantas de interior de hojas grandes"
+    ],
+    "youtube": [
+     "plantas de interior",
+     "plantas de interior con poca luz",
+     "plantas de interior con flores",
+     "plantas de interior de hojas grandes",
+     "plantas de interior pequeñas",
+     "plantas de interiores para casa",
+     "plantas de interior y sus nombres",
+     "plantas de interior que necesitan poca luz",
+     "plantas de interior colgantes",
+     "plantas de interior grandes"
+    ]
+   },
+   {
+    "query": "mejor plantas de interior",
+    "google": [
+     "mejor plantas de interior",
+     "mejor fertilizante para plantas de interior",
+     "mejor tierra para plantas de interior",
+     "mejor sustrato para plantas de interior",
+     "mejor fungicida para plantas de interior",
+     "mejor luz para plantas de interior",
+     "mejor insecticida para plantas de interior",
+     "mejor mezcla para plantas de interior",
+     "mejor libro de plantas de interior",
+     "mejor hora para regar plantas de interior"
+    ],
+    "youtube": [
+     "la mejor tierra para plantas de interior",
+     "el mejor sustrato para plantas de interior",
+     "20 plantas de interior mejor que los ambientadores",
+     "mejor sustrato para plantas de interior",
+     "mejores plantas de interior"
+    ]
+   },
+   {
+    "query": "jardín vertical",
+    "google": [
+     "jardín vertical",
+     "jardín vertical artificial",
+     "jardín vertical natural",
+     "jardín vertical homecenter",
+     "jardín vertical bogotá",
+     "jardín vertical en pared exterior",
+     "jardín vertical artificial exterior",
+     "jardín vertical exterior",
+     "jardín vertical leroy merlin",
+     "jardín vertical artificial ikea"
+    ],
+    "youtube": [
+     "jardín vertical",
+     "jardín vertical casero",
+     "jardín vertical artificial",
+     "jardín vertical interior",
+     "jardín vertical con botellas de plástico recicladas",
+     "jardín vertical con palets",
+     "jardín vertical de bricolaje",
+     "jardin vertical artificial exterior",
+     "jardin vertical artificial instalacion",
+     "jardin vertical suculentas"
+    ]
+   },
+   {
+    "query": "mejor jardín vertical",
+    "google": [
+     "mejor jardin vertical",
+     "mejor jardin vertical artificial"
+    ],
+    "youtube": [
+     "montaje jardin vertical",
+     "jardin vertical para balcon"
+    ]
+   },
+   {
+    "query": "materas",
+    "google": [
+     "materas",
+     "materas en cemento",
+     "materas homecenter",
+     "materas decorativas",
+     "materas plasticas",
+     "materas modernas",
+     "materas grandes",
+     "materas de barro",
+     "materas en material reciclable",
+     "materas dollarcity"
+    ],
+    "youtube": [
+     "materas en cemento",
+     "materas",
+     "materas reciclables",
+     "materas con material reciclable",
+     "materas con tarros de soflan",
+     "materas con llantas",
+     "materas en crochet",
+     "materas con tapas de gaseosa",
+     "materas con llantas de carro",
+     "materas de concreto"
+    ]
+   },
+   {
+    "query": "mejor materas",
+    "google": [
+     "materas mejor valorados"
+    ],
+    "youtube": [
+     "mejor meire"
+    ]
+   }
+  ],
+  "DIY": [
+   {
+    "query": "cómo hacer",
+    "google": [
+     "cómo hacer",
+     "cómo hacer un sticker con sonido",
+     "cómo hacer stickers con sonido en whatsapp",
+     "cómo hacer un arroz con leche",
+     "cómo hacer el color café",
+     "cómo hacer una encuesta en whatsapp",
+     "cómo hacer un arroz con pollo",
+     "cómo hacer una carta",
+     "cómo hacer slime",
+     "cómo hacer una torta de banano"
+    ],
+    "youtube": [
+     "cómo hacer slime",
+     "cómo hacer",
+     "cómo hacer un avión de papel",
+     "cómo hacer un squishy",
+     "cómo hacer squishies",
+     "cómo hacer dibujos",
+     "cómo hacer una cometa",
+     "cómo hacer squishies de papel",
+     "cómo hacer un squishy de papel",
+     "cómo hacer uñas de papel"
+    ]
+   },
+   {
+    "query": "mejor cómo hacer",
+    "google": [
+     "cómo hacer mejor",
+     "como hacer mejor la digestión",
+     "como hacer mejor del baño",
+     "como hacer mejor la letra",
+     "como hacer mejor persona",
+     "como hacer mejor amigo en instagram",
+     "como hacer mejor cada dia",
+     "como hacer mejor amigo en animal crossing",
+     "como hacer mejor tortilla de patatas",
+     "como hacer mejor avion de papel"
+    ],
+    "youtube": [
+     "cómo hacer mejor portero",
+     "como hacer mejor la letra",
+     "como hacer mejor las dominadas",
+     "cómo hacer mejor avión de papel",
+     "como hacer mejor la bicicleta",
+     "como hacer mejor persona cada dia",
+     "como hacerlo mejor",
+     "como hacer mejor la cejilla en guitarra",
+     "cómo hacer mejor en free fire",
+     "cómo hacer mejor estudiante"
+    ]
+   },
+   {
+    "query": "diy",
+    "google": [
+     "diy",
+     "diyei",
+     "diy vape",
+     "diyons",
+     "diyarbakir",
+     "diyday",
+     "diyons sport",
+     "diyey",
+     "digimon",
+     "diyu"
+    ],
+    "youtube": [
+     "diy",
+     "diy iphone ir",
+     "diye",
+     "diy fidget",
+     "diyei tiesto",
+     "diy halloween costumes",
+     "diy concrete porch steps",
+     "diy squishy",
+     "digimon",
+     "diy vendin machin"
+    ]
+   },
+   {
+    "query": "mejor diy",
+    "google": [
+     "mejor diyei del mundo",
+     "mejor diyei"
+    ],
+    "youtube": [
+     "mejor diyei del mundo",
+     "el mejor diyei",
+     "el mejor diyei de mexico",
+     "el mejor diyei de venezuela",
+     "mejor esquetemarches"
+    ]
+   }
+  ],
+  "mejoramiento del hogar": [
+   {
+    "query": "organizador",
+    "google": [
+     "organizador de zapatos",
+     "organizador",
+     "organizador de baño",
+     "organizador grafico",
+     "organizador de juguetes",
+     "organizador de maquillaje",
+     "organizador de cocina",
+     "organizador de ropa",
+     "organizadores plasticos",
+     "organizadores"
+    ],
+    "youtube": [
+     "organizador de zapatos",
+     "organizador de baño",
+     "organizadores graficos",
+     "organizador de carton",
+     "organizador",
+     "organizador de cocina",
+     "organizador de herramientas",
+     "organizador de ropa",
+     "organizador de escritorio",
+     "organizador de papel"
+    ]
+   },
+   {
+    "query": "mejor organizador",
+    "google": [
+     "mejor organizador de tareas",
+     "mejor organizador de maquillaje",
+     "mejor organizador de fotos",
+     "mejor organizador de zapatos",
+     "mejor organizador de tareas gratis",
+     "mejor organizador de viajes",
+     "mejor organizador de cables",
+     "mejor organizador de fotos para windows",
+     "mejor organizador",
+     "mejor organizador de eventos"
+    ],
+    "youtube": [
+     "mejor organizador de tareas",
+     "mejor organizador de herramientas"
+    ]
+   },
+   {
+    "query": "lámpara",
+    "google": [
+     "lámparas de techo",
+     "lámpara",
+     "lámparas homecenter de techo",
+     "lámpara led",
+     "lámpara es a mis pies tu palabra y lumbrera a mi camino",
+     "lámpara solar",
+     "lámparas de techo led",
+     "lámparas solares",
+     "lámparas solares para exteriores",
+     "lámpara de lava"
+    ],
+    "youtube": [
+     "lámpara es a mis pies tu palabra",
+     "lámpara",
+     "lámpara de lava",
+     "lámpara de lava casera",
+     "lámparas solares",
+     "lámpara de aladino",
+     "lámpara casera",
+     "lámpara de limpiapipas",
+     "lámparas led",
+     "lámpara a mis pies"
+    ]
+   },
+   {
+    "query": "mejor lámpara",
+    "google": [
+     "mejor lámpara solar para exterior",
+     "mejor lámpara mata mosquitos",
+     "mejor lampara para uñas",
+     "mejor lámpara para bicicleta",
+     "mejor lámpara para coser",
+     "mejor lámpara de uñas profesional",
+     "mejor lámpara solar interior",
+     "mejor lámpara antimosquitos ocu"
+    ],
+    "youtube": [
+     "mejor lámpara solar exterior",
+     "mejor lampara de mano",
+     "mejor lampara para bicicleta",
+     "mejor lampara mata mosquitos",
+     "mejor lampara de cabeza",
+     "mejor lampara de escritorio",
+     "mejor lampara para uñas",
+     "mejor lampara solar exterior mexico",
+     "mejor lampara para mosquitos",
+     "mejor lampara tactica"
+    ]
+   },
+   {
+    "query": "cortinas",
+    "google": [
+     "cortinas",
+     "cortinas black out",
+     "cortinas navideñas",
+     "cortinas para sala",
+     "cortinas homecenter",
+     "cortinas de luces navideñas",
+     "cortinas para habitaciones",
+     "cortinas de cumpleaños",
+     "cortinas ikea",
+     "cortinas para ventanas"
+    ],
+    "youtube": [
+     "cortinas para sala",
+     "cortinas",
+     "cortinas para cocina",
+     "cortinas navideñas",
+     "cortinas a crochet",
+     "cortinas para dormitorio",
+     "cortinas de humo",
+     "cortinas de champeta para animar",
+     "cortinas en macrame",
+     "cortinas de navidad"
+    ]
+   },
+   {
+    "query": "mejor cortinas",
+    "google": [
+     "mejor cortinas o estores",
+     "mejor cortinas",
+     "cortinas mejor valorados",
+     "cortinas mejor.precio",
+     "mejor tienda cortinas barcelona",
+     "es mejor cortinas o persianas",
+     "mejor empresa cortinas de cristal",
+     "mejor material cortinas",
+     "mejor tela cortinas",
+     "que es mejor cortinas o roller"
+    ],
+    "youtube": [
+     "que es mejor cortinas o persianas",
+     "mejores cortinas",
+     "mejores persianas para ventanas"
+    ]
+   }
+  ],
+  "línea blanca": [
+   {
+    "query": "nevera",
+    "google": [
+     "nevera",
+     "neveras pequeñas",
+     "neveras alkosto",
+     "nevera haceb",
+     "nevera mabe",
+     "nevera samsung",
+     "neveras exito",
+     "nevera no frost",
+     "nevera challenger",
+     "nevera lg"
+    ],
+    "youtube": [
+     "nevera",
+     "neveras haceb",
+     "nevera mabe",
+     "nevera challenger",
+     "nevera mabe no enfria abajo",
+     "nevera whirlpool",
+     "nevera samsung",
+     "nevera electrolux",
+     "nevera mabe no congela",
+     "nevera vacia"
+    ]
+   },
+   {
+    "query": "mejor nevera",
+    "google": [
+     "mejor nevera calidad precio",
+     "mejor nevera en colombia",
+     "mejor nevera",
+     "mejor nevera calidad precio colombia",
+     "mejor nevera calidad precio 2026",
+     "mejor nevera portatil",
+     "mejor nevera combi calidad precio",
+     "mejor nevera para camper",
+     "mejor nevera compresor 12v",
+     "mejor nevera americana calidad precio"
+    ],
+    "youtube": [
+     "mejor nevera 2026",
+     "mejor nevera",
+     "mejor nevera calidad precio 2025 colombia",
+     "mejor nevera portatil",
+     "mejor nevera para camping",
+     "mejor nevera camper",
+     "mejor nevera compresor camper",
+     "mejor nevera camping",
+     "mejor nevera combi 2026",
+     "mejor nevera playa"
+    ]
+   },
+   {
+    "query": "precio nevera",
+    "google": [
+     "precio neveras",
+     "precio nevera pequeña",
+     "precio neveras haceb",
+     "precio neveras alkosto",
+     "precio nevera mabe",
+     "precio nevera challenger",
+     "precio neveras exito",
+     "precio nevera haceb 226 litros",
+     "precio nevera samsung",
+     "precio nevera apartamentera"
+    ],
+    "youtube": [
+     "precio de neveras pequeñas",
+     "precio de neveras en alkosto",
+     "precio de neveras",
+     "precios de neveras nuevas",
+     "precios de congeladores"
+    ]
+   },
+   {
+    "query": "cómo nevera",
+    "google": [
+     "como nevera y lavadora",
+     "nevera como se escribe",
+     "nevera como funciona",
+     "nevera cómo se dice en inglés",
+     "nevera como enfria mas",
+     "nevera cómo se escribe en inglés",
+     "nevera como se dice en españa",
+     "nevera como organizar",
+     "como limpiar nevera por dentro",
+     "como resetear nevera haier"
+    ],
+    "youtube": [
+     "nevera como funciona",
+     "como limpiar nevera por dentro",
+     "como arreglar nevera que no enfria",
+     "como resetear nevera samsung inverter",
+     "como configurar nevera challenger digital",
+     "como reparar nevera que no enfria abajo",
+     "como limpiar nevera samsung por dentro",
+     "como programar nevera samsung",
+     "como configurar nevera samsung digital inverter",
+     "como resetear nevera samsung"
+    ]
+   },
+   {
+    "query": "lavadora",
+    "google": [
+     "lavadora",
+     "lavadora secadora",
+     "lavadoras alkosto",
+     "lavadora samsung",
+     "lavadora lg",
+     "lavadora haceb",
+     "lavadora whirlpool",
+     "lavadora secadora samsung",
+     "lavadoras exito",
+     "lavadora secadora lg"
+    ],
+    "youtube": [
+     "lavadora samsung",
+     "lavadora whirlpool",
+     "lavadora",
+     "lavadora lg",
+     "lavadora samsung no centrifuga",
+     "lavadora lg no centrifuga",
+     "lavadora haceb",
+     "lavadora haceb no centrifuga",
+     "lavadora secadora samsung",
+     "lavadora electrolux"
+    ]
+   },
+   {
+    "query": "mejor lavadora",
+    "google": [
+     "mejor lavadora calidad precio",
+     "mejor lavadora en colombia",
+     "mejor lavadora",
+     "mejor lavadora secadora",
+     "mejor lavadora del mercado",
+     "mejor lavadora secadora 2026",
+     "mejor lavadora secadora del mercado",
+     "mejor lavadora 2026",
+     "mejor lavadora para ropa muy sucia",
+     "mejor lavadora calidad precio colombia"
+    ],
+    "youtube": [
+     "mejor lavadora 2026",
+     "mejor lavadora 2025 colombia",
+     "mejor lavadora",
+     "mejor lavadora 2026 colombia",
+     "mejor lavadora secadora",
+     "mejor lavadora secadora 2026",
+     "mejor lavadora calidad precio",
+     "mejor lavadora secadora calidad precio",
+     "mejor lavadora secadora 2025",
+     "mejor lavadora carga superior"
+    ]
+   },
+   {
+    "query": "precio lavadora",
+    "google": [
+     "precio lavadora",
+     "precio lavadoras en alkosto",
+     "precio lavadora secadora",
+     "precio lavadora samsung",
+     "precio lavadora haceb",
+     "precio lavadora whirlpool",
+     "precio lavadora lg",
+     "precio lavadoras exito",
+     "precio lavadora lg 19 kg",
+     "precio lavadora pequeña"
+    ],
+    "youtube": [
+     "precio lavadoras",
+     "lavadoras precio calidad",
+     "precio de lavadoras en aurrera",
+     "precio de lavadoras en coppel",
+     "precio de lavadora whirlpool",
+     "precio de lavadoras en bodega aurrerá",
+     "precio de lavadoras en chedraui",
+     "precio de lavadoras en elektra",
+     "precio de lavadora samsung",
+     "precio de lavadora y secadora"
+    ]
+   },
+   {
+    "query": "cómo lavadora",
+    "google": [
+     "como lavadora funciona",
+     "lavadora como poner",
+     "lavadora cómo se escribe",
+     "lavadora como se usa",
+     "lavadora como limpiar",
+     "lavadora como se dice en ingles",
+     "lavadora como instalar",
+     "lavadora como lavar",
+     "lavadora como limpiar filtro",
+     "lavadora como desbloquear"
+    ],
+    "youtube": [
+     "lavadora como funciona",
+     "lavadora como usar",
+     "lavadora como poner",
+     "lavadora como arreglar",
+     "lavadora como instalar",
+     "lavadora como limpiar",
+     "lavadora como lavar",
+     "lavadora como conectar",
+     "lavadora como lavar ropa",
+     "como reiniciar lavadora whirlpool"
+    ]
+   },
+   {
+    "query": "estufa",
+    "google": [
+     "estufa de empotrar",
+     "estufa",
+     "estufas a gas",
+     "estufa electrica",
+     "estufa con horno",
+     "estufa 4 puestos",
+     "estufas haceb",
+     "estufa de induccion",
+     "estufa industrial",
+     "estufas alkosto"
+    ],
+    "youtube": [
+     "estufas de leña",
+     "estufa de aceite",
+     "estufa de induccion",
+     "estufa rocket",
+     "estufa electrica",
+     "estufa",
+     "estufas empotradas",
+     "estufa de gasolina",
+     "estufas que trabajan con aceite quemado",
+     "estufas ecologicas"
+    ]
+   },
+   {
+    "query": "mejor estufa",
+    "google": [
+     "mejor estufa de induccion",
+     "mejor estufa eléctrica bajo consumo",
+     "mejor estufa de gas",
+     "mejor estufa de gas calidad precio",
+     "mejor estufa de gas ocu",
+     "mejor estufa de gas butano",
+     "mejor estufa de gas llama azul según la ocu",
+     "mejor estufa de pellets",
+     "mejor estufa de gas para interior",
+     "mejor estufa de leña calidad precio"
+    ],
+    "youtube": [
+     "mejor estufa",
+     "mejor estufa para camping",
+     "mejor estufa de induccion",
+     "mejor estufa empotrable",
+     "mejor estufa electrica bajo consumo",
+     "mejor estufa electrica",
+     "mejor estufa con horno",
+     "mejor estufa de gas",
+     "mejor estufa de gas 2025",
+     "mejor estufa calidad precio"
+    ]
+   },
+   {
+    "query": "precio estufa",
+    "google": [
+     "precio estufa 4 puestos",
+     "precio estufa de empotrar",
+     "precio estufa",
+     "precio estufa haceb 4 puestos",
+     "precio estufa electrica 2 puestos",
+     "precio estufas a gas",
+     "precio estufa con horno",
+     "precio estufa abba 4 puestos",
+     "precio estufa electrica",
+     "precio estufa 4 puestos con horno"
+    ],
+    "youtube": [
+     "precio de estufas a gas",
+     "precio de estufas en coppel",
+     "precio de estufas",
+     "precio de estufas en elektra",
+     "precio de estufa eléctrica",
+     "precio de estufas de leña",
+     "precio de estufas en walmart",
+     "precio de estufa de mesa",
+     "precio de estufas industriales",
+     "precio de estufa mabe"
+    ]
+   },
+   {
+    "query": "cómo estufa",
+    "google": [
+     "estufa cómo se dice en inglés",
+     "estufa como se escribe",
+     "estufa como se dice en españa",
+     "estufa cómo se escribe en inglés",
+     "estufa como prender",
+     "estufa como limpiar",
+     "estufa cómo se dice",
+     "estufa cómo funciona",
+     "como limpiar estufa de vidrio negro",
+     "como hacer estufas a leña de ladrillos"
+    ],
+    "youtube": [
+     "como hacer estufa de alcohol",
+     "como prender estufa a parafina",
+     "como limpiar estufa de vidrio negro",
+     "como prender estufa gas",
+     "como destapar estufa a gas",
+     "como hacer estufa de leña casera",
+     "como hacer estufa rocket",
+     "como arreglar estufa electrica",
+     "como instalar estufa empotrable",
+     "como limpiar estufas de acero inoxidable"
+    ]
+   },
+   {
+    "query": "horno",
+    "google": [
+     "horno microondas",
+     "horno",
+     "horno electrico",
+     "horno a gas",
+     "hornos pizza",
+     "horno tostador kalley",
+     "horno tostador",
+     "horno para pizza",
+     "horno freidora de aire",
+     "horno kalley"
+    ],
+    "youtube": [
+     "horno",
+     "horno tostador kalley",
+     "horno automatico minecraft",
+     "horno de barro",
+     "horno electrico",
+     "horno solar casero",
+     "horno air fryer kalley",
+     "horno freidora de aire oster",
+     "horno de leña",
+     "horno solar"
+    ]
+   },
+   {
+    "query": "mejor horno",
+    "google": [
+     "mejor horno microondas calidad precio",
+     "mejor horno freidora de aire",
+     "mejor horno calidad precio",
+     "mejor horno calidad precio ocu",
+     "mejor horno electrico",
+     "mejor horno de microondas",
+     "mejor horno para pizza en casa",
+     "mejor horno calidad-precio 2026",
+     "mejor horno",
+     "mejor horno sobremesa ocu"
+    ],
+    "youtube": [
+     "mejor horno electrico",
+     "mejor horno freidora de aire",
+     "mejor horno microondas",
+     "mejor horno para panaderia",
+     "mejor horno para reposteria",
+     "mejor horno",
+     "mejor horno microondas 2026",
+     "mejor horno para casa",
+     "mejor horno para pizza",
+     "mejor horno de conveccion"
+    ]
+   },
+   {
+    "query": "precio horno",
+    "google": [
+     "precio horno microondas",
+     "precio horno",
+     "precio horno microondas kalley",
+     "precio horno electrico",
+     "precio horno de panaderia",
+     "precio horno tostador kalley",
+     "precio horno tostador home elements 9 litros",
+     "precio horno tostador",
+     "precio horno microondas alkosto",
+     "precio horno josper"
+    ],
+    "youtube": [
+     "precio de horno eléctrico",
+     "precio de hornos para panaderia",
+     "precio de horno de microondas",
+     "precio de horno para pan",
+     "precio de horno para pizza",
+     "precio de horno para polleria",
+     "precio de hornos"
+    ]
+   },
+   {
+    "query": "cómo horno",
+    "google": [
+     "hornocal como llegar",
+     "hornopirén como llegar",
+     "horno como se escribe",
+     "horno como limpiar",
+     "horno como se dice en ingles",
+     "horno como prender",
+     "horno como hacer",
+     "horno como hacer minecraft",
+     "horno como se escribe en ingles",
+     "como limpiar horno electrico"
+    ],
+    "youtube": [
+     "horno como prender",
+     "como hacer horno de barro",
+     "como hacer horno de ladrillo",
+     "como limpiar horno electrico",
+     "como hacer horno de barro y ladrillo",
+     "como prender horno de estufa mabe",
+     "como limpiar horno",
+     "como usar horno electrico",
+     "como hacer horno de leña",
+     "como limpiar horno muy sucio y quemado"
+    ]
+   },
+   {
+    "query": "freidora de aire",
+    "google": [
+     "freidora de aire",
+     "freidora de aire oster",
+     "freidora de aire ninja",
+     "freidora de aire kalley",
+     "freidora de aire alkosto",
+     "freidora de aire de vidrio",
+     "freidora de aire imusa",
+     "freidora de aire black and decker",
+     "freidora de aire universal",
+     "freidora de aire ara"
+    ],
+    "youtube": [
+     "freidora de aire",
+     "freidora de aire oster",
+     "freidora de aire ninja",
+     "freidora de aire imusa",
+     "freidora de aire hoffen digital",
+     "freidora de aire de vidrio",
+     "freidora de aire black & decker",
+     "freidora de aire oster 4 litros",
+     "freidora de aire ninja crispi",
+     "freidora de aire oster 3.8 litros"
+    ]
+   },
+   {
+    "query": "mejor freidora de aire",
+    "google": [
+     "mejor freidora de aire",
+     "mejor freidora de aire en colombia",
+     "mejor freidora de aire 2026",
+     "mejor freidora de aire calidad precio",
+     "mejor freidora de aire ocu",
+     "mejor freidora de aire de cristal",
+     "mejor freidora de aire profeco 2026",
+     "mejor freidora de aire sin bpa y pfoa",
+     "mejor freidora de aire del mercado",
+     "mejor freidora de aire en argentina"
+    ],
+    "youtube": [
+     "mejor freidora de aire",
+     "mejor freidora de aire 2026",
+     "mejor freidora de aire calidad precio",
+     "mejor freidora de aire 2025",
+     "mejor freidora de aire ninja",
+     "mejor freidora de aire doble",
+     "mejor freidora de aire oster",
+     "mejor freidora de aire argentina",
+     "mejor freidora de aire de cristal",
+     "mejor freidora de aire 2025 mexico"
+    ]
+   },
+   {
+    "query": "precio freidora de aire",
+    "google": [
+     "precio freidora de aire",
+     "precio freidora de aire oster",
+     "precio freidora de aire imusa",
+     "precio freidora de aire oster 4 litros",
+     "precio freidora de aire black and decker",
+     "precio freidora de aire imusa 3.5 litros",
+     "precio freidora de aire ninja",
+     "precio freidora de aire atma",
+     "precio freidora de aire gourmia",
+     "precio freidora de aire cosori"
+    ],
+    "youtube": [
+     "precio freidora de aire",
+     "precio freidora de aire oster",
+     "freidora de aire precio calidad",
+     "qué precio tiene la freidora de aire",
+     "mejor freidora de aire calidad precio",
+     "es recomendable la freidora de aire"
+    ]
+   },
+   {
+    "query": "cómo freidora de aire",
+    "google": [
+     "como usar freidora de aire",
+     "como limpiar freidora de aire",
+     "como limpiar freidora de aire por dentro",
+     "como funciona freidora de aire",
+     "como precalentar freidora de aire",
+     "como usar freidora de aire por primera vez",
+     "como cocinar freidora de aire",
+     "como usar freidora de aire para hacer papas fritas",
+     "como usar freidora de aire cuk gadnic",
+     "como limpiar freidora de aire resistencia"
+    ],
+    "youtube": [
+     "como usar freidora de aire",
+     "como limpiar freidora de aire",
+     "como usar freidora de aire oster",
+     "como usar freidora de aire gourmia",
+     "como usar freidora de aire ninja",
+     "como funciona freidora de aire",
+     "como usar freidora de aire atma",
+     "como usar freidora de aire black decker",
+     "como reparar freidora de aire",
+     "como precalentar freidora de aire"
+    ]
+   },
+   {
+    "query": "aire acondicionado",
+    "google": [
+     "aire acondicionado",
+     "aire acondicionado portatil",
+     "aire acondicionado inverter",
+     "aire acondicionado olimpo",
+     "aire acondicionado midea",
+     "aire acondicionado con panel solar",
+     "aire acondicionado solar",
+     "aire acondicionado 12000 btu",
+     "aire acondicionado 110v",
+     "aire acondicionado mabe"
+    ],
+    "youtube": [
+     "aire acondicionado portatil",
+     "aire acondicionado",
+     "aire acondicionado casero",
+     "aire acondicionado portatil wurden",
+     "aire acondicionado portatil kalley",
+     "aire acondicionado mabe",
+     "aire acondicionado midea",
+     "aire acondicionado de ventana",
+     "aire acondicionado con paneles solares",
+     "aire acondicionado inverter"
+    ]
+   },
+   {
+    "query": "mejor aire acondicionado",
+    "google": [
+     "mejor aire acondicionado",
+     "mejor aire acondicionado portátil",
+     "mejor aire acondicionado inverter",
+     "mejor aire acondicionado calidad precio",
+     "mejor aire acondicionado en colombia",
+     "mejor aire acondicionado inverter calidad precio",
+     "mejor aire acondicionado casero",
+     "mejor aire acondicionado para dos habitaciones",
+     "mejor aire acondicionado portátil chile",
+     "mejor aire acondicionado portátil sin tubo"
+    ],
+    "youtube": [
+     "mejor aire acondicionado portatil",
+     "mejor aire acondicionado colombia",
+     "mejor aire acondicionado",
+     "mejor aire acondicionado portatil colombia",
+     "mejor aire acondicionado calidad precio",
+     "mejor aire acondicionado para casa",
+     "mejor aire acondicionado portatil calidad precio",
+     "mejor aire acondicionado portatil 2026",
+     "mejor aire acondicionado inverter 2026",
+     "mejor aire acondicionado inverter"
+    ]
+   },
+   {
+    "query": "precio aire acondicionado",
+    "google": [
+     "precio aire acondicionado",
+     "precio aire acondicionado portatil",
+     "precio aire acondicionado de 12000 btu",
+     "precio aire acondicionado de 9000 btu",
+     "precio aire acondicionado olimpo",
+     "precio aire acondicionado de 24000 btu",
+     "precio aire acondicionado solar",
+     "precio aire acondicionado de 18000 btu",
+     "precio aire acondicionado inverter 12000 btu",
+     "precio aire acondicionado inverter"
+    ],
+    "youtube": [
+     "precio aire acondicionado",
+     "precio de aire acondicionado portátil",
+     "precio de aire acondicionado de ventana",
+     "precio instalacion aire acondicionado en casa",
+     "precio de aire acondicionado split",
+     "precio de aire acondicionado inverter",
+     "precio de gas para aire acondicionado",
+     "precio de mantenimiento de aire acondicionado"
+    ]
+   },
+   {
+    "query": "cómo aire acondicionado",
+    "google": [
+     "como instalar aire acondicionado",
+     "como limpiar aire acondicionado",
+     "como funciona aire acondicionado en modo calor",
+     "como instalar aire acondicionado split",
+     "como poner aire acondicionado en modo calor",
+     "como poner aire acondicionado en calor",
+     "como funciona aire acondicionado",
+     "como recargar aire acondicionado",
+     "como instalar aire acondicionado portatil",
+     "como poner aire acondicionado en frio"
+    ],
+    "youtube": [
+     "como instalar aire acondicionado",
+     "como limpiar aire acondicionado",
+     "como cargar aire acondicionado de auto",
+     "como poner aire acondicionado a un carro",
+     "como hacer aire acondicionado casero",
+     "como instalar aire acondicionado portatil",
+     "como sacar aire acondicionado sin perder gas",
+     "como limpiar aire acondicionado de ventana",
+     "como lavar aire acondicionado split",
+     "como funciona aire acondicionado"
+    ]
+   },
+   {
+    "query": "lavavajillas",
+    "google": [
+     "lavavajillas",
+     "lavavajillas electrolux",
+     "lavavajillas portatil",
+     "lavavajillas samsung",
+     "lavavajillas pequeño",
+     "lavavajillas challenger",
+     "lavavajillas en ingles",
+     "lavavajillas whirlpool",
+     "lavavajillas lg",
+     "lavavajillas electrolux 40 piezas"
+    ],
+    "youtube": [
+     "lavavajillas",
+     "lavavajillas electrolux",
+     "lavavajillas samsung",
+     "lavavajillas electrolux 40 piezas",
+     "lavavajillas portatil",
+     "lavavajillas whirlpool",
+     "lavavajillas challenger",
+     "lavavajillas electrolux 50 piezas",
+     "lavavajillas portátil electrolux 40 piezas ehff08e6msbzg gris",
+     "lavavajillas portatil electrolux"
+    ]
+   },
+   {
+    "query": "mejor lavavajillas",
+    "google": [
+     "mejor lavavajillas calidad precio",
+     "mejor lavavajillas",
+     "mejor lavavajillas casero",
+     "mejor lavavajillas calidad-precio ocu",
+     "mejor lavavajillas calidad-precio 2026",
+     "mejor lavavajillas 2026",
+     "mejor lavavajillas 45 cm calidad precio",
+     "mejor lavavajillas integrable calidad precio",
+     "mejor lavavajillas 45 cm",
+     "mejor lavavajillas del mercado"
+    ],
+    "youtube": [
+     "mejor lavavajillas",
+     "mejor lavavajillas calidad precio",
+     "mejor lavavajillas 2026",
+     "mejor lavavajillas 45 cm",
+     "mejor lavavajillas 2025",
+     "mejor lavavajillas en argentina",
+     "mejor lavavajillas calidad precio 2026",
+     "mejor lavavajillas bosch",
+     "mejor lavavajillas calidad precio 2025",
+     "la mejor lavavajillas del mercado"
+    ]
+   },
+   {
+    "query": "precio lavavajillas",
+    "google": [
+     "precio lavavajillas",
+     "precio lavavajillas colombia",
+     "precio lavavajillas balay",
+     "precio lavavajillas bosch",
+     "precio lavavajillas pequeño",
+     "precio lavavajillas 45 cm",
+     "precio lavavajillas mercadona",
+     "precio lavavajillas siemens",
+     "precio lavavajillas miele",
+     "precio lavavajillas industrial"
+    ],
+    "youtube": [
+     "precio de lavavajillas",
+     "precio de lavaplatos",
+     "probando lavavajillas"
+    ]
+   },
+   {
+    "query": "cómo lavavajillas",
+    "google": [
+     "lavavajillas como funciona",
+     "lavavajillas como se escribe",
+     "lavavajillas como se instala",
+     "lavavajillas como se usa",
+     "lavavajillas como elegir",
+     "lavavajillas como funciona por dentro",
+     "lavavajillas como limpiarlo",
+     "lavavajillas como se conecta",
+     "lavavajillas como calienta el agua",
+     "lavavajillas como poner"
+    ],
+    "youtube": [
+     "lavavajillas como funciona",
+     "lavavajillas como usar",
+     "lavavajillas como instalar",
+     "lavavajillas como funciona por dentro",
+     "lavavajillas como elegir",
+     "como limpiar lavavajillas por dentro",
+     "como usar lavavajillas whirlpool",
+     "como poner lavavajillas",
+     "como hacer lavavajillas liquido",
+     "como hacer lavavajillas casero"
+    ]
+   },
+   {
+    "query": "microondas",
+    "google": [
+     "microondas",
+     "microondas alkosto",
+     "microondas samsung",
+     "microondas haceb",
+     "microondas whirlpool",
+     "microondas kalley",
+     "microondas mabe",
+     "microondas electrolux",
+     "microondas lg",
+     "microondas precio"
+    ],
+    "youtube": [
+     "microondas",
+     "microondas whirlpool",
+     "microondas samsung",
+     "microondas no calienta",
+     "microondas electrolux",
+     "microondas haceb",
+     "microondas whirlpool no calienta",
+     "microondas kalley",
+     "microondas prende pero no calienta",
+     "microondas lg"
+    ]
+   },
+   {
+    "query": "mejor microondas",
+    "google": [
+     "mejor microondas 2026",
+     "mejor microondas",
+     "mejor microondas calidad precio",
+     "mejor microondas ocu",
+     "mejor microondas calidad precio 2026",
+     "mejor microondas con air fryer",
+     "mejor microondas profeco 2026",
+     "mejor microondas calidad precio xataka",
+     "mejor microondas integrable calidad precio",
+     "mejor microondas del mercado"
+    ],
+    "youtube": [
+     "mejor microondas calidad precio 2026",
+     "mejor microondas",
+     "mejor microondas calidad precio",
+     "mejor microondas 2026",
+     "mejor microondas samsung",
+     "mejor microondas calidad precio 2025",
+     "mejor tortilla microondas",
+     "mejor horno microondas 2026",
+     "mejor horno microondas",
+     "mejor horno microondas 2025"
+    ]
+   },
+   {
+    "query": "precio microondas",
+    "google": [
+     "precio microondas",
+     "precio microondas kalley",
+     "precio microondas haceb",
+     "precio microondas samsung",
+     "precio microondas whirlpool",
+     "precio microondas electrolux",
+     "precio microondas pequeño",
+     "precio microondas walmart",
+     "precio microondas bgh",
+     "precio microondas carrefour"
+    ],
+    "youtube": [
+     "precio microondas",
+     "precios de microondas samsung"
+    ]
+   },
+   {
+    "query": "cómo microondas",
+    "google": [
+     "como microondas funciona",
+     "microondas como se escribe",
+     "microondas cómo se dice en inglés",
+     "microondas como limpiar",
+     "microondas como descongelar",
+     "microondas cómo se escribe en inglés",
+     "microondas como calentar",
+     "microondas como descongelar carne",
+     "microondas como arreglar",
+     "como desbloquear microondas panasonic"
+    ],
+    "youtube": [
+     "como limpiar microondas por dentro",
+     "como instalar microondas arriba de estufa",
+     "como reparar microondas que no calienta",
+     "como instalar microondas con extractor",
+     "como usar microondas samsung",
+     "como usar microondas whirlpool",
+     "como desbloquear microondas panasonic",
+     "como usar microondas lg smart inverter",
+     "como arreglar microondas",
+     "como reparar microondas no funciona el teclado"
+    ]
+   },
+   {
+    "query": "secadora",
+    "google": [
+     "secadora de ropa",
+     "secadora de cabello",
+     "secadora",
+     "secadora a gas",
+     "secadora remington",
+     "secadora samsung",
+     "secadora dyson",
+     "secadora de ropa portatil",
+     "secadoras de ropa a gas",
+     "secadora lg"
+    ],
+    "youtube": [
+     "secadora",
+     "secadora de ropa portatil",
+     "secadora de ropa",
+     "secadora de cafe",
+     "secadora de cabello",
+     "secadora samsung",
+     "secadora dyson",
+     "secadora lg no calienta",
+     "secadora whirlpool",
+     "secadora samsung no calienta"
+    ]
+   },
+   {
+    "query": "mejor secadora",
+    "google": [
+     "mejor secadora calidad precio",
+     "mejor secadora de ropa",
+     "mejor secadora de cabello",
+     "mejor secadora bomba de calor",
+     "mejor secadora de ropa segun profeco",
+     "mejor secadora ropa ocu",
+     "mejor secadora",
+     "mejor secadora calidad precio bomba de calor",
+     "mejor secadora de cabello segun profeco",
+     "mejor secadora de ropa calidad precio"
+    ],
+    "youtube": [
+     "mejor secadora de filamento",
+     "mejor secadora de ropa",
+     "mejor secadora a gas",
+     "mejor secadora de pelo",
+     "mejor secadora para cabello rizado",
+     "mejor secadora de cabello",
+     "mejor secadora de ropa calidad precio",
+     "mejor secadora",
+     "mejor secadora 2026",
+     "mejor secadora calidad precio"
+    ]
+   },
+   {
+    "query": "precio secadora",
+    "google": [
+     "precio secadora de ropa",
+     "precio secadora",
+     "precio secadora whirlpool",
+     "precio secadora de pelo",
+     "precio secadora bosch",
+     "precio secadora dyson",
+     "precio secadora de cabello",
+     "precio secadora de ropa electrica",
+     "precio secadora holstein",
+     "precio secadora balay"
+    ],
+    "youtube": [
+     "precio de secadoras de ropa",
+     "lavadora secadora precio",
+     "precios de secadoras de cabello",
+     "precios de lavadoras"
+    ]
+   },
+   {
+    "query": "cómo secadora",
+    "google": [
+     "secadora como funciona",
+     "secadora como usar",
+     "secadora como instalar",
+     "secadora como se escribe",
+     "secadora cómo se dice en inglés",
+     "secadora como se usa",
+     "secadora como limpiar",
+     "como resetear secadora samsung",
+     "como resetear secadora lg sensor dry",
+     "como usar secadora whirlpool digital"
+    ],
+    "youtube": [
+     "secadora como funciona",
+     "secadora como instalar",
+     "como usar secadora whirlpool",
+     "como instalar secadora de gas",
+     "como desarmar secadora whirlpool",
+     "como usar secadora mabe",
+     "como limpiar secadora de ropa por dentro",
+     "como usar secadora samsung",
+     "como arreglar secadora de ropa que no gira",
+     "como instalar secadora de gas whirlpool"
+    ]
+   },
+   {
+    "query": "congelador",
+    "google": [
+     "congelador horizontal",
+     "congelador pequeño",
+     "congelador",
+     "congelador vertical",
+     "congelador en ingles",
+     "congeladores",
+     "congelador electrolux",
+     "congelador challenger",
+     "congeladores alkosto",
+     "congelador kalley"
+    ],
+    "youtube": [
+     "congelador",
+     "congelador electrolux",
+     "congelador challenger",
+     "congelador kalley",
+     "congeladores pequeños",
+     "congelador vertical",
+     "congelador horizontal",
+     "congelador kalley como funciona",
+     "congelador vertical electrolux",
+     "congeladores"
+    ]
+   },
+   {
+    "query": "mejor congelador",
+    "google": [
+     "mejor congelador vertical no frost",
+     "mejor congelador vertical calidad precio",
+     "mejor congelador vertical",
+     "mejor congelador vertical ocu",
+     "mejor congelador horizontal",
+     "mejor congelador horizontal ocu",
+     "mejor congelador calidad precio",
+     "mejor congelador vertical no frost calidad-precio",
+     "mejor congelador vertical pequeño",
+     "mejor congelador horizontal calidad precio"
+    ],
+    "youtube": [
+     "mejor congelador horizontal",
+     "mejor congelador vertical",
+     "mejor marca de congeladores horizontales"
+    ]
+   },
+   {
+    "query": "precio congelador",
+    "google": [
+     "precio congelador pequeño",
+     "precio congelador",
+     "precio congelador horizontal",
+     "precio congelador challenger 387 litros",
+     "precio congelador electrolux",
+     "precio congelador vertical",
+     "precio congelador challenger",
+     "precio congelador 200 litros",
+     "precio congelador electrolux 200 litros",
+     "precio congeladora chica"
+    ],
+    "youtube": [
+     "precio de congeladores"
+    ]
+   },
+   {
+    "query": "cómo congelador",
+    "google": [
+     "congelador como funciona",
+     "congelador como se escribe",
+     "congelador cómo se dice en inglés",
+     "congelador como se dice en venezuela",
+     "congelador cómo se escribe en inglés",
+     "congelador como regular",
+     "como descongelar congelador",
+     "como descongelar congelador rapido",
+     "como limpiar congelador",
+     "como organizar congelador"
+    ],
+    "youtube": [
+     "congelador como funciona",
+     "como limpiar congelador con hielo",
+     "como soldar congelador de aluminio",
+     "como reparar congelador pinchado",
+     "como limpiar congelador por dentro",
+     "como hacer congelador casero",
+     "como descarchar congelador",
+     "como usar congelador hisense",
+     "como regular congelador",
+     "como organizar congelador horizontal"
+    ]
+   }
+  ]
+ },
+ "youtube": {
+  "remodelación apartamento": [
+   {
+    "url": "https://www.youtube.com/watch?v=MXsmeWyhDys",
+    "title": "Así renové mi apartamento en Berlín | Episodio 2",
+    "channel": "Una familia, mil raíces",
+    "published": "hace 4 días",
+    "views_text": "120 vistas",
+    "views": 120
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TygK6dKTB8E",
+    "title": "Construye, Remodela y Legaliza en Colombia (+ Programa de Referidos) | SINERKIA",
+    "channel": "CONSTRUCCION E INGENIERIA SINERKIA",
+    "published": "hace 3 días",
+    "views_text": "8 vistas",
+    "views": 8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=tZAImGwmrrY",
+    "title": "De $0 a Socios: Así Levantamos nuestro Capital en Miami & NY #realestatemiami #realestatenyc",
+    "channel": "Claudia Vargas | Equity",
+    "published": "hace 1 día",
+    "views_text": "55 vistas",
+    "views": 55
+   }
+  ],
+  "decoración navidad": [
+   {
+    "url": "https://www.youtube.com/watch?v=AtOy49luLiM",
+    "title": "DECORAMOS LA NAVIDAD 🎄",
+    "channel": "Las Gemelas Del Free",
+    "published": "hace 6 días",
+    "views_text": "278,003 vistas",
+    "views": 278003
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=llz8Bhiuw-A",
+    "title": "¡CALI BRILLA EN NAVIDAD! 🎄✨ Así es el Alumbrado 2026",
+    "channel": "VDVvamonosdeviaje",
+    "published": "hace 5 días",
+    "views_text": "63,183 vistas",
+    "views": 63183
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
+    "title": "DECORANDO MI SALA PARA NAVIDAD 2026 🎄 | Cozy & Elegant Christmas Decor | Casa Cristalia",
+    "channel": "Casa Cristalia ",
+    "published": "hace 5 días",
+    "views_text": "15,392 vistas",
+    "views": 15392
+   }
+  ],
+  "decoración hogar": [
+   {
+    "url": "https://www.youtube.com/watch?v=BkUoHrOtZ44",
+    "title": "Colombia está llevando la artesanía wayúu a los hogares modernos",
+    "channel": "Arquitecta Fran · Colombia",
+    "published": "hace 5 h",
+    "views_text": "318 vistas",
+    "views": 318
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
+    "title": "DECORANDO MI SALA PARA NAVIDAD 2026 🎄 | Cozy & Elegant Christmas Decor | Casa Cristalia",
+    "channel": "Casa Cristalia ",
+    "published": "hace 5 días",
+    "views_text": "15,392 vistas",
+    "views": 15392
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=tDJrVgVtIdo",
+    "title": "Navidad en Cali 2026: visitamos dos casas con increíbles decoraciones navideñas",
+    "channel": "Carlos Moreno",
+    "published": "hace 3 días",
+    "views_text": "82 vistas",
+    "views": 82
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=D6gkJNGvRyQ",
+    "title": "Mansión de Montaña, 7 habitaciones, ascensor y piscina de lujo | Tour con su diseñadora",
+    "channel": "CLIC Inmobiliaria",
+    "published": "hace 6 días",
+    "views_text": "153,204 vistas",
+    "views": 153204
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EO0CFm1SnkQ",
+    "title": "Apartamento en venta casa del rio $455 mill 📱+573246558848",
+    "channel": "SantaMarca Finca Raiz",
+    "published": "hace 5 días",
+    "views_text": "1,063 vistas",
+    "views": 1063
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MD9AZXHZdU0",
+    "title": "VENTA DE LUJOSA CASA CAMPESTRE EN ARMENIA, QUINDÍO, COLOMBIA",
+    "channel": "TERRITORIO COCORA",
+    "published": "hace 2 días",
+    "views_text": "2,115 vistas",
+    "views": 2115
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=JziwuSA0V5g",
+    "title": "🎄 ¡Una casa que ilumina la Navidad! Hermosa decoración de Ener Romero | San Juan Nepomuceno",
+    "channel": "ProVisuales",
+    "published": "hace 6 días",
+    "views_text": "37 vistas",
+    "views": 37
+   }
+  ],
+  "ideas para la casa": [
+   {
+    "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
+    "title": "DECORANDO MI SALA PARA NAVIDAD 2026 🎄 | Cozy & Elegant Christmas Decor | Casa Cristalia",
+    "channel": "Casa Cristalia ",
+    "published": "hace 5 días",
+    "views_text": "15,392 vistas",
+    "views": 15392
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WxenRL-pzc8",
+    "title": "Tienes un Terreno de 10x20? Esto es Todo lo que Cabe (Con Medidas)",
+    "channel": "MrTips",
+    "published": "hace 6 días",
+    "views_text": "10,005 vistas",
+    "views": 10005
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ISjmv8yPGbM",
+    "title": "▶ Dos Estrategias Ocultas para Comprar Vivienda en Colombia con Tasas Altas en Créditos (Y GANAR )",
+    "channel": "Vanessa Martinez",
+    "published": "hace 1 día",
+    "views_text": "2,102 vistas",
+    "views": 2102
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jTpMWKptomg",
+    "title": "25 Trucos de POBRE para Calentar tu Casa Rodante en Invierno sin Pagar 2000 Dólares de Reparación",
+    "channel": "Aprende a Sobrevivir",
+    "published": "hace 7 h",
+    "views_text": "138 vistas",
+    "views": 138
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bffzHNNHH_A",
+    "title": "5 ideas de software para equipos en la calle: obras, técnicos, cuidado en casa, solar y más",
+    "channel": "Cholitesting S.A.S",
+    "published": "hace 6 días",
+    "views_text": "1 vista",
+    "views": 1
+   }
+  ],
+  "herramientas": [
+   {
+    "url": "https://www.youtube.com/watch?v=ZmJCdd4q8w0",
+    "title": "Compré las herramientas MÁS BARATAS de Bogotá",
+    "channel": "Modo Brandon",
+    "published": "hace 3 días",
+    "views_text": "25,466 vistas",
+    "views": 25466
+   }
+  ],
+  "hazlo tú mismo hogar": [
+   {
+    "url": "https://www.youtube.com/watch?v=Clo4RIrQX8s",
+    "title": "¿Pueden quitarte la nacionalidad española o la residencia como están amenazando algunos políticos?",
+    "channel": "Enrique Vásquez | Abogado de Extranjería",
+    "published": "hace 4 días",
+    "views_text": "216,100 vistas",
+    "views": 216100
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hQUfVAK0uTo",
+    "title": "Shipping Your Life to Panama: What You Can Actually Bring",
+    "channel": "Living in Latin America ",
+    "published": "Transmitido hace 1 día",
+    "views_text": "453 vistas",
+    "views": 453
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=lZXipMlJwGQ",
+    "title": "Chica llamativa, legítima heredera: encara tramas, no se deja manipular y forja su futuro.",
+    "channel": "DulzuraSHORT",
+    "published": "hace 4 días",
+    "views_text": "390,007 vistas",
+    "views": 390007
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ci3P_9MgQho",
+    "title": "Emisión Noticias RCN 6:00 a.m. / viernes 11 de diciembre de 2026",
+    "channel": "Noticias RCN",
+    "published": "hace 3 días",
+    "views_text": "3,838 vistas",
+    "views": 3838
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IBSEYNpjoBE",
+    "title": "Construyendo Suenos Transparentes Dream Builder Program",
+    "channel": "Yocasta A. Reyes",
+    "published": "Transmitido hace 2 días",
+    "views_text": "126 vistas",
+    "views": 126
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UkAhjDRl-3k",
+    "title": "Reborn as the Real Heiress, She Ditches Family Drama, Exposes Lies & Rules with Her Bestie!",
+    "channel": "HappyShortTvNO1",
+    "published": "hace 3 días",
+    "views_text": "241,482 vistas",
+    "views": 241482
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=h_kgGH3rxEw",
+    "title": "Vive con su amante, vuelve a casa vacía—esposa e hijos se fueron, ¡lamento tardío!",
+    "channel": "看劇inDrama",
+    "published": "hace 1 día",
+    "views_text": "3,195 vistas",
+    "views": 3195
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=aCw7o6hN884",
+    "title": "《向幸福出發》💕EP07丨中文字幕丨2026必看丨連續劇丨完整版丨#movie#田曦薇#蕭戰 #趙麗穎 #許凱#趙露思#白鹿 #愛情  #中國電視劇 #drama",
+    "channel": "精彩国剧【订阅看全集】",
+    "published": "hace 1 día",
+    "views_text": "884 vistas",
+    "views": 884
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=oMTRlEEgrUQ",
+    "title": "¡La CEO visita una obra y su hija de 6 años señala a un albañil: «¡Él es papá!»",
+    "channel": "豪門龍主劇館",
+    "published": "hace 7 días",
+    "views_text": "69,795 vistas",
+    "views": 69795
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=AOXMzmbhPCc",
+    "title": "TODAVÍA QUEMAMOS ESTE BOSQUE | INSECTOS GIGANTES Del CARBONÍFERO | Documental Completo",
+    "channel": "TIERRA PRIMITIVA",
+    "published": "hace 11 h",
+    "views_text": "50 vistas",
+    "views": 50
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kaENXx8_OtY",
+    "title": "¿Qué pasó con Jabón el Rey? Evolución de una leyenda",
+    "channel": "Relatos con Estrategia",
+    "published": "hace 4 h",
+    "views_text": "1 vista",
+    "views": 1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=OFbueD8xuks",
+    "title": "From Venezuela to Corpus Christi: Oralia Hay and the Kitchen That Became Family | Latina Leaders",
+    "channel": "Latina Leaders Initiative",
+    "published": "hace 2 días",
+    "views_text": "487 vistas",
+    "views": 487
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=AgoZfJmHOig",
+    "title": "🍅✨【全集】穿越韓國財閥世界覺醒逆襲系統！誰敢欺負我，我就讓誰傾家蕩產！一路打進千億財閥圈，最後親手掀翻整個霸凌制度！#財閥 #逆襲",
+    "channel": "爆款社",
+    "published": "hace 22 h",
+    "views_text": "471 vistas",
+    "views": 471
+   }
+  ],
+  "organización hogar": [
+   {
+    "url": "https://www.youtube.com/watch?v=BkUoHrOtZ44",
+    "title": "Lo que está haciendo Homecenter en Colombia me sorprendió",
+    "channel": "Arquitecta Fran · Colombia",
+    "published": "hace 5 h",
+    "views_text": "318 vistas",
+    "views": 318
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4B7MRLx8Fuo",
+    "title": "NUESTRA PRIMERA JORNADA en LA NUEVA CASA  🏡❤️ Desempacando, LIMPIEZA y ORGANIZACIÓN DEL NUEVO HOGAR.",
+    "channel": "Lisdany Mira",
+    "published": "hace 10 h",
+    "views_text": "833 vistas",
+    "views": 833
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dp_U6PF1FGk",
+    "title": "¡POR FIN ME ENTREGARON EL MUEBLE DE LA COCINA! 🏡✨ Rutina de Organización/ Día de Velitas En Familia🕯",
+    "channel": "estelasesencialeshome",
+    "published": "hace 14 h",
+    "views_text": "37 vistas",
+    "views": 37
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rKqADqNVWCc",
+    "title": "Gloria Polanco, una vida marcada por el secuestro y el dolor; una historia que Colombia no debe o...",
+    "channel": "Memoria Histórica",
+    "published": "hace 6 días",
+    "views_text": "113 vistas",
+    "views": 113
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qYnu3VdhnIE",
+    "title": "Testimonios de impacto: Johana Villamizar, madre emprendedora",
+    "channel": "Elevate Colombia",
+    "published": "hace 5 días",
+    "views_text": "14 vistas",
+    "views": 14
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-1g7UmAwV5I",
+    "title": "Clase Empresarial con Fundación Grupo Argos",
+    "channel": "Cámara de Comercio de Medellín",
+    "published": "hace 5 días",
+    "views_text": "61 vistas",
+    "views": 61
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fMcdDTq5Wtg",
+    "title": "¡SACO TODO DE MI CASA! 😱 Limpieza y depuración antes de Año Nuevo Vlogmas #1",
+    "channel": "Liney Barajas",
+    "published": "hace 5 días",
+    "views_text": "83 vistas",
+    "views": 83
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XlV0rTKZZuQ",
+    "title": "Paola Rivas: cinco mesas, 18 trabajadores y las «arandelas» del Gobierno | Borderless Colombia",
+    "channel": "Fundación Internacional Bases",
+    "published": "hace 1 día",
+    "views_text": "25 vistas",
+    "views": 25
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0kJPXWMHxsw",
+    "title": "Emisión Noticias RCN 6:00 a.m. / lunes 14 de diciembre de 2026",
+    "channel": "Noticias RCN",
+    "published": "hace 14 h",
+    "views_text": "4,373 vistas",
+    "views": 4373
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=R4o2dcMADjU",
+    "title": "VLOGMAS 8 🎄 | Nuestra noche de velitas: Compras, familia y tradición",
+    "channel": "Catalina Osorio",
+    "published": "hace 6 días",
+    "views_text": "76 vistas",
+    "views": 76
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-MOx336YsIo",
+    "title": "Zeira Becerra | Tertulias de Fe",
+    "channel": "EWTNespanol",
+    "published": "hace 6 días",
+    "views_text": "1,694 vistas",
+    "views": 1694
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=usduBFoW0pc",
+    "title": "Bienvenidos a NOVA Bróker Financiero y Soluciones Inmobiliarias",
+    "channel": "NOVA: Finanzas, Inmuebles y Render ",
+    "published": "hace 4 días",
+    "views_text": "5 vistas",
+    "views": 5
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kTaAsVd_cZc",
+    "title": "VLOGMAS 09 | ¿Mi ÚLTIMO haul de SHEIN? + El truco con sal para la ropa",
+    "channel": "Día de Sol | By Laura Vásquez",
+    "published": "hace 5 días",
+    "views_text": "15,975 vistas",
+    "views": 15975
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-H9NSsH7dqk",
+    "title": "¡PETRO ROMPE EL SILENCIO! GRAVE DENUNCIA CONTRA EL GOBIERNO DE ABELARDO",
+    "channel": "90 Segundos Noticias",
+    "published": "hace 1 día",
+    "views_text": "3,291 vistas",
+    "views": 3291
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i1JqwrXFd0E",
+    "title": "VLOGMAS 14 | ¡Moka por fin libre! + Probando snacks chinos por primera vez",
+    "channel": "Día de Sol | By Laura Vásquez",
+    "published": "hace 9 h",
+    "views_text": "6,814 vistas",
+    "views": 6814
+   }
+  ],
+  "jardín plantas": [
+   {
+    "url": "https://www.youtube.com/watch?v=p8q_FxnF1sc",
+    "title": "¿Encontramos el JARDÍN mas hermoso de Colombia? Su SECRETO a los 87 años |AP",
+    "channel": "Aventura Paisajística",
+    "published": "hace 7 h",
+    "views_text": "8,516 vistas",
+    "views": 8516
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=z05kauJjAN4",
+    "title": "Plantas asiáticas y rábano en la sabana de Bogotá- TvAgro por Juan Gonzalo Angel",
+    "channel": "TvAgro",
+    "published": "hace 14 h",
+    "views_text": "810 vistas",
+    "views": 810
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DW7vRQDq-Vw",
+    "title": "Por qué casi todo el mundo falla con el Anthurium warocqueanum",
+    "channel": "Señoras de las Plantas",
+    "published": "hace 2 días",
+    "views_text": "2,733 vistas",
+    "views": 2733
+   }
+  ],
+  "homecenter": [
+   {
+    "url": "https://www.youtube.com/watch?v=zBtQhOxgmsY",
+    "title": "Llega a Homecenter la nueva colección Mawisa: conexión ancestral, inspiración que trasciende.",
+    "channel": "Homecenter Colombia",
+    "published": "hace 5 días",
+    "views_text": "197,403 vistas",
+    "views": 197403
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=BkUoHrOtZ44",
+    "title": "Colombia está llevando la artesanía wayúu a los hogares modernos",
+    "channel": "Arquitecta Fran · Colombia",
+    "published": "hace 5 h",
+    "views_text": "318 vistas",
+    "views": 318
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=44oglDd_XPU",
+    "title": "Despacho SR",
+    "channel": "Formación Homecenter Colombia",
+    "published": "hace 4 días",
+    "views_text": "8 vistas",
+    "views": 8
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EKeSGi_LaTI",
+    "title": "Exempleados de Homecenter en COLOMBIA ALERTAN: ¡NUNCA compres estos 15 productos!",
+    "channel": "Alerta Canasta",
+    "published": "hace 5 días",
+    "views_text": "6 vistas",
+    "views": 6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=18kJw95Rw54",
+    "title": "ESTRATEGIA DIGITAL / HOMECENTER SODIMAC COLOMBIA",
+    "channel": "Lorena Flórez",
+    "published": "hace 1 día",
+    "views_text": "Sin vistas",
+    "views": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=mfWOKqheZ5o",
+    "title": "Las Mejores Fundas Para Asientos De Carro: Calidad y precio 2026",
+    "channel": "La Mejor Opción ",
+    "published": "hace 6 días",
+    "views_text": "717 vistas",
+    "views": 717
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=F9eer584nnE",
+    "title": "Cómo un Cajero que Ganaba el Mínimo Llegó a Tener Su Propio Negocio",
+    "channel": "Economia al  barrio",
+    "published": "hace 8 h",
+    "views_text": "2 vistas",
+    "views": 2
+   }
+  ],
+  "nevera": [
+   {
+    "url": "https://www.youtube.com/watch?v=PqcRjTibsYg",
+    "title": "¿Qué pasó con J. Glottmann? El almacén que fió a toda Colombia",
+    "channel": "EL ÚLTIMO LOCAL",
+    "published": "hace 5 días",
+    "views_text": "1,551 vistas",
+    "views": 1551
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WXV6Jsb75VU",
+    "title": "Cuánto gasta de verdad cada electrodoméstico en tu casa | Ahorra con Rayo",
+    "channel": "Ahorra con Rayo",
+    "published": "hace 6 días",
+    "views_text": "5 vistas",
+    "views": 5
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9X5v_EP05nk",
+    "title": "7 mantequillas de Éxito y D1 que NUNCA debes comprar (y 3 que sí)",
+    "channel": "Jilbert te explica",
+    "published": "hace 13 h",
+    "views_text": "28 vistas",
+    "views": 28
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CWeg7GBTMaI",
+    "title": "Así COME cada clase social en Colombia (los 5 niveles)",
+    "channel": "Finance Elite",
+    "published": "hace 17 h",
+    "views_text": "356 vistas",
+    "views": 356
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uMTqJUQb2rU",
+    "title": "Nevecón Electrolux No Frost 528L Inverter Dispensador de Agua Gris",
+    "channel": "Electrolux Colombia",
+    "published": "hace 5 días",
+    "views_text": "27 vistas",
+    "views": 27
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3aF1HF27upg",
+    "title": "8 Cervezas Que Compras en Colombia SIN Leer la Lata (Solo 3 Son Pura Malta)",
+    "channel": "ENERGÍA CELULAR 🔋",
+    "published": "hace 3 días",
+    "views_text": "64 vistas",
+    "views": 64
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=HoiAAOyyIwM",
+    "title": "Motherflowers pasó por La Nevera Sonora y así sonó su encuentro en 2026 | La Nevera Sonora",
+    "channel": "Canal Capital",
+    "published": "hace 3 días",
+    "views_text": "122 vistas",
+    "views": 122
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=32jh51_oJ24",
+    "title": "20 Alimentos que NUNCA Debes Comprar en Jumbo Colombia",
+    "channel": "La Góndola al Revés",
+    "published": "hace 1 día",
+    "views_text": "198 vistas",
+    "views": 198
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Cz65DDgwpYg",
+    "title": "12 Cosas del Súper Que NO Son lo que Crees (la 4 Está en Tu Nevera)",
+    "channel": "Quién Lo Paga",
+    "published": "hace 5 días",
+    "views_text": "107 vistas",
+    "views": 107
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7vI7-fSlEEc",
+    "title": "El lado oculto de Ara: 30 productos FALSOS que NUNCA debes comprar",
+    "channel": "Jilbert te explica",
+    "published": "hace 3 días",
+    "views_text": "443 vistas",
+    "views": 443
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EAmFfQ1G9KM",
+    "title": "7 JAMONES Navideños que NO Debes Comprar en Colombia (y 3 que Sí Son Jamón de Verdad)",
+    "channel": "La Góndola al Revés",
+    "published": "hace 3 días",
+    "views_text": "729 vistas",
+    "views": 729
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kTaAsVd_cZc",
+    "title": "VLOGMAS 09 | ¿Mi ÚLTIMO haul de SHEIN? + El truco con sal para la ropa",
+    "channel": "Día de Sol | By Laura Vásquez",
+    "published": "hace 5 días",
+    "views_text": "15,975 vistas",
+    "views": 15975
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=O88goV5OReE",
+    "title": "Mi mejor amigo me debe plata… y sube fotos en San Andrés",
+    "channel": "Los Consejos de mi Apa",
+    "published": "hace 5 días",
+    "views_text": "53 vistas",
+    "views": 53
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=BbCi09dOqes",
+    "title": "O CARRO QUE VAI NOS LEVAR AO ALASCA AINDA ESTÁ ASSIM...",
+    "channel": "ROLÊ SEM FIM",
+    "published": "hace 1 día",
+    "views_text": "30,032 vistas",
+    "views": 30032
+   }
+  ],
+  "lavadora": [
+   {
+    "url": "https://www.youtube.com/watch?v=eFvjXtTbih0",
+    "title": "Lavadora TCL: Limpieza y tecnología superior.",
+    "channel": "TCL Colombia",
+    "published": "hace 4 días",
+    "views_text": "334 vistas",
+    "views": 334
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0tZdwS0SRto",
+    "title": "¿lavadora samsung sera tarjeta ❌️Problemas con la puerta auxiliar ? ¡Así lo solucionamos!",
+    "channel": "REFRILAVADORAS",
+    "published": "hace 2 días",
+    "views_text": "2,367 vistas",
+    "views": 2367
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ootL2ypJ8jE",
+    "title": "HIDROLAVADORA FURIUS ECOBOMICA Y BUENA. PRIMER USO, ",
+    "channel": "Learning Channel Colombia",
+    "published": "hace 3 días",
+    "views_text": "170 vistas",
+    "views": 170
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WXV6Jsb75VU",
+    "title": "Cuánto gasta de verdad cada electrodoméstico en tu casa | Ahorra con Rayo",
+    "channel": "Ahorra con Rayo",
+    "published": "hace 6 días",
+    "views_text": "5 vistas",
+    "views": 5
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3CSaq-tWvp4",
+    "title": "Colombian Gangs Forced Me into Lockdown 🇨🇴 | S5, EP23",
+    "channel": "AussieEspañol",
+    "published": "hace 1 día",
+    "views_text": "47,850 vistas",
+    "views": 47850
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YRhVBiqkWos",
+    "title": "🔥(SE VENDE) – FINCA DE: (3.5) HECTÁREAS (35.625 M²)🔥Venta directa: (+57) 322 231 0749‬‬‬‬🔥",
+    "channel": "PUBLI COLOMBIA",
+    "published": "hace 2 días",
+    "views_text": "2,273 vistas",
+    "views": 2273
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kTaAsVd_cZc",
+    "title": "VLOGMAS 09 | ¿Mi ÚLTIMO haul de SHEIN? + El truco con sal para la ropa",
+    "channel": "Día de Sol | By Laura Vásquez",
+    "published": "hace 5 días",
+    "views_text": "15,975 vistas",
+    "views": 15975
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9PTkbE9SZsk",
+    "title": "Esto Es Aburrido, Pero Te Hará Superar a TODOS",
+    "channel": "Efecto Disciplina",
+    "published": "hace 5 días",
+    "views_text": "217,170 vistas",
+    "views": 217170
+   }
+  ],
+  "freidora de aire": [
+   {
+    "url": "https://www.youtube.com/watch?v=lliyHt73dSk",
+    "title": "Lo que Viene Después de la Freidora de Aire",
+    "channel": "El Genio Temporal",
+    "published": "hace 13 h",
+    "views_text": "58 vistas",
+    "views": 58
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2UmvbGvk8J8",
+    "title": "BUÑUEOS DE YUCA SIN GLUTENN",
+    "channel": "Karavansay | Alimentos naturales sin gluten",
+    "published": "hace 6 días",
+    "views_text": "4 vistas",
+    "views": 4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EKeSGi_LaTI",
+    "title": "Exempleados de Homecenter en COLOMBIA ALERTAN: ¡NUNCA compres estos 15 productos!",
+    "channel": "Alerta Canasta",
+    "published": "hace 5 días",
+    "views_text": "6 vistas",
+    "views": 6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=JdbZWEdAMuA",
+    "title": "¡Un bocado y mi esposo, que sabe de comida, cayó rendido! Mi recomendación de Costco",
+    "channel": "JN",
+    "published": "hace 2 días",
+    "views_text": "37,059 vistas",
+    "views": 37059
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wZG0fV-7_jY",
+    "title": "Galletitas de Navidad: ¡parecen crudas al sacarlas y ese es el secreto!",
+    "channel": "El Abuelo lo hace fácil",
+    "published": "hace 3 días",
+    "views_text": "2 vistas",
+    "views": 2
+   }
+  ],
+  "electrodomésticos": [],
+  "gasto público": [
+   {
+    "url": "https://www.youtube.com/watch?v=D1UGiVliMSY",
+    "title": "Teoría del Gasto Público | ¿Por qué interviene el Estado en la economía?",
+    "channel": "Yosselin Leon",
+    "published": "hace 7 días",
+    "views_text": "41 vistas",
+    "views": 41
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FBREV6QBMVQ",
+    "title": "Lo mejor de la semana: nacionalizaciones, gasto público y nuevas sospechas de corrupción",
+    "channel": "The Objective",
+    "published": "hace 2 días",
+    "views_text": "4,196 vistas",
+    "views": 4196
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dS4b7qB1g6A",
+    "title": "Figaredo dice que hay mucho margen para recortar el gasto público. Empezamos con #ElPulso11dic",
+    "channel": "LA SÉPTIMA",
+    "published": "hace 3 días",
+    "views_text": "11,907 vistas",
+    "views": 11907
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=A7THXZFR3rY",
+    "title": "El IRPF y la factura del gasto público: Javier García Isac pone el foco",
+    "channel": "Informa Radio",
+    "published": "hace 13 h",
+    "views_text": "633 vistas",
+    "views": 633
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TidXMdBAQPw",
+    "title": "Comisión Permanente Especial de Control Ingreso y Gasto Público, 10 diciembre 2026",
+    "channel": "Asamblea Legislativa Costa Rica",
+    "published": "Transmitido hace 4 días",
+    "views_text": "4,794 vistas",
+    "views": 4794
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9uCbte4eBjo",
+    "title": "¿Qué supondría para nuestras cuentas un recorte del gasto público tan grande? #ElPulso11dic",
+    "channel": "LA SÉPTIMA",
+    "published": "hace 3 días",
+    "views_text": "1,863 vistas",
+    "views": 1863
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DMPMXg6PVoE",
+    "title": "Desmonto a FIGAREDO y su MOTOSIERRA: \"Es imposible recortar 112.000 millones\"",
+    "channel": "Yago Álvarez",
+    "published": "hace 2 días",
+    "views_text": "26,705 vistas",
+    "views": 26705
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bEPV0-X50AI",
+    "title": "POLÉMICA POR EL GASTO PÚBLICO EN HOGARES INMIGRANTES",
+    "channel": "Fox Noticias",
+    "published": "hace 4 días",
+    "views_text": "435 vistas",
+    "views": 435
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=F2CdO0cEoEI",
+    "title": "Polémica Por El Gasto Público En Hogares Inmigrantes",
+    "channel": "Fox Noticias",
+    "published": "hace 4 días",
+    "views_text": "3,961 vistas",
+    "views": 3961
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=09xUml7vIXg",
+    "title": "Figaredo y los 112.000 millones: las cuentas de mi abuela",
+    "channel": "Thejurisfluencers",
+    "published": "hace 1 día",
+    "views_text": "2,945 vistas",
+    "views": 2945
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wXKVjs-LPW4",
+    "title": "Defiende la ley de alivio financiero y cuestiona decisiones del correísmo que afectaron al IESS",
+    "channel": "Radio Centro 101.3 FM",
+    "published": "hace 11 h",
+    "views_text": "9,164 vistas",
+    "views": 9164
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pNpCZwqTJDw",
+    "title": "Las 4 fases del gasto público #SIAF #shorts",
+    "channel": "🎓 Escuela de Gestión Pública | Desarrollo Global",
+    "published": "hace 1 día",
+    "views_text": "42 vistas",
+    "views": 42
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=BGYzhOBbIaE",
+    "title": "El PP promete auditar el gasto público de Sánchez cuando llegue al Gobierno 📰 #HoraPunta",
+    "channel": "Hora Punta",
+    "published": "hace 4 días",
+    "views_text": "1,122 vistas",
+    "views": 1122
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Vh_GRrChEHw",
+    "title": "112.000 millones de recorte: ¿de dónde salen?",
+    "channel": "El Dato Manda 📊",
+    "published": "hace 5 días",
+    "views_text": "1,268 vistas",
+    "views": 1268
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=k-0Nh2uLAvQ",
+    "title": "Lo bueno, lo malo y lo feo de la ley de rescate fiscal",
+    "channel": "A Fondo ",
+    "published": "hace 2 días",
+    "views_text": "18,569 vistas",
+    "views": 18569
+   }
+  ],
+  "ivanka trump": [
+   {
+    "url": "https://www.youtube.com/watch?v=iSuqbdoUWEM",
+    "title": "Trump organiza la cumbre del G20 en Florida mientras Ivanka Trump descarta el puesto de embajador...",
+    "channel": "FOX 5 New York",
+    "published": "hace 18 h",
+    "views_text": "49,384 vistas",
+    "views": 49384
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CX5CGjmIOlo",
+    "title": "¡Trump ACOSA a Ivanka, quien RECHAZA su \"beso de la muerte\" para el puesto de embajadora ante la ...",
+    "channel": "Legal AF",
+    "published": "hace 13 h",
+    "views_text": "195,121 vistas",
+    "views": 195121
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hi5I8UaFcPQ",
+    "title": "Trump reacciona al rechazo de Ivanka Trump a la consideración para el cargo de embajadora ante la...",
+    "channel": "Forbes Breaking News",
+    "published": "hace 9 h",
+    "views_text": "26,326 vistas",
+    "views": 26326
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=adMEPIZ95rk",
+    "title": "¿Ivanka Trump a la ONU? Trump sugiere a su hija y a Melania como posibles embajadoras",
+    "channel": "Jorge Ramos",
+    "published": "hace 10 h",
+    "views_text": "126,978 vistas",
+    "views": 126978
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4C9-keO5GE8",
+    "title": "Was trump serious about Ivanka, Melania ambassadorships?",
+    "channel": "WLUK-TV FOX 11",
+    "published": "hace 5 h",
+    "views_text": "3,635 vistas",
+    "views": 3635
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hw3DKthV4xE",
+    "title": "¡DIOS MÍO! Ivanka RECHAZA PÚBLICAMENTE a Trump...",
+    "channel": "Pondering Politics",
+    "published": "hace 12 h",
+    "views_text": "54,313 vistas",
+    "views": 54313
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=HEonOwAmdc8",
+    "title": "Trump says he was ‘having a little fun’ when he floated Ivanka’s name for UN role",
+    "channel": "CNN",
+    "published": "hace 7 h",
+    "views_text": "65,911 vistas",
+    "views": 65911
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DzdoETem26U",
+    "title": "Trump Gets REJECTED By Daughter Ivanka And Both Get Ridiculed",
+    "channel": "Rebel HQ",
+    "published": "hace 13 h",
+    "views_text": "19,509 vistas",
+    "views": 19509
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EaB9LeHBZws",
+    "title": "Ivanka Trump descarta el cargo de embajadora ante la ONU después de que el presidente Trump la pr...",
+    "channel": "NewsWatch 12",
+    "published": "hace 16 h",
+    "views_text": "9,497 vistas",
+    "views": 9497
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=V6W0w17-uw0",
+    "title": "Ivanka Trump Reveals Her Favorite Books | Inside Her Holiday Reading List",
+    "channel": "Sunny Banglays",
+    "published": "hace 6 días",
+    "views_text": "42 vistas",
+    "views": 42
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=c2w_0uxu7MM",
+    "title": "Trump Floats Ivanka for UN Ambassador — She Says No",
+    "channel": "What's Up America",
+    "published": "hace 16 h",
+    "views_text": "1,248 vistas",
+    "views": 1248
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=GzoiEn6MRK4",
+    "title": "Trump \"Thinking About\" Ivanka, Melania for U.N. Ambassador",
+    "channel": "C-SPAN",
+    "published": "hace 1 día",
+    "views_text": "12,019 vistas",
+    "views": 12019
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-SNZ0AHKo8U",
+    "title": "Trump considera a Ivanka como embajadora ante la ONU: \"Paz en todo el mundo\"",
+    "channel": "Why It's Trending Daily",
+    "published": "hace 3 h",
+    "views_text": "470 vistas",
+    "views": 470
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=cXAb0LLfLvE",
+    "title": "Trump floats  surprise names for UN ambassador",
+    "channel": "CNN",
+    "published": "hace 20 h",
+    "views_text": "84,554 vistas",
+    "views": 84554
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4YLitN0WdfU",
+    "title": "¡Arabella, la hija de Ivanka Trump, hace una inusual aparición en la Casa Blanca!",
+    "channel": "USA NEWS",
+    "published": "hace 14 h",
+    "views_text": "386 vistas",
+    "views": 386
+   }
+  ],
+  "farah": [
+   {
+    "url": "https://www.youtube.com/watch?v=wCU6W1Tz3SA",
+    "title": "Irfan & Wife Safa's Gorgeous Home! Best Coffee & A Lavish Hyderabadi Feast With Dad Mehboob Pathan!",
+    "channel": "Farah Khan",
+    "published": "hace 1 día",
+    "views_text": "3,100,394 vistas",
+    "views": 3100394
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=W80L3MlcUWM",
+    "title": "Love Gill's BiggBoss 20 Stories! Home Tour, Relationship With Contestants & Dilip Ki Punjabi!",
+    "channel": "Farah Khan",
+    "published": "hace 4 días",
+    "views_text": "2,857,255 vistas",
+    "views": 2857255
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=JAiCqQbb7_Y",
+    "title": "FARAH - LANGIT KETUJUH | GEGAR VAGANZA FANTASIA #CelcomDigiGV13 #Power5GTanpaHad",
+    "channel": "Astro Gempak",
+    "published": "hace 23 h",
+    "views_text": "26,020 vistas",
+    "views": 26020
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=U85LW-Du3L4",
+    "title": "ماغي فرح حصريًّا لهبة حيدري: مفاجآت كبرى، اقتحام دول، تصاعد أزمات... والمرحلة ستطول حتّى 2030!",
+    "channel": "Al Mashhad Light المشهد لايت",
+    "published": "hace 3 días",
+    "views_text": "220,909 vistas",
+    "views": 220909
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Q6SEH7AxAe0",
+    "title": "Farah (15.12.2026) - Tahir, in pericol!",
+    "channel": "Kanal D Romania",
+    "published": "hace 9 h",
+    "views_text": "1,177 vistas",
+    "views": 1177
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ejlwVqJglUQ",
+    "title": "Farah Khan Arrives With Her Cook Dilip At Sharad Kelkar's House For A Shoot",
+    "channel": "Access Tv",
+    "published": "hace 3 días",
+    "views_text": "181,471 vistas",
+    "views": 181471
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=eLvXDe9SXs8",
+    "title": "EPISODUL 14 din serialul FARAH‼️FARAH se află pe MOARTE‼️TAHIR este lângă ea‼️😱😭💔",
+    "channel": "KlaraTurk",
+    "published": "hace 6 días",
+    "views_text": "11,912 vistas",
+    "views": 11912
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pRbloXXiyc4",
+    "title": "Farah (11.12.2026) - Farah: \"Eu l-am omorat!\"",
+    "channel": "Kanal D Romania",
+    "published": "hace 4 días",
+    "views_text": "6,856 vistas",
+    "views": 6856
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=v65nqveBPA0",
+    "title": "Udas Din 💔 | Farah Iqrar Vlogs",
+    "channel": "Farah Iqrar Vlogs",
+    "published": "hace 17 h",
+    "views_text": "33,614 vistas",
+    "views": 33614
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WkGastrg7O0",
+    "title": "Farah (09.12.2026) - ,,Tahir nu mai exista pentru noi!\"",
+    "channel": "Kanal D Romania",
+    "published": "hace 6 días",
+    "views_text": "7,815 vistas",
+    "views": 7815
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=aifWQRIhhZo",
+    "title": "Irfan Pathan Gorgeous Home Tour With Wife Safa ! Best Coffee & Hyderabadi Spread ! @FarahKhanK ",
+    "channel": "FARAH KHAN VLOGS",
+    "published": "hace 20 h",
+    "views_text": "1,141 vistas",
+    "views": 1141
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=LZ9Cs7cpFr8",
+    "title": "Farah Episodul 12 în Română - Un secret șocant! Ce a auzit Farah?",
+    "channel": "Turceşti Seriale şi Actori y Oh Amor Rumania",
+    "published": "hace 4 días",
+    "views_text": "28,690 vistas",
+    "views": 28690
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kMqsd_BpUsY",
+    "title": "Farah Episodul 10 în Română - Marea capcană! Totul este calculat!",
+    "channel": "Turceşti Seriale şi Actori y Oh Amor Rumania",
+    "published": "hace 6 días",
+    "views_text": "21,643 vistas",
+    "views": 21643
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=cGpuoeRAI6A",
+    "title": "Love Gill’s Image Makeover? Farah Khan’s Vlog BACKFIRES!",
+    "channel": "Aiflaaa",
+    "published": "hace 2 días",
+    "views_text": "32,904 vistas",
+    "views": 32904
+   }
+  ],
+  "jazz - timberwolves": [
+   {
+    "url": "https://www.youtube.com/watch?v=bMEBRLfAhIA",
+    "title": "TIMBERWOLVES vs. JAZZ | RESUMEN COMPLETO DEL PARTIDO | 14 de diciembre de 2026",
+    "channel": "NBA",
+    "published": "hace 3 h",
+    "views_text": "78,126 vistas",
+    "views": 78126
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZghFwrZixAE",
+    "title": "Resumen del partido completo: Minnesota Timberwolves vs. Utah Jazz - 14 de diciembre de 2026 | Te...",
+    "channel": "GAMETIME HIGHLIGHTS",
+    "published": "hace 2 h",
+    "views_text": "14,824 vistas",
+    "views": 14824
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=430TgS0tfxk",
+    "title": "Resumen del partido: Timberwolves 119, Jazz 115 (14 de dic.)",
+    "channel": "Motion Station",
+    "published": "hace 1 h",
+    "views_text": "640 vistas",
+    "views": 640
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z8wl4E_Gy1k",
+    "title": "Minnesota Timberwolves vs Utah Jazz Full Game Highlights | Dec 14, 2026 | NBA Highlights",
+    "channel": "QORVEXMC y 6 más",
+    "published": "hace 3 h",
+    "views_text": "2,261 vistas",
+    "views": 2261
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pps0XVArLqM",
+    "title": "LaMelo Ball is BACK 🔥 29 PTS in Timberwolves’ win vs. Jazz | NBA on ESPN",
+    "channel": "NBA on ESPN",
+    "published": "hace 3 h",
+    "views_text": "12,604 vistas",
+    "views": 12604
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ogjf5_fxnMg",
+    "title": "LaMelo Ball destaca en su regreso tras una lesión contra los Utah Jazz | 14/12/26",
+    "channel": "Minnesota Timberwolves",
+    "published": "hace 2 h",
+    "views_text": "542 vistas",
+    "views": 542
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IZqlYNdUojg",
+    "title": "Minnesota Timberwolves x Utah Jazz  | Melhores Momentos NBA",
+    "channel": "NBA Brasil",
+    "published": "hace 2 h",
+    "views_text": "559 vistas",
+    "views": 559
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IdaL5_BoyjI",
+    "title": "El Jazz se enfrenta en casa a los Minnesota Timberwolves 🏡",
+    "channel": "Utah Jazz",
+    "published": "hace 3 h",
+    "views_text": "141 vistas",
+    "views": 141
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=76xHx0uWV8M",
+    "title": "Jaden McDaniels cierra con fuerza con 21 puntos ante el Utah Jazz | 14/12/26",
+    "channel": "Minnesota Timberwolves",
+    "published": "hace 2 h",
+    "views_text": "203 vistas",
+    "views": 203
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vafyVal6PkM",
+    "title": "Timberwolves vs Jazz Postgame LIVE | Instant Reactions & Takeaways (12/12/26)",
+    "channel": "Wolves After Dark",
+    "published": "Transmitido hace 2 h",
+    "views_text": "1,649 vistas",
+    "views": 1649
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=E5eKwDjMAwI",
+    "title": "LaMelo BACK! Timberwolves vs Jazz LIVE 🔴",
+    "channel": "Ball Facts",
+    "published": "Transmitido hace 3 h",
+    "views_text": "15,179 vistas",
+    "views": 15179
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XlV_dwgaO2A",
+    "title": "Timberwolves vs Jazz IMMEDIATE Reaction",
+    "channel": "Wilder Wolves Podcast ",
+    "published": "Transmitido hace 2 h",
+    "views_text": "728 vistas",
+    "views": 728
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EH7LxJi750w",
+    "title": "LaMelo Ball Postgame Interview After Win Against Utah Jazz | 12.14.26",
+    "channel": "Minnesota Timberwolves",
+    "published": "hace 3 h",
+    "views_text": "4,712 vistas",
+    "views": 4712
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ABwlCVemibg",
+    "title": "Minnesota Timberwolves vs Utah Jazz Game 1st Highlights | Dec 14, 2026 | NBA Highlights",
+    "channel": "QORVEXMC y 6 más",
+    "published": "hace 5 h",
+    "views_text": "6,321 vistas",
+    "views": 6321
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=aL07Ph1HFws",
+    "title": "Minnesota Timberwolves Blow Big Lead But HANG ON, Beat Jazz In LaMelo Ball's RETURN",
+    "channel": "Locked On Wolves",
+    "published": "hace 1 h",
+    "views_text": "222 vistas",
+    "views": 222
+   }
+  ],
+  "nicaragua": [
+   {
+    "url": "https://www.youtube.com/watch?v=BR0RMzIouaE",
+    "title": "¿Pugna por el poder en Nicaragua debido al estado de salud de Daniel Ortega?",
+    "channel": "NTN24",
+    "published": "hace 8 h",
+    "views_text": "18,000 vistas",
+    "views": 18000
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jCx7-xfu8yY",
+    "title": "🚨Colombia rompe con Nicaragua y Cuba: 24 horas para salir del país",
+    "channel": "100 NOTICIAS NICARAGUA",
+    "published": "hace 4 h",
+    "views_text": "5,165 vistas",
+    "views": 5165
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Fg36Zb_cZ20",
+    "title": "⚠️ Nicaragua: \"La sucesión de Ortega-Murillo ya está consumada\" | DNews",
+    "channel": "DNews",
+    "published": "hace 18 h",
+    "views_text": "97,839 vistas",
+    "views": 97839
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MhePkecIxgg",
+    "title": "ÚLTIMA HORA: ¡COLOMBIA ROMPE RELACIONES CON CUBA Y NICARAGUA!",
+    "channel": "Telemundo 51 Miami",
+    "published": "hace 6 h",
+    "views_text": "8,094 vistas",
+    "views": 8094
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Kvk1UY5dnzs",
+    "title": "¿DANIEL ORTEGA ESTÁ AL BORDE DE LA MUERTE?: Confirman que el dictador está grave y hospitalizado",
+    "channel": "NTN24",
+    "published": "hace 1 día",
+    "views_text": "372,074 vistas",
+    "views": 372074
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_OBhidMWNRw",
+    "title": "✈️🇳🇮 ¡NICARAGUA AMPLIA Y MODERNIZA EL AEROPUERTO AUGUSTO C. SANDINO! ✈️ 🇨🇳🤝",
+    "channel": "Canal 4 Nicaragua",
+    "published": "hace 4 días",
+    "views_text": "7,378 vistas",
+    "views": 7378
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_OlxWrAzg8c",
+    "title": "Nicaragua recibe 159 turistas canadienses tras retorno de WestJet",
+    "channel": "vivanicaragua13",
+    "published": "hace 14 h",
+    "views_text": "6,449 vistas",
+    "views": 6449
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ITZehlHhDWs",
+    "title": "Murillo amenaza con hacer reaparecer a Ortega mientras se reporta una trama contra Avilés",
+    "channel": "100 NOTICIAS NICARAGUA",
+    "published": "Transmitido hace 5 h",
+    "views_text": "56,725 vistas",
+    "views": 56725
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=H9PlcuJ7yhc",
+    "title": "🚨 ¿QUÉ PASA EN EL CARMEN? Silencio en la Gritería de Ortega y Murillo",
+    "channel": "Nicaragua Actual",
+    "published": "hace 6 días",
+    "views_text": "14,009 vistas",
+    "views": 14009
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8ki_fwqkcME",
+    "title": "🏍️ ¡Dos intentos para entrar a Nicaragua! Abrar Hassan revela su experiencia en la frontera",
+    "channel": "100 NOTICIAS NICARAGUA",
+    "published": "hace 3 días",
+    "views_text": "4,445 vistas",
+    "views": 4445
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_JwvVxXyqlc",
+    "title": "20 años sin cambiar presidente: Así sepultó Daniel Ortega las elecciones en Nicaragua",
+    "channel": "Confidencial",
+    "published": "hace 4 días",
+    "views_text": "9,772 vistas",
+    "views": 9772
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=5GpcTO9jdOI",
+    "title": "The Panama Canal Was Supposed To Be In Nicaragua",
+    "channel": "Whypheric",
+    "published": "hace 12 h",
+    "views_text": "14,717 vistas",
+    "views": 14717
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=y8TgLKcagO8",
+    "title": "Campeonato Latinoamericano de Supercross en Nicaragua",
+    "channel": "vivanicaragua13",
+    "published": "Transmitido hace 2 días",
+    "views_text": "42,540 vistas",
+    "views": 42540
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nQcgIJ-F3do",
+    "title": "Nicaragua Doesn't Want Costa Rica's Tourism 🇳🇮 🇨🇷",
+    "channel": "Scott Alan Miller is Living in Nicaragua",
+    "published": "hace 6 días",
+    "views_text": "1,044 vistas",
+    "views": 1044
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZH1AWHdYxh0",
+    "title": "🇳🇮 Nicaragua: reportan grave estado de salud de Daniel Ortega tras hospitalización | DNews",
+    "channel": "DNews",
+    "published": "hace 11 h",
+    "views_text": "21,387 vistas",
+    "views": 21387
+   }
+  ],
+  "China": [
+   {
+    "url": "https://www.youtube.com/watch?v=vW292ad9LH4",
+    "title": "Xi Arrives in Florida for G20 Amid US-China Chip Tensions",
+    "channel": "Bloomberg Television",
+    "published": "hace 1 día",
+    "views_text": "21,369 vistas",
+    "views": 21369
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UsTqAmdieIA",
+    "title": "IMÁGENES DEL FUERTE TERREMOTO EN CHINA: El movimiento telúrico ya deja decenas de muertos",
+    "channel": "NTN24",
+    "published": "hace 12 h",
+    "views_text": "231,028 vistas",
+    "views": 231028
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6g3RNJN_i0s",
+    "title": "Terremoto en China: las imágenes de la destrucción que dejó el sismo de magnitud 5.8 | El Comercio",
+    "channel": "EL COMERCIO",
+    "published": "hace 9 h",
+    "views_text": "9,242 vistas",
+    "views": 9242
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9yPljxGiHas",
+    "title": "La carrera de la IA trata sobre quién ganará. Tom Friedman acaba de regresar de China con una adv...",
+    "channel": "New York Times Opinion y The New York Times",
+    "published": "hace 3 días",
+    "views_text": "341,544 vistas",
+    "views": 341544
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Js_H_GtBgEc",
+    "title": "Costco CHINA 🇨🇳",
+    "channel": "ShoPhoCho",
+    "published": "hace 8 h",
+    "views_text": "278,493 vistas",
+    "views": 278493
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6FQaxCJg6tA",
+    "title": "Aquí es donde está TODO el dinero de China 🇨🇳",
+    "channel": "PlanetaJuan",
+    "published": "hace 5 días",
+    "views_text": "1,040,749 vistas",
+    "views": 1040749
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EDLE7XC5BUw",
+    "title": "ÚLTIMA HORA | Devastador terremoto en China: decenas de fallecidos tras un seísmo de 5,8",
+    "channel": "Negocios TV",
+    "published": "hace 1 día",
+    "views_text": "1,271,433 vistas",
+    "views": 1271433
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0z1E20LtlKA",
+    "title": "Asi es LA CIUDAD MAS FUTURISTA del MUNDO en CHINA",
+    "channel": "Oscar Alejandro",
+    "published": "hace 3 días",
+    "views_text": "439,392 vistas",
+    "views": 439392
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rXipBpQDQBM",
+    "title": "How China Is Trying to Catch Up on AI Chips",
+    "channel": "Bloomberg Originals",
+    "published": "hace 3 días",
+    "views_text": "656,051 vistas",
+    "views": 656051
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=V15XoUBILfk",
+    "title": "ESTA ES LA REALIDAD DE VISITAR CHINA HOY EN DÍA",
+    "channel": "Dana Lucia",
+    "published": "hace 4 días",
+    "views_text": "345,244 vistas",
+    "views": 345244
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gjwggeLM810",
+    "title": "Why Is Taiwan So Important to China? 🇹🇼 #history #geography#taiwan",
+    "channel": "Uncovered-Tv",
+    "published": "hace 2 días",
+    "views_text": "61,586 vistas",
+    "views": 61586
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WiGhPNRVidY",
+    "title": "La obsesión de China con el Rafale: Cómo Xi Jinping difunde propaganda para vender sus armas | CH...",
+    "channel": "Firstpost",
+    "published": "hace 2 días",
+    "views_text": "188,014 vistas",
+    "views": 188014
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZO4ZKkZg_d0",
+    "title": "El perturbador programa de citas de \"rostros de plástico\" de China",
+    "channel": "Wonny",
+    "published": "hace 2 días",
+    "views_text": "2,693,182 vistas",
+    "views": 2693182
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=cDGCBg3xL1c",
+    "title": "ASI ES LA VIDA NOCTURNA EN CHINA ¡Una Locura!",
+    "channel": "Oscar Alejandro",
+    "published": "hace 6 días",
+    "views_text": "322,099 vistas",
+    "views": 322099
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=xN4gyB6NKzk",
+    "title": "China's Cheap Mini PCs Are Shaking Up the Entire Laptop Industry!",
+    "channel": "Prime Insights",
+    "published": "hace 2 días",
+    "views_text": "720,273 vistas",
+    "views": 720273
+   }
+  ],
+  "Padilla": [
+   {
+    "url": "https://www.youtube.com/watch?v=4mfQqzWg8WA",
+    "title": "PODCAST DE PADILLA #697 — CRUZ AZUL BICAMPEÓN DEL FÚTBOL MEXICANO // 40 MILLONES DE CHIVAS LLORANDO ",
+    "channel": "Santiago Padilla",
+    "published": "hace 8 h",
+    "views_text": "52,355 vistas",
+    "views": 52355
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=g_uGcf0oCeI",
+    "title": "Conmoción por asesinato de al menos 14 jóvenes en Padilla, Cauca",
+    "channel": "Noticias RCN",
+    "published": "hace 13 h",
+    "views_text": "13,826 vistas",
+    "views": 13826
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3UEGkoqptHs",
+    "title": "Paz Padilla recuerda la petición que le hizo su hija en su boda - El Hormiguero",
+    "channel": "Antena 3",
+    "published": "hace 8 h",
+    "views_text": "5,309 vistas",
+    "views": 5309
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rJ8I_Rw_8VA",
+    "title": "Lella Ford Reveals Why Daniel Padilla Didn't Want Her in Showbiz | Toni Talks",
+    "channel": "Toni Gonzaga Studio",
+    "published": "hace 2 días",
+    "views_text": "1,075,178 vistas",
+    "views": 1075178
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gJW5_2gsi_Y",
+    "title": "MASACRE EN PADILLA CAUCA",
+    "channel": "Noticias Del Medio día Buenaventura",
+    "published": "hace 10 h",
+    "views_text": "8,881 vistas",
+    "views": 8881
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dwFb13vhzss",
+    "title": "🔴 #ultimahora / Tragedia en Padilla, Cauca  - 14 de Diciembre de 2026",
+    "channel": "NOTICIERO NOTI5",
+    "published": "hace 14 h",
+    "views_text": "59,799 vistas",
+    "views": 59799
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qjGTI7amRQ0",
+    "title": "Tras m4s4cre en Padilla, Cauca, le envían mensaje a Abelardo De La Espriella | El Debate",
+    "channel": "RevistaSemana",
+    "published": "hace 10 h",
+    "views_text": "5,581 vistas",
+    "views": 5581
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z-QUAw7J0jE",
+    "title": "The Morning After SNL With Ashley Padilla & Sarah Sherman | Table Mates | Architectural Digest",
+    "channel": "Architectural Digest",
+    "published": "hace 1 día",
+    "views_text": "357,876 vistas",
+    "views": 357876
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=24vV9o0IM-Y",
+    "title": "🔴 ATENTOS. Masacre en Padilla, Cauca: esta es la información que se conoce | El Debate",
+    "channel": "RevistaSemana",
+    "published": "Transmitido hace 13 h",
+    "views_text": "8,069 vistas",
+    "views": 8069
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6AvtsK4oO5Y",
+    "title": "Un golpe bajo y desagradable detiene la pelea. El combate entre Chase Hooper y Chris Padilla term...",
+    "channel": "mmadbm",
+    "published": "hace 2 días",
+    "views_text": "37,933 vistas",
+    "views": 37933
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nVo63tuJtws",
+    "title": "Masacre en Padilla, Cauca: 14 jóvenes asesinados durante una fiesta y 11 heridos",
+    "channel": "Noticias Caracol",
+    "published": "hace 4 h",
+    "views_text": "8,417 vistas",
+    "views": 8417
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=5dizdPLE3IM",
+    "title": "Masacre en Padilla: las pistas sobre el asesinato de 13 personas en Cauca | El Espectador",
+    "channel": "El Espectador",
+    "published": "hace 14 h",
+    "views_text": "21,805 vistas",
+    "views": 21805
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Wuu_119ZjXs",
+    "title": "M4s4cre EN PADILLA: información sobre los jóvenes que estaban en la fiesta | El Debate",
+    "channel": "RevistaSemana",
+    "published": "hace 10 h",
+    "views_text": "10,614 vistas",
+    "views": 10614
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=5Yc7al1Fm0g",
+    "title": "Calleja: Robin Padilla, Imee Marcos likely to vote to acquit vp sara",
+    "channel": "Bilyonaryo News Channel",
+    "published": "hace 1 h",
+    "views_text": "374 vistas",
+    "views": 374
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4tGHwNzg6uE",
+    "title": "Un soldado del Ejército y su esposa, entre las víctimas de la masacre en Padilla, Cauca",
+    "channel": "Noticias RCN",
+    "published": "hace 6 h",
+    "views_text": "10,421 vistas",
+    "views": 10421
+   }
+  ],
+  "#MasterChefCelebrityColombia": [
+   {
+    "url": "https://www.youtube.com/watch?v=6Cxpbkr4BLw",
+    "title": "URGENTE !! MASTER CHEF CELEBRITY COLOMBIA 2026 AVANCE CAPITULO",
+    "channel": "Mar TV",
+    "published": "hace 11 h",
+    "views_text": "1,831 vistas",
+    "views": 1831
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4A1hQ0kxTS8",
+    "title": "👨‍🍳MASTERCHEF CELEBRITY 2026| AV CAP 119| SE SALE DE CONTROL EN BARRANQUILLA! GRITOS, SUPLICA Y CAOS",
+    "channel": "SHOWBIZ AL DIA",
+    "published": "hace 14 h",
+    "views_text": "10,049 vistas",
+    "views": 10049
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9SQDWPAi1tQ",
+    "title": "Caos Total Y Rebelión En Un Reto Por Equipos Sin Control | MasterChef México Celebrity",
+    "channel": "MasterChef Mundo TV",
+    "published": "hace 3 días",
+    "views_text": "10,558 vistas",
+    "views": 10558
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ImAHMQUYNio",
+    "title": "MASTERCHEF CELEBRITY 2026 | ¡FINALISTAS FILTRADOS! Así quedó el TOP 6 👨‍🍳🔥",
+    "channel": "TopAX",
+    "published": "hace 3 días",
+    "views_text": "17,272 vistas",
+    "views": 17272
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qlBXnAYlKMw",
+    "title": "ELIMINADO !! MASTER CHEF CELEBRITY COLOMBIA 2026 AVANCE CAPITULO",
+    "channel": "Mar TV",
+    "published": "hace 2 días",
+    "views_text": "17,152 vistas",
+    "views": 17152
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=AVlDZB5WJ1Y",
+    "title": "SE FILTRO !! MASTER CHEF CELEBRITY COLOMBIA 2026 AVANCE CAPITULO",
+    "channel": "Mar TV",
+    "published": "hace 5 días",
+    "views_text": "4,759 vistas",
+    "views": 4759
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=xvAOLSFEsoI",
+    "title": "URGENTE !! MASTER CHEF CELEBRITY COLOMBIA 2026 AVANCE CAPITULO",
+    "channel": "Mar TV",
+    "published": "hace 1 día",
+    "views_text": "7,354 vistas",
+    "views": 7354
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-k9BkHwaifw",
+    "title": "SUPER SPOILER !! MASTER CHEF CELEBRITY COLOMBIA 2026 AVANCE CAPITULO",
+    "channel": "Mar TV",
+    "published": "hace 5 días",
+    "views_text": "5,286 vistas",
+    "views": 5286
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZXVkUhOI-pM",
+    "title": "Pánico En Los Fogones A Segundos Del Gran Desastre | MasterChef México Celebrity",
+    "channel": "MasterChef Mundo TV",
+    "published": "hace 6 días",
+    "views_text": "16,217 vistas",
+    "views": 16217
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6OiPNjD7Eqg",
+    "title": "Sebastián Vega OPINÓ sobre de la ausencia de Tuto en la recta final de MasterChef Celebrity",
+    "channel": "RCN Radio",
+    "published": "hace 4 días",
+    "views_text": "10,168 vistas",
+    "views": 10168
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uNdG7s_LhpQ",
+    "title": "SPOILER !! MASTER CHEF CELEBRITY COLOMBIA 2026 AVANCE CAPITULO",
+    "channel": "Mar TV",
+    "published": "hace 1 día",
+    "views_text": "2,210 vistas",
+    "views": 2210
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EnJKJIbJHdE",
+    "title": "ULTIMA HORA !! MASTER CHEF CELEBRITY COLOMBIA 2026 AVANCE CAPITULO",
+    "channel": "Mar TV",
+    "published": "hace 6 días",
+    "views_text": "24,001 vistas",
+    "views": 24001
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9aX33qzsjp4",
+    "title": "Verónica Orozco RESPONDIÓ qué piensa de Jimmy Vásquez y sus comentarios sobre ella.",
+    "channel": "RCN Radio",
+    "published": "hace 5 días",
+    "views_text": "74,378 vistas",
+    "views": 74378
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3wNt9JsHap0",
+    "title": "Duelo Mortal Con Mandil Negro Y Un Adiós Desgarrador | MasterChef México Celebrity",
+    "channel": "MasterChef Mundo TV",
+    "published": "hace 5 días",
+    "views_text": "11,082 vistas",
+    "views": 11082
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Bxcdn4DPvgs",
+    "title": "Masterchef al Hueco se quedaron sin DINERO y se fueron de Colombia",
+    "channel": "Calientitos TV 2",
+    "published": "hace 5 días",
+    "views_text": "6,441 vistas",
+    "views": 6441
+   }
+  ],
+  "OFAC": [
+   {
+    "url": "https://www.youtube.com/watch?v=IRWZfZybDxs",
+    "title": "OFAC Sanctions List: 63 Listings Removed #Shorts",
+    "channel": "The AML World",
+    "published": "hace 7 días",
+    "views_text": "13 vistas",
+    "views": 13
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VO2jpcLhMuE",
+    "title": "CAMS: How OFAC Sanctions Work | Six Minutes: CAMS, Part 4",
+    "channel": "Six Minutes",
+    "published": "hace 2 días",
+    "views_text": "1 vista",
+    "views": 1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4YunJnqNkqk",
+    "title": "What Is OFAC in Law? $10M Foreign Deal Freeze & Licenses | 100 Day Law School #shorts",
+    "channel": "Altierior Motive™️",
+    "published": "hace 6 días",
+    "views_text": "87 vistas",
+    "views": 87
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=r_GWfOxyCQo",
+    "title": "OFAC extends protection against PDVSA 2020 bondholders until January 22, 2027",
+    "channel": "VPItv",
+    "published": "hace 4 días",
+    "views_text": "3,146 vistas",
+    "views": 3146
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=w054tqciGhk",
+    "title": "Fifty: who really owns your supplier? OFAC 50 Percent Rule checks on Relate",
+    "channel": "JAK",
+    "published": "hace 5 días",
+    "views_text": "3 vistas",
+    "views": 3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z8CXgXy0aiM",
+    "title": "OFAC: sanciones contra 24 personas y 10 empresas vinculadas al CJNG #shorts",
+    "channel": "Central Live",
+    "published": "hace 4 días",
+    "views_text": "10,293 vistas",
+    "views": 10293
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vbvgby7Hc5I",
+    "title": "OFAC sanciona a exfuncionarios y funcionarios de Jalisco y Nayarit ligados a Audías Flores",
+    "channel": "Personajes México",
+    "published": "hace 4 días",
+    "views_text": "2,756 vistas",
+    "views": 2756
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7W03dRJIJ18",
+    "title": "Ace Your AML Interview: SARs, OFAC 50% Rule, CDD vs EDD & More",
+    "channel": "Jay Get It",
+    "published": "hace 4 días",
+    "views_text": "18 vistas",
+    "views": 18
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=lq7FkicuHUE",
+    "title": "me when nonprofit onboarding runs IRS verification and OFAC screening in one call",
+    "channel": "Pledge Software",
+    "published": "hace 5 días",
+    "views_text": "154 vistas",
+    "views": 154
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=PXgRZi_E3Uc",
+    "title": "EE. UU. retira 63 nombres de la lista OFAC, incluye colombianos",
+    "channel": "Supergato Noticias",
+    "published": "hace 5 días",
+    "views_text": "5 vistas",
+    "views": 5
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=flgyeWu2ZkY",
+    "title": "US Treasury Removes 63 Names From Its Sanctions List on December 7, 2026",
+    "channel": "Outbound Investment",
+    "published": "hace 6 días",
+    "views_text": "16 vistas",
+    "views": 16
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=tH2F6N7f0y0",
+    "title": "Compresor de aire horizontal sin aceite JCB Silent Pro de 50 L: Unboxing y configuración | JCB-OF...",
+    "channel": "JCB Tools",
+    "published": "hace 4 días",
+    "views_text": "98 vistas",
+    "views": 98
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uxTePipEP4w",
+    "title": "Ofac hits",
+    "channel": "DaylightAML",
+    "published": "hace 4 días",
+    "views_text": "4 vistas",
+    "views": 4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yZnFHTgQ7tw",
+    "title": "OFAC y Costa Rica: 28 contratos bajo investigación #shorts",
+    "channel": "Alejandro Marcano Santelli",
+    "published": "hace 10 h",
+    "views_text": "186 vistas",
+    "views": 186
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ClBQ6V_taSo",
+    "title": "Compliance al Día | Sanciones OFAC, AML, ABC y Control de Exportaciones",
+    "channel": "Diaz Reus",
+    "published": "Transmitido hace 3 días",
+    "views_text": "11 vistas",
+    "views": 11
+   }
+  ],
+  "Omar Bula": [
+   {
+    "url": "https://www.youtube.com/watch?v=Bfnak9DBaKU",
+    "title": "🔥 ¡TREMENDA TRAPEADA! Omar Bula se baila a la izquierda del Senado y de paso les da cátedra",
+    "channel": "Dr. Alex | DERECHO · POLÍTICA · TENDENCIAS",
+    "published": "hace 6 h",
+    "views_text": "63,625 vistas",
+    "views": 63625
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=AauMO_2w6fo",
+    "title": "\"¿Reconocen a este gobierno sí o no?\": el cara a cara de Omar Bula con senadores del Pacto Histórico",
+    "channel": "Blu Radio",
+    "published": "hace 5 h",
+    "views_text": "3,323 vistas",
+    "views": 3323
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ISfHJOV9szQ",
+    "title": "Iván Cepeda pide la renuncia del canciller Omar Bula durante debate de control político",
+    "channel": "VANGUARDIA",
+    "published": "hace 9 h",
+    "views_text": "7,697 vistas",
+    "views": 7697
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=QPLHNpHT_kI",
+    "title": "Canciller Omar Bula FRENÓ EN SECO al Infame Ivan Cepda",
+    "channel": "Por la Derecha",
+    "published": "hace 5 h",
+    "views_text": "15,379 vistas",
+    "views": 15379
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uyExINrD6Z8",
+    "title": "🔴 EnVIVO | Cepeda Enfrenta Cara a Cara al Canciller Omar Bula en Debate de Control Político",
+    "channel": "Mentes Políticas",
+    "published": "Transmitido hace 8 h",
+    "views_text": "42,028 vistas",
+    "views": 42028
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FpqnIBJ8xJ0",
+    "title": "Canciller Omar Bula encara al Pacto Histórico: \"¿Reconocen a este gobierno?\"",
+    "channel": "RED MÁS Noticias",
+    "published": "hace 5 h",
+    "views_text": "3,610 vistas",
+    "views": 3610
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VAjJct-ojCc",
+    "title": "Duvalier le rehala unas rodilleras a el canciller Omar Bula",
+    "channel": "Revista Pacto",
+    "published": "hace 5 h",
+    "views_text": "4,675 vistas",
+    "views": 4675
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=QOvPIpoaeyQ",
+    "title": "BRUTAL PEINADA EN EL SENADO Canciller Omar Bula DESENMASCARA la doble moral de Cepeda y la izquierda",
+    "channel": "Cristhian F Gordillo  (Cfgordillor)",
+    "published": "hace 6 h",
+    "views_text": "1,394 vistas",
+    "views": 1394
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qmmYdPAovhc",
+    "title": "7 MEMORIAS DEL MUNDO Audio Libro por Omar Bula Escobar",
+    "channel": "Free Audiobook",
+    "published": "hace 6 días",
+    "views_text": "1 vista",
+    "views": 1
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FK8pSNrB3UA",
+    "title": "Canciller Omar Bula destacó la importancia de administrar con rigor los recursos públicos",
+    "channel": "Cancillería Colombia",
+    "published": "hace 9 h",
+    "views_text": "34 vistas",
+    "views": 34
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=HNAcNBSFWIg",
+    "title": "Canciller Omar Bula pide explicaciones a embajada de China por donaciones a partidos políticos",
+    "channel": "Diario Digital LARAZONCO",
+    "published": "hace 12 h",
+    "views_text": "496 vistas",
+    "views": 496
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=InPu1Jmg3OE",
+    "title": "SE CAYÓ LA MENTIRA DE PETRO CON EL CUENTO DEL AUTOATENTADO Y VAN POR QUIEN DIO LA ORDEN",
+    "channel": "Fvck Mamerto",
+    "published": "Transmitido hace 4 h",
+    "views_text": "30,677 vistas",
+    "views": 30677
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Yu-Zz3tP6gw",
+    "title": "Cuestionamientos a la Cancillería ",
+    "channel": "Noticiero Senado ",
+    "published": "hace 3 días",
+    "views_text": "2 vistas",
+    "views": 2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-Qgi1ZfDDCg",
+    "title": "Más cooperación contra el crimen organizado | Canciller Omar Bula Escobar en Bruselas",
+    "channel": "Cancillería Colombia",
+    "published": "hace 4 días",
+    "views_text": "1,062 vistas",
+    "views": 1062
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nQySXKCBjAY",
+    "title": "Canciller Omar Bula Escobar a la palestra :: Regalos navideños de China a solución diplomatica",
+    "channel": "Telecanal",
+    "published": "Transmitido hace 7 h",
+    "views_text": "10 vistas",
+    "views": 10
+   }
+  ]
+ }
+}
