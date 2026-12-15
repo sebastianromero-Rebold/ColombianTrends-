@@ -1,0 +1,1398 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T07:30:00-05:00",
+ "headline": "Navidad en casa y el ahorro de energía por El Niño marcan el día; la política (Cuba y Nicaragua, Padilla) domina X pero es tema a evitar",
+ "summary": [
+  "Lo más buscado en Colombia hoy es político (ruptura con Cuba y Nicaragua, 5000+): marca debe mantenerse al margen.",
+  "MasterChef Celebrity Colombia lleva 6 horas en el top de X y activa interés por cocina y electrodomésticos.",
+  "Decoración navideña lidera en vistas (278 mil) y Homecenter tiene su propia colección Mawisa con 197 mil vistas.",
+  "El Niño sigue presionando el ahorro de energía hasta 2027: oportunidad para neveras de bajo consumo y luz solar.",
+  "Hoy no hubo datos de Chrome ni de Mercado Libre: no vimos publicaciones de TikTok, Instagram ni Facebook."
+ ],
+ "national_trends": [
+  {
+   "id": "ruptura-relaciones-cuba-nicaragua",
+   "title": "Colombia rompe relaciones con Cuba y Nicaragua",
+   "topic": "política",
+   "description": "El presidente De la Espriella rompió relaciones con Cuba y Nicaragua y pidió a sus diplomáticos salir del país. Es la búsqueda de mayor volumen de Google Trends Colombia hoy y Nicaragua, Canciller y Embajador están en el top de X.",
+   "why_now": "Anuncio del 14 de diciembre; el canciller Omar Bula defendió la decisión en el Congreso.",
+   "brand_angle": "Tema político y de orden diplomático: no es apto para marcas. Solo monitorear.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 5,
+   "momentum": "pico",
+   "platforms": [
+    "Google",
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 483172,
+    "basis": "muestra",
+    "search_volume": "5000+",
+    "visible_engagement": "Video de NTN24 sobre Ortega con 372.074 vistas; 'Nicaragua' 4 de 6 horas en el top de X (23.575 tuits)",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=Fg36Zb_cZ20",
+     "platform": "YouTube",
+     "author": "DNews",
+     "date": "2026-12-14",
+     "description": "Sucesión Ortega-Murillo en Nicaragua",
+     "engagement": "97.839 vistas",
+     "reach": 97839,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Kvk1UY5dnzs",
+     "platform": "YouTube",
+     "author": "NTN24",
+     "date": "2026-12-14",
+     "description": "Salud de Daniel Ortega",
+     "engagement": "372.074 vistas",
+     "reach": 372074,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MhePkecIxgg",
+     "platform": "YouTube",
+     "author": "Telemundo 51 Miami",
+     "date": "2026-12-15",
+     "description": "Colombia rompe relaciones con Cuba y Nicaragua",
+     "engagement": "8.094 vistas",
+     "reach": 8094,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=jCx7-xfu8yY",
+     "platform": "YouTube",
+     "author": "100 NOTICIAS NICARAGUA",
+     "date": "2026-12-15",
+     "description": "Colombia rompe con Nicaragua y Cuba: 24 horas para salir",
+     "engagement": "5.165 vistas",
+     "reach": 5165,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html",
+     "platform": "Prensa",
+     "author": "El País",
+     "date": "2026-12-15",
+     "description": "El País: De la Espriella rompe relaciones con Cuba y Nicaragua",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "debate-canciller-omar-bula",
+   "title": "Debate de control político al canciller Omar Bula",
+   "topic": "política",
+   "description": "El canciller Omar Bula fue citado a debate en el Senado; Iván Cepeda pidió su renuncia. 'Omar Bula', 'Canciller' y 'Embajador' llevan 4 a 6 horas en el top de X.",
+   "why_now": "Debate ocurrido hoy tras la ruptura con Cuba y Nicaragua.",
+   "brand_angle": "Política polarizante: no participar.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 128729,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de 63.625 y 42.028 vistas; 'Omar Bula' 15.316 tuits",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=Bfnak9DBaKU",
+     "platform": "YouTube",
+     "author": "Dr. Alex | DERECHO · POLÍTICA · TENDENCIAS",
+     "date": "2026-12-15",
+     "description": "Omar Bula frente al Senado",
+     "engagement": "63.625 vistas",
+     "reach": 63625,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uyExINrD6Z8",
+     "platform": "YouTube",
+     "author": "Mentes Políticas",
+     "date": "2026-12-15",
+     "description": "Debate de control político Cepeda vs. canciller Bula (en vivo)",
+     "engagement": "42.028 vistas",
+     "reach": 42028,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=QPLHNpHT_kI",
+     "platform": "YouTube",
+     "author": "Por la Derecha",
+     "date": "2026-12-15",
+     "description": "Canciller Bula y Cepeda",
+     "engagement": "15.379 vistas",
+     "reach": 15379,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ISfHJOV9szQ",
+     "platform": "YouTube",
+     "author": "VANGUARDIA",
+     "date": "2026-12-15",
+     "description": "Cepeda pide la renuncia del canciller Bula",
+     "engagement": "7.697 vistas",
+     "reach": 7697,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "masacre-padilla-cauca",
+   "title": "Masacre en Padilla, Cauca",
+   "topic": "otro",
+   "description": "Medios reportan el asesinato de al menos 14 jóvenes en Padilla, Cauca. 'Padilla' y 'Masacre' están 6 horas en el top de X.",
+   "why_now": "Hecho del 14 de diciembre.",
+   "brand_angle": "Tragedia y orden público: no usar para marca.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 82506,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de 59.799 vistas; 'Padilla' 25.499 tuits y 'Masacre' 18.683",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=dwFb13vhzss",
+     "platform": "YouTube",
+     "author": "NOTICIERO NOTI5",
+     "date": "2026-12-14",
+     "description": "Tragedia en Padilla, Cauca",
+     "engagement": "59.799 vistas",
+     "reach": 59799,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=g_uGcf0oCeI",
+     "platform": "YouTube",
+     "author": "Noticias RCN",
+     "date": "2026-12-14",
+     "description": "Asesinato de al menos 14 jóvenes en Padilla, Cauca",
+     "engagement": "13.826 vistas",
+     "reach": 13826,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=gJW5_2gsi_Y",
+     "platform": "YouTube",
+     "author": "Noticias Del Medio día Buenaventura",
+     "date": "2026-12-15",
+     "description": "Masacre en Padilla, Cauca",
+     "engagement": "8.881 vistas",
+     "reach": 8881,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "masterchef-celebrity-colombia",
+   "title": "MasterChef Celebrity Colombia: recta final",
+   "topic": "entretenimiento",
+   "description": "El reality está en la recta final con eliminados, finalistas filtrados y emociones virales (Emiro, Pautips). El hashtag lleva 6 horas en el top de X y 'pautips' aparece en Google Trends.",
+   "why_now": "Capítulos diarios y cercanía de la final.",
+   "brand_angle": "Entorno de cocina: ancla natural para freidoras, hornos, estufas y utensilios; mejor como contenido propio que como colgarse de personas del reality.",
+   "homecenter_fit": "medio",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "subiendo",
+   "platforms": [
+    "X",
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [
+    "#MasterChefCelebrityColombia"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 3,
+    "potential_reach": 46304,
+    "basis": "muestra",
+    "search_volume": "200+",
+    "visible_engagement": "Avances de 17.272 y 17.152 vistas; hashtag 6 de 6 horas en el top de X",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=ImAHMQUYNio",
+     "platform": "YouTube",
+     "author": "TopAX",
+     "date": "2026-12-12",
+     "description": "MasterChef Celebrity 2026: finalistas filtrados, top 6",
+     "engagement": "17.272 vistas",
+     "reach": 17272,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qlBXnAYlKMw",
+     "platform": "YouTube",
+     "author": "Mar TV",
+     "date": "2026-12-13",
+     "description": "Eliminado: avance del capítulo",
+     "engagement": "17.152 vistas",
+     "reach": 17152,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=4A1hQ0kxTS8",
+     "platform": "YouTube",
+     "author": "SHOWBIZ AL DIA",
+     "date": "2026-12-14",
+     "description": "Avance cap. 119: caos en Barranquilla",
+     "engagement": "10.049 vistas",
+     "reach": 10049,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6Cxpbkr4BLw",
+     "platform": "YouTube",
+     "author": "Mar TV",
+     "date": "2026-12-14",
+     "description": "Avance de capítulo",
+     "engagement": "1.831 vistas",
+     "reach": 1831,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.infobae.com/colombia/2026/12/14/pautips-respondio-a-las-criticas-por-su-reaccion-al-ver-a-su-esposo-en-masterchef-celebrity-colombia-casi-se-priva-de-la-emocion/",
+     "platform": "Prensa",
+     "author": "Infobae",
+     "date": "2026-12-14",
+     "description": "Infobae: Pautips responde a críticas por su reacción en MasterChef Celebrity",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "recorte-gasto-publico",
+   "title": "Recorte de $3,2 billones al gasto público",
+   "topic": "economía",
+   "description": "El Gobierno anunció un nuevo recorte de $3,2 billones y pide facultades al Congreso para reducir el Estado en 40 %; el ajuste total llega a $17,06 billones.",
+   "why_now": "Anuncio de ayer; 'gasto público' en Google Trends.",
+   "brand_angle": "Política fiscal: no apta para contenido de marca.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Google",
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": "200+",
+    "visible_engagement": "Sin publicaciones de redes vistas; solo cobertura de prensa",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.lasillavacia.com/en-vivo/abelardo-le-insiste-al-congreso-en-tener-poderes-extras-para-el-recorte-fiscal/",
+     "platform": "Prensa",
+     "author": "La Silla Vacía",
+     "date": "2026-12-15",
+     "description": "La Silla Vacía: poderes extras para el recorte fiscal",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-anuncia-nuevo-recorte-de-3-2-billones-al-gasto-publico-pide-facultades-al-congreso-para-reducir-tamano-del-estado-en-3609371",
+     "platform": "Prensa",
+     "author": "El Tiempo",
+     "date": "2026-12-15",
+     "description": "El Tiempo: nuevo recorte de $3,2 billones al gasto público",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "maria-jose-vargas-policia",
+   "title": "María José Vargas, primera oficial trans de la Policía",
+   "topic": "cultura",
+   "description": "Historia de la primera mujer trans con grado de oficial de la Policía Nacional, que aspira a ser general. Aparece en Google Trends con 200+ búsquedas.",
+   "why_now": "Entrevistas publicadas ayer.",
+   "brand_angle": "Tema de identidad y de una institución: requiere cuidado, no se recomienda a Homecenter.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "precaución",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Google",
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": "200+",
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.eltiempo.com/cultura/gente/maria-jose-vargas-la-primera-mujer-trans-en-alcanzar-el-grado-oficial-de-la-policia-nacional-ahora-quiere-ser-general-3609202",
+     "platform": "Prensa",
+     "author": "El Tiempo",
+     "date": "2026-12-14",
+     "description": "El Tiempo: primera mujer trans con grado de oficial de la Policía",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://hsbnoticias.com/noticias/maria-jose-vargas-la-primera-oficial-trans-de-la-policia-conto-como-comenzo-su-historia",
+     "platform": "Prensa",
+     "author": "HSB Noticias",
+     "date": "2026-12-14",
+     "description": "HSB Noticias: cómo comenzó su historia",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-casa",
+   "title": "Decoración navideña en casa",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "El video de decoración navideña con más vistas hoy suma 278.003; en Google escalan 'decoración navidad 2026 tendencias' y 'ideas decoración árbol de navidad'. Homecenter promueve árboles nevados, luces LED, metálicos y estilos nórdico y rústico.",
+   "why_now": "A 10 días de Navidad y con prima de diciembre.",
+   "opportunity": "Guía de árbol y mesa navideña con productos y precios, y comparativo de luces LED, para la última semana de compra.",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube",
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 356660,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "'Decoramos la Navidad' con 278.003 vistas; Alumbrado de Cali 63.183",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=AtOy49luLiM",
+     "platform": "YouTube",
+     "author": "Las Gemelas Del Free",
+     "date": "2026-12-10",
+     "description": "Decoramos la Navidad",
+     "engagement": "278.003 vistas",
+     "reach": 278003,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=llz8Bhiuw-A",
+     "platform": "YouTube",
+     "author": "VDVvamonosdeviaje",
+     "date": "2026-12-10",
+     "description": "Alumbrado de Cali 2026",
+     "engagement": "63.183 vistas",
+     "reach": 63183,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
+     "platform": "YouTube",
+     "author": "Casa Cristalia",
+     "date": "2026-12-10",
+     "description": "Decorando mi sala para Navidad 2026",
+     "engagement": "15.392 vistas",
+     "reach": 15392,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=tDJrVgVtIdo",
+     "platform": "YouTube",
+     "author": "Carlos Moreno",
+     "date": "2026-12-12",
+     "description": "Casas con decoraciones navideñas en Cali",
+     "engagement": "82 vistas",
+     "reach": 82,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/content/inspiracion-proyectos-hogar-navidad/",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: inspiración navideña (nevado, LED, metálicos, nórdico, rústico)",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "coleccion-mawisa-homecenter",
+   "title": "Colección Mawisa de Homecenter (artesanía wayúu)",
+   "subcategory": "decoración",
+   "conversation_type": "producto",
+   "description": "Homecenter lanzó la colección Mawisa, inspirada en lo ancestral; su video oficial suma 197.403 vistas y una arquitecta lo comenta hoy. No encontré página oficial de la colección en la búsqueda web.",
+   "why_now": "Lanzamiento reciente y tema de artesanía colombiana en hogares modernos.",
+   "opportunity": "Amplificar con creadores de decoración y mostrar la colección en ambientes reales, citando origen artesanal.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 197721,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video oficial con 197.403 vistas (contenido propio de Homecenter)",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=zBtQhOxgmsY",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-12-10",
+     "description": "Llega a Homecenter la nueva colección Mawisa",
+     "engagement": "197.403 vistas",
+     "reach": 197403,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BkUoHrOtZ44",
+     "platform": "YouTube",
+     "author": "Arquitecta Fran · Colombia",
+     "date": "2026-12-15",
+     "description": "Colombia está llevando la artesanía wayúu a los hogares modernos / Lo que está haciendo Homecenter me sorprendió",
+     "engagement": "318 vistas",
+     "reach": 318,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "herramientas-precio-calidad",
+   "title": "Herramientas: precio y calidad",
+   "subcategory": "herramientas",
+   "conversation_type": "recomendación",
+   "description": "Un video de herramientas baratas de Bogotá suma 25.466 vistas. En el autocompletar aparecen 'mejor taladro calidad precio', 'precio taladro dewalt' y 'pulidora homecenter'.",
+   "why_now": "Compras de fin de año y regalos para el hogar.",
+   "opportunity": "Comparativo de taladros por rango de precio con ensayo real y relación calidad-precio.",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 25466,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de 25.466 vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=ZmJCdd4q8w0",
+     "platform": "YouTube",
+     "author": "Modo Brandon",
+     "date": "2026-12-12",
+     "description": "Compré las herramientas más baratas de Bogotá",
+     "engagement": "25.466 vistas",
+     "reach": 25466,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat5650002/taladros-inalambricos/",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: categoría de taladros inalámbricos",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "remodelar-sin-obra-bajo-costo",
+   "title": "Remodelar sin obra y a bajo costo (cocina y baño)",
+   "subcategory": "remodelación",
+   "conversation_type": "tutorial",
+   "description": "En Google crecen 'remodelar cocina a bajo costo', 'remodelar cocina sin obra', 'remodelar baño con láminas de PVC', 'remodelar baño sin romper' y 'remodelar cocina con IA'. Los videos del día sobre remodelación tienen muy poco alcance.",
+   "why_now": "Búsquedas nuevas en autocompletar antes de las vacaciones, cuando la gente aprovecha para renovar.",
+   "opportunity": "Tutoriales de baño y cocina sin obra con láminas PVC, pintura para azulejo y presupuesto en COP.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Google",
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas; señal basada en autocompletar de Google y YouTube",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/content/centro-de-proyectos-disenos-de-banos-antes-y-despues/",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: diseños de baños antes y después",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://vivienda.com.co/15-trucos-para-remodelar-tu-bano-sin-obras/",
+     "platform": "Prensa",
+     "author": "vivienda.com.co",
+     "date": null,
+     "description": "vivienda.com.co: 15 trucos para remodelar el baño sin obras",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "plantas-interior-jardin",
+   "title": "Plantas de interior y jardín",
+   "subcategory": "jardinería",
+   "conversation_type": "idea",
+   "description": "Autocompletar: 'plantas de interior poca luz', 'jardín vertical homecenter' y 'materas homecenter'. Videos de plantas con 8.516 y 2.733 vistas.",
+   "why_now": "Decoración verde para el hogar en temporada de vacaciones.",
+   "opportunity": "Rutina de plantas de poca luz con materas y sustrato, y jardín vertical para balcón.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 11249,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de 8.516 y 2.733 vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=p8q_FxnF1sc",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": "2026-12-15",
+     "description": "El jardín más hermoso de Colombia",
+     "engagement": "8.516 vistas",
+     "reach": 8516,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DW7vRQDq-Vw",
+     "platform": "YouTube",
+     "author": "Señoras de las Plantas",
+     "date": "2026-12-13",
+     "description": "Por qué casi todo el mundo falla con el Anthurium warocqueanum",
+     "engagement": "2.733 vistas",
+     "reach": 2733,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat1670108/lamparas-solares-y-luces-para-jardin/?cid=cat1660028cat",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: lámparas solares y luces para jardín",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "arboles-de-navidad",
+   "name": "Árboles de Navidad (nevados y con luces integradas)",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Vistas altas en videos de decoración y búsquedas 'decoración navidad 2026 tendencias'; Homecenter recomienda medir la altura del techo y elegir con luces integradas o sin ellas.",
+   "strength": 4,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'Decoración navidad 2026' y 'ideas decoración arbol de navidad' en el autocompletar de Google a 10 días de Navidad; categoría activa en Homecenter"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cómo elegir el árbol según altura del techo y presupuesto, con antes y después.",
+   "platforms": [
+    "YouTube",
+    "Web"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 293395,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de decoración de 278.003 vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=AtOy49luLiM",
+     "platform": "YouTube",
+     "author": "Las Gemelas Del Free",
+     "date": "2026-12-10",
+     "description": "Decoramos la Navidad",
+     "engagement": "278.003 vistas",
+     "reach": 278003,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
+     "platform": "YouTube",
+     "author": "Casa Cristalia",
+     "date": "2026-12-10",
+     "description": "Decorando mi sala para Navidad 2026",
+     "engagement": "15.392 vistas",
+     "reach": 15392,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://homecenter.falabella.com.co/homecenter-co/category/cat6720978/Arboles-de-navidad",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: árboles de Navidad (marcas Dear Santa, Gio Home, Jardimex)",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "luces-led-navidad",
+   "name": "Luces LED y cortinas de luces navideñas",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "'Cortinas de luces navideñas' aparece en el autocompletar; Homecenter destaca luces LED y calidez de luz.",
+   "strength": 3,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Búsquedas 'cortinas de luces navideñas' en Google y categoría de luces en Homecenter"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Comparativo de luces LED cálidas vs. frías y consumo de energía.",
+   "platforms": [
+    "Google",
+    "Web"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 278003,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin cifras de producto; alcance del video de decoración",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat4130001/luces-de-navidad/?cid=_lnd_1444938",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: luces de Navidad",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AtOy49luLiM",
+     "platform": "YouTube",
+     "author": "Las Gemelas Del Free",
+     "date": "2026-12-10",
+     "description": "Decoramos la Navidad",
+     "engagement": "278.003 vistas",
+     "reach": 278003,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "taladro-inalambrico",
+   "name": "Taladro inalámbrico",
+   "subcategory": "herramientas",
+   "signal": "recomendado",
+   "why_trending": "Búsquedas 'mejor taladro inalámbrico calidad precio' y 'precio taladro inalámbrico dewalt/makita' en Google y YouTube.",
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Autocompletar de Google y YouTube con 'precio taladro…' y 'mejor taladro calidad precio'; sin datos de Mercado Libre hoy"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Test de 3 taladros por rango de precio con tareas reales de casa.",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 25466,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de herramientas con 25.466 vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=ZmJCdd4q8w0",
+     "platform": "YouTube",
+     "author": "Modo Brandon",
+     "date": "2026-12-12",
+     "description": "Compré las herramientas más baratas de Bogotá",
+     "engagement": "25.466 vistas",
+     "reach": 25466,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat5650002/taladros-inalambricos/",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: taladros inalámbricos (Makita, Bosch, Black+Decker)",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "laminas-pvc-pared-bano",
+   "name": "Láminas de PVC para pared de baño y cocina",
+   "subcategory": "remodelación",
+   "signal": "en crecimiento",
+   "why_trending": "'Remodelar baño con láminas de PVC' aparece en autocompletar de Google y YouTube; se instalan sobre el azulejo existente sin obra.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsquedas de remodelar 'con láminas pvc' y 'sin obra' en Google y YouTube; sin cifras de venta"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Baño renovado en un fin de semana con láminas PVC: materiales, tiempo y costo.",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/k/pvc-pared",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: paneles PVC de pared",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://vivienda.com.co/15-trucos-para-remodelar-tu-bano-sin-obras/",
+     "platform": "Prensa",
+     "author": "vivienda.com.co",
+     "date": null,
+     "description": "vivienda.com.co: remodelar baño sin obras",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "lamparas-solares-exterior",
+   "name": "Lámparas solares para exterior",
+   "subcategory": "mejoramiento del hogar",
+   "signal": "en crecimiento",
+   "why_trending": "'Mejor lámpara solar exterior' en autocompletar de Google y YouTube, en un contexto de ahorro de energía por El Niño.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsquedas 'mejor lámpara solar para exterior' en Google y YouTube"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Iluminar el jardín sin gastar energía: 3 lámparas solares probadas.",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat1670108/lamparas-solares-y-luces-para-jardin/?cid=cat1660028cat",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: lámparas solares y luces para jardín",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "plantas-y-materas",
+   "name": "Plantas de interior y materas",
+   "subcategory": "jardinería",
+   "signal": "recomendado",
+   "why_trending": "Autocompletar: 'plantas de interior poca luz', 'materas modernas', 'materas homecenter'.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "'Materas homecenter' y 'jardín vertical homecenter' en el autocompletar de Google"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "5 plantas de poca luz con matera y sustrato recomendados.",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 11249,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de 8.516 y 2.733 vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=DW7vRQDq-Vw",
+     "platform": "YouTube",
+     "author": "Señoras de las Plantas",
+     "date": "2026-12-13",
+     "description": "Anthurium warocqueanum",
+     "engagement": "2.733 vistas",
+     "reach": 2733,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=p8q_FxnF1sc",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": "2026-12-15",
+     "description": "El jardín más hermoso de Colombia",
+     "engagement": "8.516 vistas",
+     "reach": 8516,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "freidoras-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "'Mejor freidora de aire 2026 calidad precio' y 'precio freidora de aire oster/imusa' en el autocompletar; MasterChef Celebrity mantiene la cocina en conversación.",
+   "drivers": [
+    "Búsquedas calidad-precio y marcas (Oster, Ninja, Imusa)",
+    "Guía de capacidad por tamaño de hogar (Homecenter)",
+    "Cocina en tendencia por MasterChef Celebrity"
+   ],
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Autocompletar de Google y YouTube con 'precio freidora de aire', 'mejor freidora de aire 2026'"
+   },
+   "price_range": "Desde unos $120.000 en Falabella según búsqueda web; ofertas temporales",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Guía de tamaño de freidora por número de personas con recetas navideñas.",
+   "platforms": [
+    "Google",
+    "YouTube",
+    "Web"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 58,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Autocompletar con precio y 'mejor… 2026'; video de 58 vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat10408/freidoras-de-aire-y-air-fryer/?cid=cat10220023ftg",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: freidoras de aire",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://diariodelsur.com.co/noticias/freidora-de-aire-el-electrodomestico-que-conquista-los-hogares-colombianos",
+     "platform": "Prensa",
+     "author": "Diario del Sur",
+     "date": null,
+     "description": "Diario del Sur: la freidora de aire conquista los hogares colombianos",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lliyHt73dSk",
+     "platform": "YouTube",
+     "author": "El Genio Temporal",
+     "date": "2026-12-15",
+     "description": "Lo que viene después de la freidora de aire",
+     "engagement": "58 vistas",
+     "reach": 58,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "neveras-bajo-consumo",
+   "name": "Neveras no frost de bajo consumo",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "'Mejor nevera calidad precio colombia', 'precio neveras haceb/mabe' y 'nevera pequeña' en el autocompletar; El Niño se extendería hasta 2027 y el Gobierno pide mantener el ahorro de energía.",
+   "drivers": [
+    "Ahorro de energía por El Niño",
+    "Calidad-precio y marcas (Haceb, Mabe, Samsung)",
+    "Neveras pequeñas para apartamentos"
+   ],
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Autocompletar 'mejor nevera calidad precio colombia 2026' y 'precio neveras' en Google y YouTube"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cuánto consume cada nevera al mes y cómo ahorrar con El Niño.",
+   "platforms": [
+    "Google",
+    "YouTube",
+    "Prensa"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 32,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de pocas vistas (27 y 5); la señal fuerte es de búsqueda",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=uMTqJUQb2rU",
+     "platform": "YouTube",
+     "author": "Electrolux Colombia",
+     "date": "2026-12-10",
+     "description": "Nevecón Electrolux No Frost 528L Inverter",
+     "engagement": "27 vistas",
+     "reach": 27,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WXV6Jsb75VU",
+     "platform": "YouTube",
+     "author": "Ahorra con Rayo",
+     "date": "2026-12-09",
+     "description": "Cuánto gasta de verdad cada electrodoméstico",
+     "engagement": "5 vistas",
+     "reach": 5,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.alkosto.com/grandes-electrodomesticos",
+     "platform": "Web",
+     "author": "Alkosto",
+     "date": null,
+     "description": "Alkosto: grandes electrodomésticos",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/economia/el-nino-se-extenderia-hasta-2027-y-pone-en-alerta-las-reservas-de-agua-y-energia-4544170",
+     "platform": "Prensa",
+     "author": "La República",
+     "date": null,
+     "description": "La República: El Niño se extendería hasta 2027",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "lavadoras-y-lavadora-secadora",
+   "name": "Lavadoras y lavadora-secadora",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "'Mejor lavadora en colombia', 'lavadora secadora' y 'precio lavadora samsung/haceb' en el autocompletar; videos de reparación de fallas.",
+   "drivers": [
+    "Fallas frecuentes y reparación",
+    "Comparativos de marcas",
+    "Lavadora-secadora para apartamentos"
+   ],
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'Precio lavadora' y 'mejor lavadora 2026' en autocompletar de Google y YouTube"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cómo elegir lavadora o lavadora-secadora según el tamaño del apartamento.",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 2701,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de reparación con 2.367 vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=0tZdwS0SRto",
+     "platform": "YouTube",
+     "author": "REFRILAVADORAS",
+     "date": "2026-12-13",
+     "description": "Lavadora Samsung: problemas con la puerta y tarjeta",
+     "engagement": "2.367 vistas",
+     "reach": 2367,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=eFvjXtTbih0",
+     "platform": "YouTube",
+     "author": "TCL Colombia",
+     "date": "2026-12-11",
+     "description": "Lavadora TCL",
+     "engagement": "334 vistas",
+     "reach": 334,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.alkosto.com/grandes-electrodomesticos",
+     "platform": "Web",
+     "author": "Alkosto",
+     "date": null,
+     "description": "Alkosto: grandes electrodomésticos",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "aire-acondicionado-inverter",
+   "name": "Aire acondicionado inverter y portátil",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "'Mejor aire acondicionado inverter calidad precio' y 'precio aire acondicionado 12000 BTU' en el autocompletar; El Niño con temperaturas altas.",
+   "drivers": [
+    "Calor por El Niño",
+    "Consumo de energía (inverter)",
+    "Instalación y limpieza"
+   ],
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsquedas de precio por BTU y 'mejor aire acondicionado en colombia' en Google"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Cuánto cuesta enfriar un cuarto con aire inverter vs. ventilador.",
+   "platforms": [
+    "Google",
+    "Prensa"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Videos de YouTube de signals.json (15-dic, 2:55 a. m.) y búsquedas web de hoy; sin chrome.json ni publicaciones de TikTok/Instagram/Facebook"
+   },
+   "examples": [
+    {
+     "url": "https://www.larepublica.co/economia/el-nino-se-extenderia-hasta-2027-y-pone-en-alerta-las-reservas-de-agua-y-energia-4544170",
+     "platform": "Prensa",
+     "author": "La República",
+     "date": null,
+     "description": "La República: El Niño se extendería hasta 2027",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat10374/electrohogar-tecnologia-y-climatizacion/?cid=_lnd_1444390",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Homecenter: electrohogar, tecnología y climatización",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Guía express de árbol y luces para la última semana",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "¿Tu árbol cabe en tu sala? Mídelo en 10 segundos",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Apertura con revelación del árbol armado sobre una caja pequeña",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Reel con 3 árboles por tamaño y luces LED cálidas, precios en COP y tiempo de armado.",
+   "products_to_feature": [
+    "Árboles de Navidad",
+    "Luces LED"
+   ],
+   "timing": "Hoy y mañana",
+   "why": "Decoración navideña lidera las vistas del día (278 mil) y faltan 10 días para Navidad.",
+   "trend_ids": [
+    "decoracion-navidena-casa"
+   ],
+   "product_ids": [
+    "arboles-de-navidad",
+    "luces-led-navidad"
+   ]
+  },
+  {
+   "title": "Mawisa en ambientes reales",
+   "priority": "alta",
+   "format": "UGC con creador",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "La artesanía wayúu en tu sala: antes y después",
+   "description": "Creadores de decoración arman un rincón con piezas Mawisa y cuentan el origen artesanal.",
+   "products_to_feature": [
+    "Colección Mawisa"
+   ],
+   "timing": "Esta semana",
+   "why": "El video oficial suma 197 mil vistas y un creador lo comenta hoy.",
+   "trend_ids": [
+    "coleccion-mawisa-homecenter"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "Cocina navideña con freidora de aire",
+   "priority": "media",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hook": "3 recetas navideñas en freidora de aire en 10 minutos",
+   "visual_hook": {
+    "category": "Food",
+    "idea": "Corte rápido de comida servida al abrir la canasta",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Recetas cortas con freidora y guía de tamaño por número de personas.",
+   "products_to_feature": [
+    "Freidoras de aire"
+   ],
+   "timing": "Esta semana",
+   "why": "MasterChef Celebrity mantiene la cocina en conversación y 'mejor freidora de aire 2026' crece.",
+   "trend_ids": [
+    "masterchef-celebrity-colombia"
+   ],
+   "product_ids": [
+    "freidoras-de-aire"
+   ]
+  },
+  {
+   "title": "Nevera y ahorro de energía con El Niño",
+   "priority": "media",
+   "format": "carrusel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "Tu nevera puede costarte más con El Niño: así la eliges",
+   "description": "Carrusel con consumo, tamaño y 5 hábitos de ahorro, con neveras de bajo consumo.",
+   "products_to_feature": [
+    "Neveras no frost de bajo consumo",
+    "Lámparas solares"
+   ],
+   "timing": "Esta semana",
+   "why": "El Niño se extendería hasta 2027 y 'mejor nevera calidad precio colombia' está en autocompletar.",
+   "trend_ids": [],
+   "product_ids": [
+    "neveras-bajo-consumo",
+    "lamparas-solares-exterior"
+   ]
+  },
+  {
+   "title": "Baño nuevo sin obra en un fin de semana",
+   "priority": "media",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Cambié mi baño sin romper un solo azulejo",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Transición de baño viejo a renovado al descubrir la lámina",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Tutorial con láminas PVC o pintura para azulejo con costo total en COP.",
+   "products_to_feature": [
+    "Láminas de PVC"
+   ],
+   "timing": "Antes de vacaciones",
+   "why": "Búsquedas nuevas de remodelar sin obra y con láminas PVC.",
+   "trend_ids": [
+    "remodelar-sin-obra-bajo-costo"
+   ],
+   "product_ids": [
+    "laminas-pvc-pared-bano"
+   ]
+  },
+  {
+   "title": "Taladro: prueba por precio",
+   "priority": "baja",
+   "format": "Reel",
+   "channels": [
+    "YouTube",
+    "Instagram"
+   ],
+   "hook": "¿Vale la pena el taladro barato?",
+   "description": "Comparativo de tres taladros inalámbricos en tareas de casa.",
+   "products_to_feature": [
+    "Taladro inalámbrico"
+   ],
+   "timing": "Esta semana",
+   "why": "Un video de herramientas baratas suma 25 mil vistas y hay búsquedas de precio.",
+   "trend_ids": [
+    "herramientas-precio-calidad"
+   ],
+   "product_ids": [
+    "taladro-inalambrico"
+   ]
+  }
+ ],
+ "methodology": "Fuentes: signals.json del 15-dic (Google Trends, X, YouTube, autocompletar). No existía chrome.json y la sección de Mercado Libre vino vacía. Las búsquedas web con site:tiktok.com e site:instagram.com no devolvieron publicaciones, por lo que los ejemplos son de YouTube, páginas de Homecenter/Alkosto y prensa. Las métricas con basis 'muestra' cuentan solo los videos de YouTube listados; por eso son un piso, no el universo. Los alcances de páginas de tienda y prensa van en null."
+}
