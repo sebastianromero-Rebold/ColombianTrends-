@@ -1,209 +1,225 @@
 {
  "date": "2026-12-16",
- "collected_at": "2026-12-16T09:50:58-05:00",
+ "collected_at": "2026-12-16T15:01:23-05:00",
  "errors": {},
  "google_trends": [
   {
-   "query": "eutanasia",
+   "query": "rayo majadahonda - osasuna",
    "approx_traffic": "200+",
-   "started": "Wed, 16 Dec 2026 06:10:00 -0800",
+   "started": "Wed, 16 Dec 2026 11:50:00 -0800",
    "news": [
     {
-     "title": "Eutanasia de hipopótamos: ¿cuántos individuos han sido intervenidos hasta ahora en Colombia?",
-     "url": "https://www.eltiempo.com/vida/medio-ambiente/eutanasia-de-hipopotamos-cuantos-individuos-han-sido-intervenidos-hasta-ahora-en-colombia-3609497",
-     "source": "El Tiempo"
+     "title": "Osasuna, ante el otro Rayo",
+     "url": "https://as.com/futbol/copa_del_rey/osasuna-ante-el-otro-rayo-f202612-n/",
+     "source": "Diario AS"
     },
     {
-     "title": "El destino de los hipopótamos avistados en Barrancabermeja. ¿A dónde irán?",
-     "url": "https://caracol.com.co/2026/12/16/el-destino-de-los-hipopotamos-avistados-en-barrancabermeja-a-donde-iran/",
-     "source": "Caracol Radio"
+     "title": "Sigue en directo el partido de la Copa del Rey entre el Rayo Majadahonda y Osasuna desde el Cerro del Espino",
+     "url": "https://navarra.okdiario.com/deportes/osasuna/sigue-directo-partido-copa-rey-entre-rayo-majadahonda-osasuna-cerro-espino/20261216194455671330.html",
+     "source": "Navarra.com"
     },
     {
-     "title": "Gobierno hace anuncio sobre los hipopótamos de la Hacienda Nápoles: “Esta semana”",
-     "url": "https://www.semana.com/nacion/articulo/gobierno-hace-anuncio-sobre-los-hipopotamos-de-la-hacienda-napoles-esta-semana/202636/",
-     "source": "Revista Semana"
+     "title": "6 \"supervivientes\" de Osasuna (2018) y los \"ilustres\" del Rayo Majadahonda",
+     "url": "https://majadahondamagazin.es/osasuna-trae-al-cerro-a-6-supervivientes-de-2018-y-recuerda-a-los-ilustres-del-rayo-majadahonda-que-les-empataron-la-comision-antiviolencia-declara-alto-riesgo/",
+     "source": "Majadahonda Magazin"
     }
    ]
   },
   {
-   "query": "congreso de la república de colombia",
-   "approx_traffic": "10000+",
-   "started": "Wed, 16 Dec 2026 05:30:00 -0800",
+   "query": "sant andreu - valencia c. f.",
+   "approx_traffic": "200+",
+   "started": "Wed, 16 Dec 2026 11:50:00 -0800",
    "news": [
     {
-     "title": "Plenaria de Senado no pudo avanzar en el trámite de la ley de rescate fiscal, mientras que Cámara negó la ponencia de archivo",
-     "url": "https://www.eltiempo.com/politica/congreso/plenarias-de-senado-y-camara-no-pueden-avanzar-en-el-tramite-de-la-ley-de-rescate-fiscal-apenas-votaron-los-impedimentos-3609683",
-     "source": "El Tiempo"
+     "title": "Hugo Duro y diez más para la Copa",
+     "url": "https://as.com/futbol/copa_del_rey/hugo-duro-y-diez-mas-para-la-copa-f202612-n/",
+     "source": "Diario AS"
     },
     {
-     "title": "Tributaria: Ministros llegan a Plenaria a impulsar votación",
-     "url": "https://www.lasillavacia.com/en-vivo/ministros-presentes-en-debate-de-ley-de-rescate-fiscal/",
-     "source": "La Silla Vacía"
-    },
-    {
-     "title": "Reforma tributaria: ¿en qué va su trámite en el Congreso?",
-     "url": "https://www.elespectador.com/economia/macroeconomia/reforma-tributaria-en-que-va-su-tramite-en-el-congreso/",
-     "source": "El Espectador"
-    }
-   ]
-  },
-  {
-   "query": "singularidad tecnológica",
-   "approx_traffic": "500+",
-   "started": "Wed, 16 Dec 2026 04:10:00 -0800",
-   "news": [
-    {
-     "title": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
-     "url": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o",
-     "source": "BBC"
-    },
-    {
-     "title": "Santiago Niño Becerra, economista: \"La IA realizará tareas que a un humano le llevarían 100.000 años\"",
-     "url": "https://www.marca.com/tiramillas/economia/2026/12/15/santiago-nino-becerra-economista-ia-realizara-tareas-humano-le-llevarian-100-000-anos.html",
+     "title": "Javier Aguirre se sincera sobre su vida en el Valencia y se declara más que feliz",
+     "url": "https://www.marca.com/mx/futbol/mexicanos-mundo/2026/12/16/javier-aguirre-sincera-sobre-vida-valencia-declara-feliz-video.html",
      "source": "MARCA"
     },
     {
-     "title": "Despacio y con constancia se gana la carrera.",
-     "url": "https://www.vietnam.vn/es/cham-ma-chac",
-     "source": "Vietnam.vn"
+     "title": "L'INFORMATIU DEL VALENCIA CF - 16/12/26",
+     "url": "https://www.valenciacf.com/linformatiu-del-valencia-cf---16/12/26",
+     "source": "Valencia CF"
     }
    ]
   },
   {
-   "query": "loteria cruz roja 15 de diciembre",
-   "approx_traffic": "10000+",
-   "started": "Wed, 16 Dec 2026 03:30:00 -0800",
+   "query": "psv - vitesse",
+   "approx_traffic": "200+",
+   "started": "Wed, 16 Dec 2026 11:40:00 -0800",
    "news": [
     {
-     "title": "Lotería de la Cruz Roja del martes 15 de diciembre de 2026: resultado, número ganador y serie del último sorteo",
-     "url": "https://www.eltiempo.com/economia/finanzas-personales/loteria-de-la-cruz-roja-del-martes-15-de-diciembre-de-2026-resultado-numero-ganador-y-serie-del-ultimo-sorteo-3609664",
+     "title": "Sportieve crisis, licentieproblemen, maar voor 2030 moet Vitesse eredivisieclub zijn",
+     "url": "https://nos.nl/artikel/2644135-sportieve-crisis-licentieproblemen-maar-voor-2030-moet-vitesse-eredivisieclub-zijn",
+     "source": "NOS"
+    },
+    {
+     "title": "Het moest een waardig afscheid van Rüdiger Rehm worden, maar onderweg verloor Vitesse de regie",
+     "url": "https://www.ad.nl/arnhem/het-moest-een-waardig-afscheid-van-rudiger-rehm-worden-maar-onderweg-verloor-vitesse-de-regie~a8ea3726/",
+     "source": "AD.nl"
+    },
+    {
+     "title": "Transferupdates | Vitesse zou Theo Janssen als coach willen aanstellen",
+     "url": "https://www.nu.nl/voetbal/6416303/transferupdates-vitesse-zou-theo-janssen-als-coach-willen-aanstellen.html",
+     "source": "NU"
+    }
+   ]
+  },
+  {
+   "query": "napoli - fiorentina",
+   "approx_traffic": "500+",
+   "started": "Wed, 16 Dec 2026 11:30:00 -0800",
+   "news": [
+    {
+     "title": "Napoli-Fiorentina: dove vederla gratis in tv (in chiaro), orario e formazioni ufficiali degli ottavi di Coppa Italia",
+     "url": "https://www.ilmessaggero.it/sport/schede/napoli_fiorentina_dove_vederla_gratis_in_chiaro_orario_coppa_italia_formazioni_ufficiali-9952802.html",
+     "source": "Il Messaggero"
+    },
+    {
+     "title": "Le scelte di Allegri per la sfida contro la Viola",
+     "url": "https://pianetanapoli.it/le-scelte-di-allegri-per-la-sfida-contro-la-viola/",
+     "source": "Pianeta Napoli"
+    },
+    {
+     "title": "Coppa Italia: Marin: \"Partita importante\" Video",
+     "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/marin-partita-importante_F313474502029C01",
+     "source": "Mediaset Infinity"
+    }
+   ]
+  },
+  {
+   "query": "cubanos",
+   "approx_traffic": "2000+",
+   "started": "Wed, 16 Dec 2026 11:30:00 -0800",
+   "news": [
+    {
+     "title": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
+     "url": "https://www.bbc.com/mundo/articles/cm3rg50pq8pno",
+     "source": "BBC"
+    },
+    {
+     "title": "Firmes por la plata",
+     "url": "https://www.eltiempo.com/opinion/columnistas/firmes-por-la-plata-3609672",
      "source": "El Tiempo"
     },
     {
-     "title": "Resultados Lotería del Huila último sorteo hoy, 15 de diciembre de 2026: números ganadores",
-     "url": "https://www.noticiascaracol.com/economia/resultados-loteria-del-huila-ultimo-sorteo-hoy-15-de-diciembre-de-2026-numeros-ganadores-so35",
-     "source": "Noticias Caracol"
-    },
-    {
-     "title": "Resultados de la Lotería de La Cruz Roja, La Caribeña, Sinuano Noche y Super Astro Luna del 15 de diciembre de 2026",
-     "url": "https://www.elheraldo.co/entretenimiento/2026/12/16/resultados-de-la-loteria-de-la-cruz-roja-la-caribena-sinuano-noche-y-super-astro-luna-del-15-de-diciembre-de-2026/",
-     "source": "ELHERALDO.CO"
+     "title": "Colombia anuncia la ruptura de relaciones diplomáticas con Cuba",
+     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/colombia-anuncia-la-ruptura-de-relaciones-diplomaticas-con-cuba",
+     "source": "Ministerio de Relaciones Exteriores de Colombia"
     }
    ]
   },
   {
-   "query": "villancicos de navidad",
-   "approx_traffic": "200+",
-   "started": "Wed, 16 Dec 2026 02:40:00 -0800",
+   "query": "liverpool - bournemouth",
+   "approx_traffic": "5000+",
+   "started": "Wed, 16 Dec 2026 11:20:00 -0800",
    "news": [
     {
-     "title": "Villancicos aragoneses y música clásica: la iglesia de San Pablo se viste para Navidad",
-     "url": "https://www.aragondigital.es/articulo/zaragoza/villancicos-aragoneses-musica-clasica-iglesia-san-pablo-viste-navidad/202612161412251028773.html",
-     "source": "Aragón Digital"
+     "title": "Team news: Confirmed Liverpool line-up v AFC Bournemouth",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-afc-bournemouth",
+     "source": "Liverpool FC"
     },
     {
-     "title": "La Banda de Palio de Juventudes Musicales canta villancicos en Alcalá de Henares",
-     "url": "https://www.dream-alcala.com/la-banda-de-palio-de-juventudes-musicales-canta-villancicos-en-alcala-de-henares/",
-     "source": "Dream Alcalá"
+     "title": "Van Dijk and Gravenberch Remain Absent with Little Certainty Regarding Returns",
+     "url": "https://liverpooloffside.sbnation.com/liverpool-fc-news-coverage/85907/van-dijk-and-gravenberch-remain-absent-with-little-certainty-regarding-returns",
+     "source": "The Liverpool Offside"
     },
     {
-     "title": "San Isidro de Gáldar celebrará la Navidad con un concierto solidario y un pasacalles de villancicos",
-     "url": "https://infonortedigital.com/art/196310/san-isidro-de-galdar-celebrara-la-navidad-con-un-concierto-solidario-y-un-pasacalles-de-villancicos",
-     "source": "InfonorteDigital"
+     "title": "Cherries hope for seventh time lucky in quarter-finals",
+     "url": "https://www.aol.com/articles/cherries-hope-seventh-time-lucky-081913000.html",
+     "source": "AOL.com"
     }
    ]
   },
   {
-   "query": "rafael dudamel",
-   "approx_traffic": "200+",
-   "started": "Wed, 16 Dec 2026 02:30:00 -0800",
-   "news": [
-    {
-     "title": "Encaminado el reemplazo de Rafael Dudamel en Deportivo Cali: “Ajusta pormenores”",
-     "url": "https://www.semana.com/deportes/articulo/encaminado-el-reemplazo-de-rafael-dudamel-en-deportivo-cali-ajusta-pormenores/202608/",
-     "source": "Revista Semana"
-    },
-    {
-     "title": "Deportivo Cali estaría cerca de definir a su próximo entrenador",
-     "url": "https://www.winsports.co/futbol-colombiano/noticias/deportivo-cali-estaria-cerca-de-definir-a-su-proximo-entrenador-486080",
-     "source": "Win Sports"
-    },
-    {
-     "title": "Rafael Dudamel se va del Deportivo Cali y Bonnet denuncia ‘comisionitis’: “Le estaban buscando reemplazo”",
-     "url": "https://www.elpais.com.co/deportes/deportivo-cali/rafael-dudamel-se-va-del-deportivo-cali-y-bonnet-denuncia-comisionitis-le-estaban-buscando-reemplazo-1002.html",
-     "source": "El País"
-    }
-   ]
-  },
-  {
-   "query": "gustavo petro",
+   "query": "bayern de múnich - barcelona",
    "approx_traffic": "1000+",
-   "started": "Wed, 16 Dec 2026 02:20:00 -0800",
+   "started": "Wed, 16 Dec 2026 11:10:00 -0800",
    "news": [
     {
-     "title": "Retrato de Gustavo Petro seguirá fuera de la galería de expresidentes; esta es la decisión de un juez",
-     "url": "https://www.semana.com/nacion/articulo/retrato-de-gustavo-petro-seguira-fuera-de-la-galeria-de-expresidentes-esta-es-la-decision-de-un-juez/202645/",
-     "source": "Revista Semana"
+     "title": "Bayern - FC Barcelona en directo: UEFA Champions League Femenina hoy en vivo",
+     "url": "https://as.com/futbol/femenino/bayern-fc-barcelona-en-directo-uefa-champions-league-femenina-hoy-en-vivo-f202612-d/",
+     "source": "Diario AS"
     },
     {
-     "title": "Rechazan tutela que pedía reinstalar el cuadro de Gustavo Petro en la Casa de Nariño",
-     "url": "https://www.elpais.com.co/politica/juzgado-de-bogota-niega-tutela-y-retrato-de-gustavo-petro-seguira-fuera-de-la-galeria-de-expresidentes-1610.html",
-     "source": "El País – Cali"
+     "title": "El Barça recupera a Kerolin para buscar la primera plaza en Munich",
+     "url": "https://www.lavanguardia.com/deportes/futbol-femenino/20261216/11709018/barca-recupera-kerolin-buscar-primera-plaza.html",
+     "source": "La Vanguardia"
     },
     {
-     "title": "Juzgado niega tutela: retrato de Petro seguirá fuera de la galería de expresidentes",
-     "url": "https://cronicadelquindio.com/actualidad/colombia/juzgado-niega-tutela-retrato-de-petro-seguira-fuera-de-la-galeria-de-expresidentes/",
-     "source": "Crónica del Quindio"
+     "title": "Posibilidades en la Champions femenina: clasificados, eliminados y más",
+     "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17643065/uefa-womens-champions-league-ultima-jornada-posibilidades-clasificados",
+     "source": "ESPN Deportes"
     }
    ]
   },
   {
-   "query": "meghan, duquesa de sussex",
-   "approx_traffic": "200+",
-   "started": "Wed, 16 Dec 2026 02:20:00 -0800",
-   "news": []
-  },
-  {
-   "query": "astro luna",
-   "approx_traffic": "500+",
-   "started": "Wed, 16 Dec 2026 02:20:00 -0800",
+   "query": "crystal palace - sunderland afc",
+   "approx_traffic": "2000+",
+   "started": "Wed, 16 Dec 2026 10:40:00 -0800",
    "news": [
     {
-     "title": "Súper Astro Luna hoy, 15 de diciembre: resultados del sorteo y signo ganador",
-     "url": "https://www.noticiascaracol.com/economia/super-astro-luna-hoy-15-de-diciembre-resultados-del-sorteo-y-signo-ganador-so35",
-     "source": "Noticias Caracol"
+     "title": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
+     "url": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
+     "source": "The Guardian"
     },
     {
-     "title": "Super Astro Sol, resultado del último sorteo de este martes 15 de diciembre de 2026: número ganador",
-     "url": "https://www.bluradio.com/economia/juegos-de-azar/super-astro-sol-resultado-del-ultimo-sorteo-de-este-martes-15-de-diciembre-de-2026-numero-ganador-so35",
-     "source": "Blu Radio"
+     "title": "Licensable picture: Carabao Cup - Quarter Final - Liverpool v AFC Bournemouth",
+     "url": "https://www.reutersconnect.com/item/carabao-cup-quarter-final-liverpool-v-afc-bournemouth/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxSUpSQjE",
+     "source": "Reuters Connect"
     },
     {
-     "title": "Este es el número ganador del Súper Astro Luna del 10 de diciembre de 2026",
-     "url": "https://www.elheraldo.co/entretenimiento/2026/12/11/este-es-el-numero-ganador-del-super-astro-luna-del-10-de-diciembre-de-2026/",
-     "source": "ELHERALDO.CO"
+     "title": "Football Bet of the Day: Dan Childs has an 11-10 selection from the EFL Cup",
+     "url": "https://www.racingpost.com/sport/football-tips/football-bet-of-the-day-for-wednesday-december-16-aLhff2a2yMcp/",
+     "source": "Racing Post"
     }
    ]
   },
   {
-   "query": "caribeña noche",
+   "query": "girona fc",
    "approx_traffic": "100+",
-   "started": "Wed, 16 Dec 2026 02:10:00 -0800",
+   "started": "Wed, 16 Dec 2026 10:40:00 -0800",
    "news": [
     {
-     "title": "Lotería La Caribeña Noche resultados hoy del sorteo",
-     "url": "https://www.semana.com/loterias/articulo/loteria-la-caribena-noche-resultados-hoy-del-sorteo/202655/",
-     "source": "Revista Semana"
+     "title": "Quique: \"El Girona nos va a meter una apretada importantísima\"",
+     "url": "https://onefootball.com/en/video/quique-el-girona-nos-va-a-meter-una-apretada-importantisima-3NWoVShdLb48SdladscUcdKGFWx",
+     "source": "OneFootball"
     },
     {
-     "title": "Resultados de La Caribeña Día hoy, martes 15 de diciembre: número ganador del último sorteo",
-     "url": "https://www.noticiascaracol.com/economia/resultados-de-la-caribena-dia-hoy-martes-15-de-diciembre-numero-ganador-del-ultimo-sorteo-so35",
-     "source": "Noticias Caracol"
+     "title": "Girona seeks the Copa del Rey round of 16 against Alavés",
+     "url": "https://onefootball.com/en/news/girona-seeks-the-copa-del-rey-round-of-16-against-alaves-43970474",
+     "source": "OneFootball"
     },
     {
-     "title": "Caribeña Noche, resultado del último sorteo hoy martes 15 de diciembre de 2026",
-     "url": "https://www.bluradio.com/economia/juegos-de-azar/caribena-noche-resultado-del-ultimo-sorteo-hoy-martes-15-de-diciembre-de-2026-so35",
-     "source": "Blu Radio"
+     "title": "Quique Sánchez Flores: Girona still has the Primera spirit",
+     "url": "https://www.tufutbolero.com/en/news/quique-sanchez-flores-girona-still-has-the-primera-spirit-3360b7",
+     "source": "Tu Futbolero"
+    }
+   ]
+  },
+  {
+   "query": "al-fayha vs al-nassr standings",
+   "approx_traffic": "1000+",
+   "started": "Wed, 16 Dec 2026 10:40:00 -0800",
+   "news": [
+    {
+     "title": "Video: Ronaldo scolds Al-Nassr players before Al-Shabab clash!",
+     "url": "https://www.goal.com/en/news/video-ronaldo-scolds-al-nassr-players-before-al-shabab-clash/bltaf59c7c56a06610f",
+     "source": "Goal.com"
+    },
+    {
+     "title": "🚨 991 goals: CR7 needs fewer than 10 more to reach 1,000",
+     "url": "https://sports.yahoo.com/soccer/articles/990-goals-cr7-just-10-173800019.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Licensable picture: Al-Nassr v Al-Shabab - Saudi Pro League",
+     "url": "https://www.reutersconnect.com/item/al-nassr-v-al-shabab-saudi-pro-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwVVQwQUYx",
+     "source": "Reuters Connect"
     }
    ]
   }
@@ -213,241 +229,241 @@
    "name": "Cuba",
    "hours_in_top": 6,
    "best_rank": 1,
-   "tweets": 193613
+   "tweets": 192267
   },
   {
    "name": "Movistar",
    "hours_in_top": 6,
    "best_rank": 2,
-   "tweets": 19448
+   "tweets": 21508
+  },
+  {
+   "name": "Doomsday",
+   "hours_in_top": 6,
+   "best_rank": 3,
+   "tweets": 766440
   },
   {
    "name": "China",
    "hours_in_top": 6,
    "best_rank": 3,
-   "tweets": 232102
+   "tweets": 233581
   },
   {
    "name": "#ElMilagroDeBucaramanga",
    "hours_in_top": 6,
-   "best_rank": 6,
+   "best_rank": 4,
    "tweets": null
   },
   {
    "name": "Sandra Ramírez",
    "hours_in_top": 6,
    "best_rank": 6,
-   "tweets": 12999
+   "tweets": 15939
+  },
+  {
+   "name": "Paola Holguín",
+   "hours_in_top": 6,
+   "best_rank": 7,
+   "tweets": null
+  },
+  {
+   "name": "Presto",
+   "hours_in_top": 6,
+   "best_rank": 7,
+   "tweets": null
+  },
+  {
+   "name": "Malú",
+   "hours_in_top": 6,
+   "best_rank": 7,
+   "tweets": 50649
+  },
+  {
+   "name": "#MasterChefCelebrityColombia",
+   "hours_in_top": 6,
+   "best_rank": 7,
+   "tweets": null
   },
   {
    "name": "Inzá",
    "hours_in_top": 6,
-   "best_rank": 6,
+   "best_rank": 9,
    "tweets": null
-  },
-  {
-   "name": "Julieta",
-   "hours_in_top": 6,
-   "best_rank": 7,
-   "tweets": 10899
   },
   {
    "name": "Bula",
    "hours_in_top": 6,
    "best_rank": 10,
-   "tweets": 26224
+   "tweets": 19825
   },
   {
-   "name": "Malú",
+   "name": "Ureña",
    "hours_in_top": 6,
-   "best_rank": 11,
-   "tweets": 49342
-  },
-  {
-   "name": "Presto",
-   "hours_in_top": 6,
-   "best_rank": 12,
+   "best_rank": 10,
    "tweets": null
   },
   {
    "name": "Váyase",
    "hours_in_top": 6,
+   "best_rank": 11,
+   "tweets": null
+  },
+  {
+   "name": "Aslan",
+   "hours_in_top": 6,
    "best_rank": 12,
+   "tweets": 92568
+  },
+  {
+   "name": "Marvel",
+   "hours_in_top": 6,
+   "best_rank": 13,
+   "tweets": 259883
+  },
+  {
+   "name": "Mundial 2030",
+   "hours_in_top": 6,
+   "best_rank": 14,
+   "tweets": null
+  },
+  {
+   "name": "Aida Avella",
+   "hours_in_top": 6,
+   "best_rank": 17,
+   "tweets": null
+  },
+  {
+   "name": "Canciller",
+   "hours_in_top": 6,
+   "best_rank": 17,
+   "tweets": 30102
+  },
+  {
+   "name": "Dune 3",
+   "hours_in_top": 6,
+   "best_rank": 20,
+   "tweets": 44786
+  },
+  {
+   "name": "#salariominimo2027",
+   "hours_in_top": 6,
+   "best_rank": 21,
+   "tweets": null
+  },
+  {
+   "name": "Peralta",
+   "hours_in_top": 6,
+   "best_rank": 22,
    "tweets": null
   },
   {
    "name": "Cauca",
    "hours_in_top": 6,
-   "best_rank": 13,
-   "tweets": 10190
-  },
-  {
-   "name": "Fuera de Colombia",
-   "hours_in_top": 6,
-   "best_rank": 14,
-   "tweets": null
-  },
-  {
-   "name": "Sebas",
-   "hours_in_top": 6,
-   "best_rank": 14,
-   "tweets": 13938
-  },
-  {
-   "name": "Canciller",
-   "hours_in_top": 6,
-   "best_rank": 15,
-   "tweets": 35891
-  },
-  {
-   "name": "Aslan",
-   "hours_in_top": 6,
-   "best_rank": 17,
-   "tweets": 91835
-  },
-  {
-   "name": "Emiro",
-   "hours_in_top": 6,
-   "best_rank": 17,
-   "tweets": null
-  },
-  {
-   "name": "Cancelo",
-   "hours_in_top": 6,
-   "best_rank": 20,
-   "tweets": 56313
-  },
-  {
-   "name": "Tilman",
-   "hours_in_top": 6,
-   "best_rank": 21,
-   "tweets": null
-  },
-  {
-   "name": "OFAC",
-   "hours_in_top": 6,
-   "best_rank": 21,
+   "best_rank": 22,
    "tweets": null
   },
   {
    "name": "#RESPECTNAMJOON",
    "hours_in_top": 6,
    "best_rank": 23,
-   "tweets": 115847
-  },
-  {
-   "name": "Marvel",
-   "hours_in_top": 6,
-   "best_rank": 26,
-   "tweets": 227202
-  },
-  {
-   "name": "EEUU",
-   "hours_in_top": 6,
-   "best_rank": 27,
-   "tweets": 34964
+   "tweets": 74176
   },
   {
    "name": "Trump",
    "hours_in_top": 6,
-   "best_rank": 28,
-   "tweets": 1418056
+   "best_rank": 24,
+   "tweets": 1379832
   },
   {
-   "name": "Dune 3",
+   "name": "#NAMJOONDESERVESRESPECT",
    "hours_in_top": 6,
-   "best_rank": 29,
-   "tweets": 38085
-  },
-  {
-   "name": "#salariominimo2027",
-   "hours_in_top": 6,
-   "best_rank": 29,
-   "tweets": null
-  },
-  {
-   "name": "Farah",
-   "hours_in_top": 6,
-   "best_rank": 32,
-   "tweets": null
-  },
-  {
-   "name": "Estados Unidos",
-   "hours_in_top": 6,
-   "best_rank": 33,
-   "tweets": 65901
-  },
-  {
-   "name": "Verónica Alcocer",
-   "hours_in_top": 6,
-   "best_rank": 36,
-   "tweets": null
-  },
-  {
-   "name": "Singapur",
-   "hours_in_top": 6,
-   "best_rank": 39,
-   "tweets": null
-  },
-  {
-   "name": "damián zapata",
-   "hours_in_top": 6,
-   "best_rank": 41,
-   "tweets": null
+   "best_rank": 26,
+   "tweets": 64868
   },
   {
    "name": "Lula",
    "hours_in_top": 6,
-   "best_rank": 42,
-   "tweets": 437854
+   "best_rank": 28,
+   "tweets": 443904
   },
   {
-   "name": "potrerito",
+   "name": "Castro",
    "hours_in_top": 6,
-   "best_rank": 42,
+   "best_rank": 29,
+   "tweets": 64624
+  },
+  {
+   "name": "Tilman",
+   "hours_in_top": 6,
+   "best_rank": 30,
    "tweets": null
   },
   {
-   "name": "#MasterChefCelebrityColombia",
+   "name": "OFAC",
+   "hours_in_top": 6,
+   "best_rank": 31,
+   "tweets": null
+  },
+  {
+   "name": "Emiro",
+   "hours_in_top": 6,
+   "best_rank": 35,
+   "tweets": null
+  },
+  {
+   "name": "Eva Ferrer",
+   "hours_in_top": 6,
+   "best_rank": 38,
+   "tweets": null
+  },
+  {
+   "name": "EEUU",
+   "hours_in_top": 6,
+   "best_rank": 39,
+   "tweets": 31390
+  },
+  {
+   "name": "Estados Unidos",
+   "hours_in_top": 6,
+   "best_rank": 41,
+   "tweets": 66845
+  },
+  {
+   "name": "Julieta",
    "hours_in_top": 5,
-   "best_rank": 4,
+   "best_rank": 9,
+   "tweets": 10546
+  },
+  {
+   "name": "Fuera de Colombia",
+   "hours_in_top": 5,
+   "best_rank": 20,
+   "tweets": null
+  },
+  {
+   "name": "Paraguay",
+   "hours_in_top": 5,
+   "best_rank": 21,
+   "tweets": 16648
+  },
+  {
+   "name": "Verónica Alcocer",
+   "hours_in_top": 5,
+   "best_rank": 25,
    "tweets": null
   },
   {
    "name": "Secret Wars",
    "hours_in_top": 5,
-   "best_rank": 6,
-   "tweets": 31433
+   "best_rank": 31,
+   "tweets": 51098
   },
   {
-   "name": "Eva Ferrer",
+   "name": "Ley de Rescate Económico",
    "hours_in_top": 5,
    "best_rank": 36,
    "tweets": null
-  },
-  {
-   "name": "Rafael Carrascal",
-   "hours_in_top": 5,
-   "best_rank": 40,
-   "tweets": null
-  },
-  {
-   "name": "Doomsday",
-   "hours_in_top": 4,
-   "best_rank": 4,
-   "tweets": 685623
-  },
-  {
-   "name": "Thor",
-   "hours_in_top": 4,
-   "best_rank": 7,
-   "tweets": 69700
-  },
-  {
-   "name": "Padilla",
-   "hours_in_top": 4,
-   "best_rank": 22,
-   "tweets": 14259
   }
  ],
  "mercadolibre": {},
@@ -491,8 +507,8 @@
    {
     "query": "remodelar baño",
     "google": [
-     "remodelar baño",
      "remodelar baños pequeños",
+     "remodelar baño",
      "remodelar baños sin obra",
      "remodelar baño con laminas de pvc",
      "remodelar baños pequeños 2026",
@@ -538,8 +554,6 @@
      "remodelar apartamento vis",
      "remodelar apartamento",
      "remodelar apartamento pequeño",
-     "remodelar apartamento portugal",
-     "ideas para remodelar apartamento pequeño",
      "remodelacion apto vis"
     ]
    },
@@ -594,13 +608,13 @@
      "decoración navidad 2026",
      "decoración navidad",
      "decoración navidad oficina",
-     "decoración navidad exterior",
      "decoración navidad puerta",
+     "decoración navidad exterior",
      "decoración navidad 2026 tendencias",
      "decoración navidad ventana",
-     "decoración navidad para puertas",
      "decoración navidad manualidades",
-     "decoración navidad falabella"
+     "decoración navidad 2026 exterior",
+     "decoración navidad grinch"
     ],
     "youtube": [
      "decoración navidad 2026",
@@ -630,16 +644,16 @@
    {
     "query": "ideas decoración",
     "google": [
-     "ideas decoracion navideña",
+     "ideas decoración navidad",
      "ideas decoración cumpleaños mujer",
      "ideas decoración halloween",
      "ideas decoración navideña oficina",
      "ideas decoración arbol de navidad",
      "ideas decoración navidad 2026",
-     "ideas decoración de navidad",
      "ideas decoración puertas navidad",
      "ideas decoración puerta halloween",
-     "ideas decoración baby shower"
+     "ideas decoración baby shower",
+     "ideas decoración halloween oficina"
     ],
     "youtube": [
      "ideas decoración navidad",
@@ -671,9 +685,9 @@
      "pintura para interiores",
      "pintura para exteriores",
      "pintura para pared",
-     "pintura para tela dollarcity",
-     "pintura para cuero",
-     "pintura para zapatos"
+     "pintura para madera colores",
+     "pintura para vidrio",
+     "pintura para tela dollarcity"
     ],
     "youtube": [
      "pintura para piso",
@@ -695,12 +709,12 @@
      "mejor pintura para interiores",
      "mejor pintura para rejas de hierro exteriores",
      "mejor pintura para pintar muebles de madera",
-     "mejor pintura para madera",
      "mejor pintura para exteriores",
-     "mejor pintura para metal",
+     "mejor pintura para madera",
      "mejor pintura para ladrillos exterior",
      "mejor pintura para autos",
-     "mejor pintura para puertas de madera"
+     "mejor pintura para puertas de madera",
+     "mejor pintura para metales exterior"
     ],
     "youtube": [
      "mejor pintura para interiores",
@@ -721,13 +735,13 @@
      "piso para baño",
      "piso para gimnasio",
      "piso para exteriores",
-     "piso para cocina",
      "piso para baño antideslizante",
      "piso paramo gris",
      "piso para patio",
+     "piso para cocina",
      "piso para exterior antideslizante",
-     "piso para apartamento",
-     "piso para terraza exterior"
+     "piso para terraza exterior",
+     "piso para terraza"
     ],
     "youtube": [
      "piso para baño",
@@ -773,13 +787,13 @@
      "impermeabilizante",
      "impermeabilizante para terrazas",
      "impermeabilizante sika",
-     "impermeabilizante bronco",
      "impermeabilizante para concreto",
      "impermeabilizante para techos",
      "impermeabilizante paraguas de corona",
+     "impermeabilizante bronco",
+     "impermeabilizante acrilico",
      "impermeabilizante corona",
-     "impermeabilizante para piscinas",
-     "impermeabilizante paredes"
+     "impermeabilizante para piscinas"
     ],
     "youtube": [
      "impermeabilizante para paredes",
@@ -826,16 +840,16 @@
    {
     "query": "ferretería",
     "google": [
-     "ferretería bogota",
-     "ferretería chapinero",
-     "ferretería cerca a mi",
      "ferretería",
-     "ferreterías cerca a mi ubicación",
+     "ferretería cerca de mi",
+     "ferretería cerca de mi ubicación",
      "ferretería cerca",
+     "ferretería abierta cerca de mi",
      "ferretería luis penagos",
-     "ferretería cerca de mi abierta",
-     "ferretería 24 horas cerca de mi",
-     "ferreterías cerca de mi ubicación abiertas"
+     "ferretería suprema",
+     "ferreterías abiertas",
+     "ferretería samir",
+     "ferretería más cercana"
     ],
     "youtube": [
      "ferretería",
@@ -874,11 +888,11 @@
      "tornillos para superboard",
      "tornillos para repisas flotantes",
      "tornillos para concreto",
-     "tornillos para motos",
      "tornillos para tapa de sanitario corona",
      "tornillos para estructura de drywall",
-     "tornillos para despinchar llantas",
-     "tornillos para base de tv"
+     "tornillos para base de tv",
+     "tornillos para pvc",
+     "tornillos para techo"
     ],
     "youtube": [
      "tornillos para drywall",
@@ -916,18 +930,18 @@
      "taladro percutor",
      "taladro inalambrico dewalt",
      "taladro dewalt",
+     "taladro device",
      "taladro inalambrico total",
-     "taladro homecenter",
-     "taladro de impacto",
+     "taladro rotomartillo",
      "taladro inalambrico makita",
-     "taladro rotomartillo"
+     "taladro percutor inalambrico"
     ],
     "youtube": [
      "taladro",
      "taladro talala",
      "taladro percutor",
-     "taladro dewalt",
      "taladro inalambrico",
+     "taladro dewalt",
      "taladro de impacto",
      "taladro tralala",
      "taladro total",
@@ -939,11 +953,11 @@
     "query": "mejor taladro",
     "google": [
      "mejor taladro inalambrico",
-     "mejor taladro percutor",
      "mejor taladro inalámbrico calidad precio",
      "mejor taladro",
      "mejor taladro calidad precio",
      "mejor taladro rotomartillo",
+     "mejor taladro percutor",
      "mejor taladro percutor inalámbrico",
      "mejor taladro atornillador calidad precio",
      "mejor taladro percutor a bateria",
@@ -1095,7 +1109,18 @@
    },
    {
     "query": "cómo pulidora",
-    "google": [],
+    "google": [
+     "pulidora como se usa",
+     "pulidora como funciona",
+     "pulidora como se dice en ingles",
+     "pulidora como se llama",
+     "pulidora como es",
+     "como usar pulidora de autos",
+     "como hacer pulidora minecraft",
+     "como desarmar pulidora dewalt",
+     "como usar pulidora de pisos",
+     "como usar pulidora orbital"
+    ],
     "youtube": [
      "pulidora como usar",
      "pulidora como se usa",
@@ -1115,13 +1140,13 @@
      "herramientas",
      "herramientas ofimaticas",
      "herramientas total",
-     "herramientas del idioma",
      "herramientas digitales",
-     "herramientas de ia",
+     "herramientas del idioma",
      "herramientas manuales",
+     "herramientas de ia",
      "herramientas tic",
      "herramientas en ingles",
-     "herramientas total bogotá"
+     "herramientas ofimaticas cuales son"
     ],
     "youtube": [
      "herramientas silksong",
@@ -1213,13 +1238,13 @@
     "google": [
      "mueble para tv",
      "mueble para baño",
-     "mueble para cocina",
-     "mueble para zapatos",
-     "mueble para baño lavamanos",
      "mueble para lavamanos",
-     "mueble para ropa",
-     "mueble para sala",
+     "mueble para cocina",
+     "mueble para baño lavamanos",
      "mueble para tv flotante",
+     "mueble para zapatos",
+     "mueble para sala",
+     "mueble para tv homecenter",
      "mueble para tv alkosto"
     ],
     "youtube": [
@@ -1258,15 +1283,15 @@
     "query": "closet",
     "google": [
      "closet",
-     "closet alkosto",
      "closet homecenter",
      "closet de madera",
-     "closet easy",
      "closet modernos",
-     "closet pequeño",
      "closet armable",
-     "closet ikea",
-     "closet plastico"
+     "closet pequeño",
+     "closet alkosto",
+     "closet plastico",
+     "closet rimax",
+     "closet para bebes"
     ],
     "youtube": [
      "closet",
@@ -1274,11 +1299,11 @@
      "closet en pvc",
      "closet de madera",
      "closet de melamina",
-     "closet michael jackson",
      "closet armable",
      "closet con puertas corredizas",
      "closet kylie cantrall",
-     "closets modernos"
+     "closets modernos",
+     "closet homecenter"
     ]
    },
    {
@@ -1301,15 +1326,15 @@
     "query": "escritorio",
     "google": [
      "escritorio",
+     "escritorio homecenter",
      "escritorio remoto",
      "escritorio remoto de chrome",
-     "escritorio homecenter",
-     "escritorio para computador",
+     "escritorio para niños",
      "escritorio en l",
      "escritorio gamer",
-     "escritorio para niños",
-     "escritorio remoto google",
-     "escritorio ikea"
+     "escritorio para computador",
+     "escritorios de oficina",
+     "escritorio remoto google"
     ],
     "youtube": [
      "escritorio",
@@ -1363,9 +1388,9 @@
      "plantas de interior resistentes",
      "plantas de interior con flores",
      "plantas de interior fotos y nombres",
-     "plantas de interior que no sean toxicas para gatos",
      "plantas de interior que no necesitan luz",
-     "plantas de interior bogota"
+     "plantas de interior de hojas grandes",
+     "plantas de interior pequeñas"
     ],
     "youtube": [
      "plantas de interior",
@@ -1399,7 +1424,7 @@
      "el mejor sustrato para plantas de interior",
      "20 plantas de interior mejor que los ambientadores",
      "mejor sustrato para plantas de interior",
-     "plantas de interior altas"
+     "mejores plantas de interior"
     ]
    },
    {
@@ -1436,23 +1461,22 @@
      "mejor jardin vertical artificial"
     ],
     "youtube": [
-     "montaje jardin vertical",
-     "jardin vertical para balcon"
+     "montaje jardin vertical"
     ]
    },
    {
     "query": "materas",
     "google": [
      "materas",
-     "materas decorativas",
+     "materas en cemento",
      "materas homecenter",
      "materas plasticas",
-     "materas en cemento",
-     "materas grandes",
-     "materas bogota",
      "materas dollarcity",
-     "materas para orquideas",
-     "materas elegantes"
+     "materas de barro",
+     "materas grandes",
+     "materas decorativas",
+     "materas en material reciclable",
+     "macetas colgantes"
     ],
     "youtube": [
      "materas en cemento",
@@ -1484,13 +1508,13 @@
      "cómo hacer",
      "cómo hacer un sticker con sonido",
      "cómo hacer stickers con sonido en whatsapp",
+     "cómo hacer natilla",
      "cómo hacer una encuesta en whatsapp",
      "cómo hacer un arroz con leche",
      "cómo hacer slime",
+     "cómo hacer el color café",
      "cómo hacer un arroz con pollo",
-     "cómo hacer una carta",
-     "cómo hacer un nudo de corbata",
-     "cómo hacer un avión de papel"
+     "cómo hacer una carta"
     ],
     "youtube": [
      "cómo hacer slime",
@@ -1536,15 +1560,15 @@
     "query": "diy",
     "google": [
      "diy",
-     "diy vape",
      "diyei",
-     "diy vape shop",
      "diyarbakir",
+     "diy vape",
      "diyei como se escribe",
      "diyday",
      "digimon",
      "diyu",
-     "diy que es"
+     "diy que es",
+     "diyons"
     ],
     "youtube": [
      "diy",
@@ -1569,8 +1593,7 @@
      "mejor diyei del mundo",
      "el mejor diyei",
      "el mejor diyei de mexico",
-     "el mejor diyei de venezuela",
-     "mejor esquetemarches"
+     "el mejor diyei de venezuela"
     ]
    }
   ],
@@ -1579,26 +1602,26 @@
     "query": "organizador",
     "google": [
      "organizador de zapatos",
-     "organizador grafico",
-     "organizador",
      "organizador de baño",
+     "organizador",
+     "organizador grafico",
      "organizador de cocina",
-     "organizador de maquillaje",
-     "organizador de ropa",
      "organizador de juguetes",
-     "organizadores",
-     "organizadores plasticos"
+     "organizador de ropa",
+     "organizador de maquillaje",
+     "organizadores plasticos",
+     "organizadores"
     ],
     "youtube": [
      "organizadores de carton",
      "organizador de zapatos",
      "organizador de baño",
-     "organizador de herramientas",
      "organizadores graficos",
+     "organizador de papel",
      "organizador",
      "organizador de cocina",
+     "organizador de herramientas",
      "organizador de ropa",
-     "organizador de papel",
      "organizador a crochet"
     ]
    },
@@ -1625,15 +1648,15 @@
     "query": "lámpara",
     "google": [
      "lámparas de techo",
-     "lámpara",
      "lámparas homecenter de techo",
+     "lámpara",
+     "lámparas solares",
      "lámpara led",
-     "lámparas de mesa",
      "lámpara es a mis pies tu palabra y lumbrera a mi camino",
-     "lámparas de techo led",
-     "lámparas de techo para sala",
+     "lámparas solares para exteriores",
      "lámpara de lava",
-     "lámparas de pared para sala"
+     "lámpara de mesa",
+     "lámparas de techo led"
     ],
     "youtube": [
      "lámpara de lava",
@@ -1679,13 +1702,13 @@
      "cortinas",
      "cortinas black out",
      "cortinas homecenter",
-     "cortinas bogota",
-     "cortinas chapinero",
      "cortinas navideñas",
      "cortinas para sala",
      "cortinas de luces navideñas",
-     "cortinas enrollables",
-     "cortinas modernas"
+     "cortinas de cumpleaños",
+     "cortinas para habitaciones",
+     "cortinas para cocina",
+     "cortinas navideñas para sala"
     ],
     "youtube": [
      "cortinas para sala",
@@ -1695,8 +1718,8 @@
      "cortinas a crochet",
      "cortinas para dormitorio",
      "cortinas de humo",
-     "cortinas black out",
      "cortinas de champeta para animar",
+     "cortinas black out",
      "cortinas en macrame"
     ]
    },
@@ -1725,15 +1748,15 @@
     "query": "nevera",
     "google": [
      "nevera",
-     "neveras alkosto",
      "neveras pequeñas",
      "nevera haceb",
      "nevera samsung",
-     "nevera challenger",
      "nevera mabe",
-     "neveras exito",
+     "neveras alkosto",
      "nevera no frost",
-     "neveras en promoción"
+     "neveras exito",
+     "nevera lg",
+     "nevera electrolux"
     ],
     "youtube": [
      "nevera",
@@ -1780,8 +1803,8 @@
     "google": [
      "precio neveras",
      "precio nevera pequeña",
-     "precio neveras alkosto",
      "precio nevera haceb",
+     "precio neveras alkosto",
      "precio nevera mabe",
      "precio nevera challenger",
      "precio neveras exito",
@@ -1829,14 +1852,14 @@
     "google": [
      "lavadora",
      "lavadora secadora",
-     "lavadoras alkosto",
      "lavadora samsung",
-     "lavadora whirlpool",
      "lavadora lg",
+     "lavadora whirlpool",
+     "lavadoras alkosto",
+     "lavadora haceb",
      "lavadora secadora samsung",
-     "lavadora secadora lg",
      "lavadoras exito",
-     "lavadoras en promoción"
+     "lavadora semiautomática"
     ],
     "youtube": [
      "lavadora",
@@ -1847,8 +1870,8 @@
      "lavadora lg no centrifuga",
      "lavadora haceb",
      "lavadora haceb no centrifuga",
-     "lavadora whirlpool no exprime",
-     "lavadora electrolux"
+     "lavadora secadora samsung",
+     "lavadora whirlpool no exprime"
     ]
    },
    {
@@ -1881,12 +1904,12 @@
    {
     "query": "precio lavadora",
     "google": [
-     "precio lavadoras alkosto",
      "precio lavadora",
      "precio lavadora secadora",
+     "precio lavadoras en alkosto",
      "precio lavadora samsung",
-     "precio lavadora whirlpool",
      "precio lavadoras exito",
+     "precio lavadora whirlpool",
      "precio lavadora lg",
      "precio lavadora pequeña",
      "precio lavadora lg 19 kg",
@@ -1935,16 +1958,16 @@
    {
     "query": "estufa",
     "google": [
-     "estufas",
+     "estufa",
      "estufa de empotrar",
-     "estufas a gas",
      "estufa electrica",
-     "estufas alkosto",
      "estufa con horno",
-     "estufa de induccion",
+     "estufas a gas",
      "estufa 4 puestos",
      "estufa haceb",
-     "estufa electrica 2 puestos"
+     "estufa de induccion",
+     "estufa industrial",
+     "estufa haceb 4 puestos"
     ],
     "youtube": [
      "estufas de leña",
@@ -1965,13 +1988,13 @@
      "mejor estufa de induccion",
      "mejor estufa eléctrica bajo consumo",
      "mejor estufa de gas",
-     "mejor estufa de gas calidad precio",
      "mejor estufa de gas ocu",
      "mejor estufa de gas butano",
      "mejor estufa de gas llama azul según la ocu",
      "mejor estufa de pellets",
      "mejor estufa de gas para interior",
-     "mejor estufa de leña calidad precio"
+     "mejor estufa",
+     "mejor estufa calidad precio"
     ],
     "youtube": [
      "mejor estufa",
@@ -2043,16 +2066,16 @@
    {
     "query": "horno",
     "google": [
-     "horno microondas",
      "horno",
+     "horno microondas",
      "horno electrico",
      "horno tostador",
-     "horno microondas alkosto",
+     "horno tostador kalley",
      "horno a gas",
      "horno freidora de aire",
-     "horno tostador kalley",
-     "horno air fryer",
-     "horno magico"
+     "horno para pizza",
+     "horno kalley",
+     "horno de conveccion"
     ],
     "youtube": [
      "horno",
@@ -2075,11 +2098,11 @@
      "mejor horno calidad precio ocu",
      "mejor horno electrico",
      "mejor horno de microondas",
-     "mejor horno para pizza en casa",
      "mejor horno calidad-precio 2026",
-     "mejor horno con freidora de aire",
      "mejor horno",
-     "mejor horno de sobremesa"
+     "mejor horno de sobremesa",
+     "mejor horno sobremesa ocu",
+     "mejor horno electrico calidad precio"
     ],
     "youtube": [
      "mejor horno electrico",
@@ -2151,13 +2174,13 @@
      "freidora de aire",
      "freidora de aire kalley",
      "freidora de aire oster",
-     "freidora de aire alkosto",
      "freidora de aire ninja",
      "freidora de aire imusa",
      "freidora de aire de vidrio",
      "freidora de aire black and decker",
-     "freidora de aire ara",
-     "freidora de aire universal"
+     "freidora de aire alkosto",
+     "freidora de aire exito",
+     "freidora de aire ara"
     ],
     "youtube": [
      "freidora de aire",
@@ -2181,10 +2204,10 @@
      "mejor freidora de aire en colombia",
      "mejor freidora de aire ocu",
      "mejor freidora de aire de cristal",
-     "mejor freidora de aire profeco 2026",
      "mejor freidora de aire sin bpa y pfoa",
      "mejor freidora de aire del mercado",
-     "mejor freidora de aire en argentina"
+     "mejor freidora de aire en argentina",
+     "mejor freidora de aire en chile"
     ],
     "youtube": [
      "mejor freidora de aire",
@@ -2255,17 +2278,17 @@
      "aire acondicionado",
      "aire acondicionado portatil",
      "aire acondicionado inverter",
-     "aire acondicionado bogota",
      "aire acondicionado olimpo",
      "aire acondicionado solar",
      "aire acondicionado midea",
      "aire acondicionado con panel solar",
      "aire acondicionado 12000 btu",
-     "aire acondicionado mabe"
+     "aire acondicionado lg",
+     "aire acondicionado precio"
     ],
     "youtube": [
-     "aire acondicionado",
      "aire acondicionado portatil",
+     "aire acondicionado",
      "aire acondicionado casero",
      "aire acondicionado portatil kalley",
      "aire acondicionado mabe",
@@ -2360,14 +2383,14 @@
     "google": [
      "lavavajillas",
      "lavavajillas electrolux",
+     "lavavajillas samsung",
      "lavavajillas portatil",
      "lavavajillas pequeño",
+     "lavavajillas en ingles",
      "lavavajillas whirlpool",
      "lavavajillas challenger",
-     "lavavajillas samsung",
-     "lavavajillas electrolux 40 piezas",
      "lavavajillas lg",
-     "lavavajillas en ingles"
+     "lavavajillas electrolux 40 piezas"
     ],
     "youtube": [
      "lavavajillas",
@@ -2386,15 +2409,15 @@
     "query": "mejor lavavajillas",
     "google": [
      "mejor lavavajillas calidad precio",
-     "mejor lavavajillas",
      "mejor lavavajillas casero",
-     "mejor lavavajillas calidad-precio ocu",
      "mejor lavavajillas 2026",
-     "mejor lavavajillas calidad-precio 2026",
      "mejor lavavajillas 45 cm calidad precio",
-     "mejor lavavajillas integrable calidad precio",
      "mejor lavavajillas 45 cm",
-     "mejor lavavajillas del mercado"
+     "mejor lavavajillas integrable",
+     "mejor lavavajillas bosch",
+     "mejor lavavajillas clase a",
+     "mejor lavavajillas chile",
+     "mejor lavavajillas balay"
     ],
     "youtube": [
      "mejor lavavajillas",
@@ -2421,13 +2444,12 @@
      "precio lavavajillas mercadona",
      "precio lavavajillas siemens",
      "precio lavavajillas miele",
-     "precio lavavajillas industrial"
+     "precio lavavajillas carrefour"
     ],
     "youtube": [
      "precio de lavavajillas",
      "precio de lavaplatos",
-     "vale la pena un lavavajillas",
-     "probando lavavajillas"
+     "vale la pena un lavavajillas"
     ]
    },
    {
@@ -2461,12 +2483,12 @@
     "query": "microondas",
     "google": [
      "microondas",
-     "microondas alkosto",
-     "microondas samsung",
      "microondas whirlpool",
+     "microondas samsung",
      "microondas kalley",
      "microondas electrolux",
      "microondas lg",
+     "microondas alkosto",
      "microondas haceb",
      "microondas precio",
      "microondas pequeño"
@@ -2564,39 +2586,39 @@
      "secadora de cabello",
      "secadora",
      "secadora dyson",
-     "secadora samsung",
-     "secadora lg",
      "secadora a gas",
      "secadora de ropa portatil",
-     "secadora whirlpool",
-     "secadoras de ropa a gas"
+     "secadora samsung",
+     "secadora remington",
+     "secadoras de ropa a gas",
+     "secadora de ropa electrica"
     ],
     "youtube": [
      "secadora",
      "secadora de ropa portatil",
      "secadora de ropa",
      "secadora de cafe",
-     "secadora de cabello",
      "secadora samsung",
      "secadora dyson",
      "secadora lg no calienta",
      "secadora whirlpool",
+     "secadora whirlpool no calienta",
      "secadora samsung no calienta"
     ]
    },
    {
     "query": "mejor secadora",
     "google": [
-     "mejor secadora de ropa",
      "mejor secadora calidad precio",
-     "mejor secadora calidad precio bomba de calor",
+     "mejor secadora de ropa",
      "mejor secadora de cabello",
      "mejor secadora ropa ocu",
-     "mejor secadora de ropa segun profeco",
-     "mejor secadora calidad precio 2026",
-     "mejor secadora de cabello segun profeco",
+     "mejor secadora",
+     "mejor secadora bomba de calor",
      "mejor secadora de ropa calidad precio",
-     "mejor secadora bomba de calor 2026"
+     "mejor secadora del mercado",
+     "mejor secadora 2026",
+     "mejor secadora calidad precio 2026"
     ],
     "youtube": [
      "mejor secadora de filamento",
@@ -2666,8 +2688,8 @@
      "congelador",
      "congelador pequeño",
      "congelador vertical",
-     "congeladores",
      "congelador electrolux",
+     "congeladores",
      "congelador en ingles",
      "congelador challenger",
      "congelador kalley",
@@ -2681,8 +2703,8 @@
      "congeladores pequeños",
      "congelador vertical",
      "congelador horizontal",
-     "congelador vertical electrolux",
      "congelador kalley como funciona",
+     "congelador vertical electrolux",
      "congeladores"
     ]
    },
@@ -2759,7 +2781,7 @@
     "url": "https://www.youtube.com/watch?v=MXsmeWyhDys",
     "title": "Así renové mi apartamento en Berlín | Episodio 2",
     "channel": "Una familia, mil raíces",
-    "published": "hace 5 días",
+    "published": "hace 6 días",
     "views_text": "123 vistas",
     "views": 123
    },
@@ -2767,9 +2789,9 @@
     "url": "https://www.youtube.com/watch?v=MvdmSXZVhH8",
     "title": "Flipping en belen las mercedes--MEDELLÍN--Ganamos 46 millones de pesos 🤑",
     "channel": "Gabriel Obrien",
-    "published": "hace 1 día",
-    "views_text": "105 vistas",
-    "views": 105
+    "published": "hace 2 días",
+    "views_text": "108 vistas",
+    "views": 108
    },
    {
     "url": "https://www.youtube.com/watch?v=TygK6dKTB8E",
@@ -2782,187 +2804,123 @@
   ],
   "decoración navidad": [
    {
-    "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
-    "title": "DECORANDO MI SALA PARA NAVIDAD 2026 🎄 | Cozy & Elegant Christmas Decor | Casa Cristalia",
-    "channel": "Casa Cristalia ",
-    "published": "hace 6 días",
-    "views_text": "17,160 vistas",
-    "views": 17160
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=wtsj25kxbaQ",
-    "title": "NAVIDAD En Colombia DESPUES de 5 AÑOS ( nada es igual 😔❌)",
-    "channel": "Diego el quesos Romero ",
-    "published": "hace 1 día",
-    "views_text": "31,095 vistas",
-    "views": 31095
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=llz8Bhiuw-A",
-    "title": "¡CALI BRILLA EN NAVIDAD! 🎄✨ Así es el Alumbrado 2026",
-    "channel": "VDVvamonosdeviaje",
-    "published": "hace 7 días",
-    "views_text": "65,146 vistas",
-    "views": 65146
+    "url": "https://www.youtube.com/watch?v=wkU6RbCsaAQ",
+    "title": "Tradiciones y recuerdos de diciembre que marcaron la infancia en Colombia | Inexpertas",
+    "channel": "Bésame Colombia",
+    "published": "hace 23 h",
+    "views_text": "38 vistas",
+    "views": 38
    },
    {
     "url": "https://www.youtube.com/watch?v=utiCG--uCmI",
     "title": "Corre que se acaba: \"El pato chismoso\" arrasa como nuevo adorno navideño del pesebre",
     "channel": "Latina Noticias",
     "published": "hace 1 día",
-    "views_text": "17,076 vistas",
-    "views": 17076
+    "views_text": "18,257 vistas",
+    "views": 18257
    },
    {
-    "url": "https://www.youtube.com/watch?v=7HD5xbRM30c",
-    "title": "¡Navidad HONOR!",
-    "channel": "Claro Colombia",
-    "published": "hace 5 días",
-    "views_text": "444,280 vistas",
-    "views": 444280
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=WzqINYyLtYo",
-    "title": "Así está la Navidad en ANDINO 🎄 ¡Me sorprendió muchísimo!",
-    "channel": "Ktraveling | Canal de viajes ",
-    "published": "hace 3 días",
-    "views_text": "38 vistas",
-    "views": 38
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=e_DYAZFZf1Y",
-    "title": "COLOMBIA SE ILUMINA 🕯️🇨🇴| Así vivimos la mágica Noche de Velitas",
-    "channel": "De Gira Por América  y Ph Ferney Rinkon",
+    "url": "https://www.youtube.com/watch?v=llz8Bhiuw-A",
+    "title": "¡CALI BRILLA EN NAVIDAD! 🎄✨ Así es el Alumbrado 2026",
+    "channel": "VDVvamonosdeviaje",
     "published": "hace 7 días",
-    "views_text": "23,050 vistas",
-    "views": 23050
-   }
-  ],
-  "decoración hogar": [
+    "views_text": "65,372 vistas",
+    "views": 65372
+   },
    {
     "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
     "title": "DECORANDO MI SALA PARA NAVIDAD 2026 🎄 | Cozy & Elegant Christmas Decor | Casa Cristalia",
     "channel": "Casa Cristalia ",
     "published": "hace 6 días",
-    "views_text": "17,160 vistas",
-    "views": 17160
+    "views_text": "17,526 vistas",
+    "views": 17526
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WzqINYyLtYo",
+    "title": "Así está la Navidad en ANDINO 🎄 ¡Me sorprendió muchísimo!",
+    "channel": "Ktraveling | Canal de viajes ",
+    "published": "hace 4 días",
+    "views_text": "39 vistas",
+    "views": 39
+   }
+  ],
+  "decoración hogar": [
+   {
+    "url": "https://www.youtube.com/watch?v=IO775YN4z5g",
+    "title": "El Patio es el Corazón de la Arquitectura | De Arquitectura y Paisaje",
+    "channel": "COTAPAREDES Arquitectos",
+    "published": "hace 1 día",
+    "views_text": "58,770 vistas",
+    "views": 58770
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
+    "title": "DECORANDO MI SALA PARA NAVIDAD 2026 🎄 | Cozy & Elegant Christmas Decor | Casa Cristalia",
+    "channel": "Casa Cristalia ",
+    "published": "hace 6 días",
+    "views_text": "17,526 vistas",
+    "views": 17526
    },
    {
     "url": "https://www.youtube.com/watch?v=BkUoHrOtZ44",
-    "title": "Colombia está llevando la artesanía wayúu a los hogares modernos",
+    "title": "Lo que está haciendo Homecenter en Colombia me sorprendió",
     "channel": "Arquitecta Fran · Colombia",
     "published": "hace 1 día",
-    "views_text": "890 vistas",
-    "views": 890
+    "views_text": "925 vistas",
+    "views": 925
    },
    {
     "url": "https://www.youtube.com/watch?v=vie3VP6ii7Q",
     "title": "DECORAMOS LA CASA DE NAVIDAD! 🎄✨ Árbol nuevo, galletas y momentos en familia",
     "channel": "Estefany V",
-    "published": "hace 13 h",
-    "views_text": "1,320 vistas",
-    "views": 1320
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=IO775YN4z5g",
-    "title": "El Patio es el Corazón de la Arquitectura | De Arquitectura y Paisaje",
-    "channel": "COTAPAREDES Arquitectos",
-    "published": "hace 23 h",
-    "views_text": "52,933 vistas",
-    "views": 52933
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=GNpawGGtgoo",
-    "title": "🎄🏠🛍️ Decoré mi Casa y Compras Navideñas | Vlogmas Romantizando la Navidad Sola en Bucaramanga",
-    "channel": "Ana María B",
-    "published": "hace 3 días",
-    "views_text": "386 vistas",
-    "views": 386
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=DVHrs0QnFUE",
-    "title": "¡IMPRESIONANTE! Así decoran las casas en el SUR DE CALI, Colombia 🔥 (Ciudad Jardín y El Ingenio)",
-    "channel": "Los Travelnautas ",
-    "published": "hace 6 días",
-    "views_text": "4,687 vistas",
-    "views": 4687
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=CAtjs2TogtY",
-    "title": "🕯️ NOCHE DE VELITAS | En Honor a la INMACULADA CONCEPCIÓN",
-    "channel": "De todo un poco con Sandra",
-    "published": "hace 3 días",
-    "views_text": "117 vistas",
-    "views": 117
+    "published": "hace 19 h",
+    "views_text": "2,013 vistas",
+    "views": 2013
    },
    {
     "url": "https://www.youtube.com/watch?v=FOStnmSDaCo",
     "title": "Ismael Sánchez - DECORANDO MI CASA 🎄🏠",
     "channel": "Ismael Sánchez",
-    "published": "hace 5 días",
-    "views_text": "200,879 vistas",
-    "views": 200879
+    "published": "hace 6 días",
+    "views_text": "202,860 vistas",
+    "views": 202860
    },
    {
     "url": "https://www.youtube.com/watch?v=Ro4Vw5Ko5Bc",
     "title": "¡NO CREERÁS CÓMO DECORAN ESTAS CASAS EN EL ORIENTE DE CALI! 🎄COLOMBIA",
     "channel": "Los Travelnautas ",
     "published": "hace 1 día",
-    "views_text": "649 vistas",
-    "views": 649
+    "views_text": "708 vistas",
+    "views": 708
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MD9AZXHZdU0",
+    "title": "VENTA DE LUJOSA CASA CAMPESTRE EN ARMENIA, QUINDÍO, COLOMBIA",
+    "channel": "TERRITORIO COCORA",
+    "published": "hace 4 días",
+    "views_text": "2,205 vistas",
+    "views": 2205
    }
   ],
   "ideas para la casa": [
-   {
-    "url": "https://www.youtube.com/watch?v=ISjmv8yPGbM",
-    "title": "▶ Dos Estrategias Ocultas para Comprar Vivienda en Colombia con Tasas Altas en Créditos (Y GANAR )",
-    "channel": "Vanessa Martinez",
-    "published": "hace 2 días",
-    "views_text": "2,833 vistas",
-    "views": 2833
-   },
    {
     "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
     "title": "DECORANDO MI SALA PARA NAVIDAD 2026 🎄 | Cozy & Elegant Christmas Decor | Casa Cristalia",
     "channel": "Casa Cristalia ",
     "published": "hace 6 días",
-    "views_text": "17,160 vistas",
-    "views": 17160
+    "views_text": "17,526 vistas",
+    "views": 17526
    },
    {
-    "url": "https://www.youtube.com/watch?v=7WhnJPI4U7Q",
-    "title": "Erika Zapata: de la POBREZA y el RECHAZO a cumplir su sueño en televisión | La Sala De Laura Acuña",
-    "channel": "LAURA ACUÑA",
+    "url": "https://www.youtube.com/watch?v=ISjmv8yPGbM",
+    "title": "▶ Dos Estrategias Ocultas para Comprar Vivienda en Colombia con Tasas Altas en Créditos (Y GANAR )",
+    "channel": "Vanessa Martinez",
     "published": "hace 2 días",
-    "views_text": "73,070 vistas",
-    "views": 73070
+    "views_text": "2,875 vistas",
+    "views": 2875
    }
   ],
   "herramientas": [
-   {
-    "url": "https://www.youtube.com/watch?v=ZmJCdd4q8w0",
-    "title": "Compré las herramientas MÁS BARATAS de Bogotá",
-    "channel": "Modo Brandon",
-    "published": "hace 4 días",
-    "views_text": "30,084 vistas",
-    "views": 30084
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=ww5Ut7cafCs",
-    "title": "Disco laminado Truper DLT-1717 4-1/2\" grano 60 | Tiendas Paradox",
-    "channel": "Tiendas Paradox",
-    "published": "hace 5 días",
-    "views_text": "1 vista",
-    "views": 1
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=lHJx5R8tQBs",
-    "title": "¿Cómo neutralizar los drones de grupos armados? Habla un experto",
-    "channel": "Noticias Caracol",
-    "published": "hace 1 día",
-    "views_text": "9,421 vistas",
-    "views": 9421
-   },
    {
     "url": "https://www.youtube.com/watch?v=PjZfYQAxkIY",
     "title": "Herramientas profesionales en Colombia 🇨🇴 | Herrajes Andina",
@@ -2970,33 +2928,97 @@
     "published": "hace 4 días",
     "views_text": "8 vistas",
     "views": 8
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=e_7HE8l2SJQ",
-    "title": "Tipos de herramientas y precios ",
-    "channel": "ENERGIZART ",
-    "published": "hace 3 días",
-    "views_text": "33 vistas",
-    "views": 33
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=cBw6soOzubg",
-    "title": "¡MAKITA SACUDE todo el mercado de la construcción en COLOMBIA con su último anuncio!",
-    "channel": "Alerta Canasta",
-    "published": "hace 1 día",
-    "views_text": "1 vista",
-    "views": 1
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=Po-JGAnbrQ0",
-    "title": "Juego de 39 herramientas Pretul JUDA-38P 1/4 y 3/8\" | Tiendas Paradox",
-    "channel": "Tiendas Paradox",
-    "published": "hace 1 día",
-    "views_text": "1 vista",
-    "views": 1
    }
   ],
   "hazlo tú mismo hogar": [
+   {
+    "url": "https://www.youtube.com/watch?v=lZXipMlJwGQ",
+    "title": "Chica llamativa, legítima heredera: encara tramas, no se deja manipular y forja su futuro.",
+    "channel": "DulzuraSHORT",
+    "published": "hace 6 días",
+    "views_text": "472,939 vistas",
+    "views": 472939
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Clo4RIrQX8s",
+    "title": "¿Pueden quitarte la nacionalidad española o la residencia como están amenazando algunos políticos?",
+    "channel": "Enrique Vásquez | Abogado de Extranjería",
+    "published": "hace 5 días",
+    "views_text": "230,711 vistas",
+    "views": 230711
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hQUfVAK0uTo",
+    "title": "Shipping Your Life to Panama: What You Can Actually Bring",
+    "channel": "Living in Latin America ",
+    "published": "Transmitido hace 2 días",
+    "views_text": "500 vistas",
+    "views": 500
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ci3P_9MgQho",
+    "title": "Emisión Noticias RCN 6:00 a.m. / viernes 11 de diciembre de 2026",
+    "channel": "Noticias RCN",
+    "published": "hace 5 días",
+    "views_text": "3,901 vistas",
+    "views": 3901
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MJ2tchCiMsg",
+    "title": "Exatlón Estados Unidos",
+    "channel": "Peacock",
+    "published": null,
+    "views_text": "T11 E1 • A ganar o perder",
+    "views": 11
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UkAhjDRl-3k",
+    "title": "Reborn as the Real Heiress, She Ditches Family Drama, Exposes Lies & Rules with Her Bestie!",
+    "channel": "HappyShortTvNO1",
+    "published": "hace 5 días",
+    "views_text": "333,340 vistas",
+    "views": 333340
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZkRsC0Frp5U",
+    "title": "SUB ESP | Maestro de la Daga | EP14| Jóvenes Héroes de la Dinastía Tang⚔️| Qin Junjie, Guan Xiaotong",
+    "channel": "Drama Box Spanish ",
+    "published": "hace 20 h",
+    "views_text": "64 vistas",
+    "views": 64
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zyf0VQJCARY",
+    "title": "丈夫在外與小三逍遙快活，回家卻發現妻兒早已離去，瞬間悔不當初！",
+    "channel": "恋爱存档局",
+    "published": "hace 1 día",
+    "views_text": "7,955 vistas",
+    "views": 7955
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8TE86BW6hUU",
+    "title": "फोन आया पहली मोहब्बत का, उसने शादी में छोड़ा; तलाक साइन, वह घबराकर ढूंढता!",
+    "channel": "Power Drama",
+    "published": "hace 1 día",
+    "views_text": "10,849 vistas",
+    "views": 10849
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=h_kgGH3rxEw",
+    "title": "Vive con su amante, vuelve a casa vacía—esposa e hijos se fueron, ¡lamento tardío!",
+    "channel": "看劇inDrama",
+    "published": "hace 3 días",
+    "views_text": "3,579 vistas",
+    "views": 3579
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=AOXMzmbhPCc",
+    "title": "TODAVÍA QUEMAMOS ESTE BOSQUE | INSECTOS GIGANTES Del CARBONÍFERO | Documental Completo",
+    "channel": "TIERRA PRIMITIVA",
+    "published": "hace 1 día",
+    "views_text": "131 vistas",
+    "views": 131
+   },
    {
     "url": "https://www.youtube.com/watch?v=kaENXx8_OtY",
     "title": "JABÓN REY: Cómo una Simple Barra Azul Conquistó a Colombia",
@@ -3006,52 +3028,12 @@
     "views": 12
    },
    {
-    "url": "https://www.youtube.com/watch?v=ci3P_9MgQho",
-    "title": "Emisión Noticias RCN 6:00 a.m. / viernes 11 de diciembre de 2026",
-    "channel": "Noticias RCN",
-    "published": "hace 4 días",
-    "views_text": "3,896 vistas",
-    "views": 3896
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=hQUfVAK0uTo",
-    "title": "Shipping Your Life to Panama: What You Can Actually Bring",
-    "channel": "Living in Latin America ",
-    "published": "Transmitido hace 2 días",
-    "views_text": "497 vistas",
-    "views": 497
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=ZkRsC0Frp5U",
-    "title": "SUB ESP | Maestro de la Daga | EP14| Jóvenes Héroes de la Dinastía Tang⚔️| Qin Junjie, Guan Xiaotong",
-    "channel": "Drama Box Spanish ",
-    "published": "hace 15 h",
-    "views_text": "51 vistas",
-    "views": 51
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=zyf0VQJCARY",
-    "title": "丈夫在外與小三逍遙快活，回家卻發現妻兒早已離去，瞬間悔不當初！",
-    "channel": "恋爱存档局",
-    "published": "hace 1 día",
-    "views_text": "7,340 vistas",
-    "views": 7340
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=h_kgGH3rxEw",
-    "title": "Vive con su amante, vuelve a casa vacía—esposa e hijos se fueron, ¡lamento tardío!",
-    "channel": "看劇inDrama",
-    "published": "hace 3 días",
-    "views_text": "3,544 vistas",
-    "views": 3544
-   },
-   {
     "url": "https://www.youtube.com/watch?v=AgoZfJmHOig",
     "title": "🍅✨【全集】穿越韓國財閥世界覺醒逆襲系統！誰敢欺負我，我就讓誰傾家蕩產！一路打進千億財閥圈，最後親手掀翻整個霸凌制度！#財閥 #逆襲",
     "channel": "爆款社",
     "published": "hace 2 días",
-    "views_text": "610 vistas",
-    "views": 610
+    "views_text": "641 vistas",
+    "views": 641
    }
   ],
   "organización hogar": [
@@ -3060,24 +3042,16 @@
     "title": "NUESTRA PRIMERA JORNADA en LA NUEVA CASA  🏡❤️ Desempacando, LIMPIEZA y ORGANIZACIÓN DEL NUEVO HOGAR.",
     "channel": "Lisdany Mira",
     "published": "hace 1 día",
-    "views_text": "1,953 vistas",
-    "views": 1953
+    "views_text": "2,242 vistas",
+    "views": 2242
    },
    {
     "url": "https://www.youtube.com/watch?v=BkUoHrOtZ44",
-    "title": "Lo que está haciendo Homecenter en Colombia me sorprendió",
+    "title": "Colombia está llevando la artesanía wayúu a los hogares modernos",
     "channel": "Arquitecta Fran · Colombia",
     "published": "hace 1 día",
-    "views_text": "890 vistas",
-    "views": 890
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=jFVeLtCfREc",
-    "title": "✨ME REGALARON FLORES Y MI CASA QUEDO HERMOSA 🏠RECETA DE AREPAS HECHAS CON KEFIR  #rochiaguilar #vlog",
-    "channel": "ROCHI AGUILAR",
-    "published": "hace 23 h",
-    "views_text": "6,200 vistas",
-    "views": 6200
+    "views_text": "925 vistas",
+    "views": 925
    }
   ],
   "jardín plantas": [
@@ -3086,58 +3060,50 @@
     "title": "¿Encontramos el JARDÍN mas hermoso de Colombia? Su SECRETO a los 87 años |AP",
     "channel": "Aventura Paisajística",
     "published": "hace 1 día",
-    "views_text": "20,884 vistas",
-    "views": 20884
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=oQj9XKl7ukY",
-    "title": "En vivo, adelante, pregunten lo que deseen acerca de plantas, árboles y jardines.",
-    "channel": "VIVERO SIEMPRE VERDE",
-    "published": "Transmitido hace 14 h",
-    "views_text": "272 vistas",
-    "views": 272
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=z05kauJjAN4",
-    "title": "Plantas asiáticas y rábano en la sabana de Bogotá- TvAgro por Juan Gonzalo Angel",
-    "channel": "TvAgro",
-    "published": "hace 1 día",
-    "views_text": "1,281 vistas",
-    "views": 1281
+    "views_text": "22,342 vistas",
+    "views": 22342
    },
    {
     "url": "https://www.youtube.com/watch?v=DW7vRQDq-Vw",
     "title": "Anthurium warocqueanum: la reina que todos quieren y casi todos matan",
     "channel": "Señoras de las Plantas",
-    "published": "hace 3 días",
-    "views_text": "3,035 vistas",
-    "views": 3035
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=_xSW01hUCxk",
-    "title": "'Jardines del Mundo' llega a Bogotá con más de 60 actividades del 11 al 16 de diciembre | Cultura",
-    "channel": "Canal Capital",
-    "published": "hace 5 días",
-    "views_text": "885 vistas",
-    "views": 885
+    "published": "hace 4 días",
+    "views_text": "3,052 vistas",
+    "views": 3052
    }
   ],
   "homecenter": [
+   {
+    "url": "https://www.youtube.com/watch?v=zBtQhOxgmsY",
+    "title": "Llega a Homecenter la nueva colección Mawisa: conexión ancestral, inspiración que trasciende.",
+    "channel": "Homecenter Colombia",
+    "published": "hace 7 días",
+    "views_text": "373,529 vistas",
+    "views": 373529
+   },
    {
     "url": "https://www.youtube.com/watch?v=BkUoHrOtZ44",
     "title": "Lo que está haciendo Homecenter en Colombia me sorprendió",
     "channel": "Arquitecta Fran · Colombia",
     "published": "hace 1 día",
-    "views_text": "890 vistas",
-    "views": 890
+    "views_text": "920 vistas",
+    "views": 920
    },
    {
-    "url": "https://www.youtube.com/watch?v=zBtQhOxgmsY",
-    "title": "Llega a Homecenter la nueva colección Mawisa: conexión ancestral, inspiración que trasciende.",
-    "channel": "Homecenter Colombia",
+    "url": "https://www.youtube.com/watch?v=44oglDd_XPU",
+    "title": "Despacho SR",
+    "channel": "Formación Homecenter Colombia",
     "published": "hace 6 días",
-    "views_text": "314,815 vistas",
-    "views": 314815
+    "views_text": "10 vistas",
+    "views": 10
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fUsydjnlD5A",
+    "title": "Homecenter y KFC.MOV",
+    "channel": "Vladiz_MOV",
+    "published": "hace 4 días",
+    "views_text": "Sin vistas",
+    "views": null
    },
    {
     "url": "https://www.youtube.com/watch?v=EKeSGi_LaTI",
@@ -3156,47 +3122,15 @@
     "views": null
    },
    {
-    "url": "https://www.youtube.com/watch?v=44oglDd_XPU",
-    "title": "Despacho SR",
-    "channel": "Formación Homecenter Colombia",
-    "published": "hace 5 días",
-    "views_text": "10 vistas",
-    "views": 10
-   },
-   {
     "url": "https://www.youtube.com/watch?v=THaWT5kT7x0",
-    "title": "Cómo esconder un contenedor de basura con un mueble de madera",
+    "title": "¡Adiós al basurero a la vista! Mira cómo quedó este mueble",
     "channel": "Hágalo Usted Mismo con Sodimac",
     "published": "hace 6 días",
-    "views_text": "24,947 vistas",
-    "views": 24947
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=fUsydjnlD5A",
-    "title": "Homecenter y KFC.MOV",
-    "channel": "Vladiz_MOV",
-    "published": "hace 4 días",
-    "views_text": "Sin vistas",
-    "views": null
+    "views_text": "25,304 vistas",
+    "views": 25304
    }
   ],
   "nevera": [
-   {
-    "url": "https://www.youtube.com/watch?v=PqcRjTibsYg",
-    "title": "¿Qué pasó con J. Glottmann? El almacén que fió a toda Colombia",
-    "channel": "EL ÚLTIMO LOCAL",
-    "published": "hace 6 días",
-    "views_text": "1,717 vistas",
-    "views": 1717
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=CWeg7GBTMaI",
-    "title": "Así COME cada clase social en Colombia (los 5 niveles)",
-    "channel": "Finance Elite",
-    "published": "hace 2 días",
-    "views_text": "1,062 vistas",
-    "views": 1062
-   },
    {
     "url": "https://www.youtube.com/watch?v=3aF1HF27upg",
     "title": "8 Cervezas Que Compras en Colombia SIN Leer la Lata (Solo 3 Son Pura Malta)",
@@ -3204,70 +3138,6 @@
     "published": "hace 4 días",
     "views_text": "75 vistas",
     "views": 75
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=ZYP7YROY9XY",
-    "title": "Ex Empleados del D1 Advierten: NUNCA Compres Estas 12 Cosas",
-    "channel": "Alerta Tierra",
-    "published": "hace 4 días",
-    "views_text": "17,088 vistas",
-    "views": 17088
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=9X5v_EP05nk",
-    "title": "7 mantequillas de Éxito y D1 que NUNCA debes comprar (y 3 que sí)",
-    "channel": "Jilbert te explica",
-    "published": "hace 1 día",
-    "views_text": "40 vistas",
-    "views": 40
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=DRRxRBhhZRE",
-    "title": "¡CUIDADO +50! 12 Alimentos del Supermercado en COLOMBIA Que Parecen Sanos Pero NO Lo Son",
-    "channel": "Alerta en Colombia",
-    "published": "hace 4 días",
-    "views_text": "280 vistas",
-    "views": 280
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=G9kM3R9KwNU",
-    "title": "🔥 F90 ESPN COMPLETO 11/12: PREVIA FINAL FPC, DESPEDIDA de TEO y SALIDAS de MILLONARIOS",
-    "channel": "Foco Deportivo",
-    "published": "hace 4 días",
-    "views_text": "4,630 vistas",
-    "views": 4630
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=ilm5EGMdhiQ",
-    "title": "10 obras gigantes de Colombia sin terminar (la n.º 1 lleva 16 años esperando)",
-    "channel": "Mapa y Moneda",
-    "published": "hace 15 h",
-    "views_text": "379 vistas",
-    "views": 379
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=HoiAAOyyIwM",
-    "title": "Motherflowers pasó por La Nevera Sonora y así sonó su encuentro en 2026 | La Nevera Sonora",
-    "channel": "Canal Capital",
-    "published": "hace 4 días",
-    "views_text": "122 vistas",
-    "views": 122
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=32jh51_oJ24",
-    "title": "20 Alimentos que NUNCA Debes Comprar en Jumbo Colombia",
-    "channel": "La Góndola al Revés",
-    "published": "hace 3 días",
-    "views_text": "223 vistas",
-    "views": 223
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=EAmFfQ1G9KM",
-    "title": "7 JAMONES Navideños que NO Debes Comprar en Colombia (y 3 que Sí Son Jamón de Verdad)",
-    "channel": "La Góndola al Revés",
-    "published": "hace 4 días",
-    "views_text": "740 vistas",
-    "views": 740
    },
    {
     "url": "https://www.youtube.com/watch?v=uMTqJUQb2rU",
@@ -3278,78 +3148,182 @@
     "views": 34
    },
    {
-    "url": "https://www.youtube.com/watch?v=4PmVhJSKcUA",
-    "title": "Vida Real en Colombia: Mujeres HERMOSÍSIMAS, Festines BARATÍSIMOS y la Gente MÁS FELIZ de la Tierra",
-    "channel": "PASAPORTE REAL",
+    "url": "https://www.youtube.com/watch?v=PqcRjTibsYg",
+    "title": "¿Qué pasó con J. Glottmann? El almacén que fió a toda Colombia",
+    "channel": "EL ÚLTIMO LOCAL",
     "published": "hace 7 días",
-    "views_text": "690 vistas",
-    "views": 690
+    "views_text": "1,733 vistas",
+    "views": 1733
    },
    {
-    "url": "https://www.youtube.com/watch?v=nFG8dUDlC3k",
-    "title": "Emisión Noticias RCN 6:00 a.m. /martes 15 de diciembre de 2026",
-    "channel": "Noticias RCN",
-    "published": "hace 21 h",
-    "views_text": "4,699 vistas",
-    "views": 4699
+    "url": "https://www.youtube.com/watch?v=HoiAAOyyIwM",
+    "title": "Motherflowers pasó por La Nevera Sonora y así sonó su encuentro en 2026 | La Nevera Sonora",
+    "channel": "Canal Capital",
+    "published": "hace 4 días",
+    "views_text": "122 vistas",
+    "views": 122
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ye-HrVHIeJw",
+    "title": "Exempleados de Alpina ADVIERTEN: ¡NO Compres Estas Mantequillas en Colombia!",
+    "channel": "La Canasta Secreta",
+    "published": "hace 1 h",
+    "views_text": "12 vistas",
+    "views": 12
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=32jh51_oJ24",
+    "title": "20 Alimentos que NUNCA Debes Comprar en Jumbo Colombia",
+    "channel": "La Góndola al Revés",
+    "published": "hace 3 días",
+    "views_text": "228 vistas",
+    "views": 228
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=1xIOAZ0DT2w",
+    "title": "7 \"Mantequillas\" en Colombia que NO lo son (y las 3 Reales)",
+    "channel": "Stop & Know",
+    "published": "hace 4 días",
+    "views_text": "23 vistas",
+    "views": 23
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CWeg7GBTMaI",
+    "title": "Así COME cada clase social en Colombia (los 5 niveles)",
+    "channel": "Finance Elite",
+    "published": "hace 2 días",
+    "views_text": "1,132 vistas",
+    "views": 1132
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EAmFfQ1G9KM",
+    "title": "7 JAMONES Navideños que NO Debes Comprar en Colombia (y 3 que Sí Son Jamón de Verdad)",
+    "channel": "La Góndola al Revés",
+    "published": "hace 4 días",
+    "views_text": "743 vistas",
+    "views": 743
    }
   ],
   "lavadora": [
    {
+    "url": "https://www.youtube.com/watch?v=ootL2ypJ8jE",
+    "title": "HIDROLAVADORA FURIUS ECOBOMICA Y BUENA. PRIMER USO, ",
+    "channel": "Learning Channel Colombia",
+    "published": "hace 4 días",
+    "views_text": "223 vistas",
+    "views": 223
+   },
+   {
     "url": "https://www.youtube.com/watch?v=0tZdwS0SRto",
     "title": "¿lavadora samsung sera tarjeta ❌️Problemas con la puerta auxiliar ? ¡Así lo solucionamos!",
     "channel": "REFRILAVADORAS",
-    "published": "hace 3 días",
-    "views_text": "2,582 vistas",
-    "views": 2582
+    "published": "hace 4 días",
+    "views_text": "2,612 vistas",
+    "views": 2612
    },
    {
     "url": "https://www.youtube.com/watch?v=eFvjXtTbih0",
     "title": "Lavadora TCL: Limpieza y tecnología superior.",
     "channel": "TCL Colombia",
     "published": "hace 5 días",
-    "views_text": "347 vistas",
-    "views": 347
+    "views_text": "349 vistas",
+    "views": 349
    },
    {
-    "url": "https://www.youtube.com/watch?v=ootL2ypJ8jE",
-    "title": "HIDROLAVADORA FURIUS ECOBOMICA Y BUENA. PRIMER USO, ",
-    "channel": "Learning Channel Colombia",
-    "published": "hace 4 días",
-    "views_text": "213 vistas",
-    "views": 213
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=9PTkbE9SZsk",
-    "title": "Esto Es Aburrido, Pero Te Hará Superar a TODOS",
-    "channel": "Efecto Disciplina",
-    "published": "hace 6 días",
-    "views_text": "242,377 vistas",
-    "views": 242377
+    "url": "https://www.youtube.com/watch?v=SiuUFSrK9uE",
+    "title": "Por Qué Tu Lavadora Ya No Dura 30 Años Como La De Tu Mamá",
+    "channel": "Dinero En Tinta",
+    "published": "hace 1 h",
+    "views_text": "Sin vistas",
+    "views": null
    },
    {
     "url": "https://www.youtube.com/watch?v=3CSaq-tWvp4",
     "title": "Colombian Gangs Forced Me into Lockdown 🇨🇴 | S5, EP23",
     "channel": "AussieEspañol",
     "published": "hace 2 días",
-    "views_text": "52,214 vistas",
-    "views": 52214
+    "views_text": "52,608 vistas",
+    "views": 52608
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nFG8dUDlC3k",
+    "title": "Emisión Noticias RCN 6:00 a.m. /martes 15 de diciembre de 2026",
+    "channel": "Noticias RCN",
+    "published": "hace 1 día",
+    "views_text": "5,062 vistas",
+    "views": 5062
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=l5bQtDHtxlg",
+    "title": "Se acabó la China barata: América Latina ya lo paga",
+    "channel": "Finanzas Falcon",
+    "published": "hace 6 días",
+    "views_text": "31,922 vistas",
+    "views": 31922
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=B2asKdi6yKc",
+    "title": "Mi nuera dijo “Se canceló la cena ”Pero al pasar… la vi brindando con mi hijo ¡usando mi tarjeta",
+    "channel": "Amor Oculto",
+    "published": "hace 4 días",
+    "views_text": "125 vistas",
+    "views": 125
    },
    {
     "url": "https://www.youtube.com/watch?v=YRhVBiqkWos",
     "title": "🔥(SE VENDE) – FINCA DE: (3.5) HECTÁREAS (35.625 M²)🔥Venta directa: (+57) 322 231 0749‬‬‬‬🔥",
     "channel": "PUBLI COLOMBIA",
     "published": "hace 3 días",
-    "views_text": "2,415 vistas",
-    "views": 2415
+    "views_text": "2,451 vistas",
+    "views": 2451
    },
    {
-    "url": "https://www.youtube.com/watch?v=nFG8dUDlC3k",
-    "title": "Emisión Noticias RCN 6:00 a.m. /martes 15 de diciembre de 2026",
-    "channel": "Noticias RCN",
-    "published": "hace 21 h",
-    "views_text": "4,699 vistas",
-    "views": 4699
+    "url": "https://www.youtube.com/watch?v=5OLtyE1MA1Y",
+    "title": "El presidente Abelardo De la Espriella alertó sobre un intento de atentado durante su visita a Pasto",
+    "channel": "Blu Radio",
+    "published": "hace 6 días",
+    "views_text": "12,546 vistas",
+    "views": 12546
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Y1PnHGY2zd0",
+    "title": "🇲🇪, 🇪🇸, 🇪🇪, 🇬🇷 y 🇭🇷 se desechan del avión y son Castigados y Enviados a 🇦🇩",
+    "channel": "GabrielRojas",
+    "published": "hace 7 días",
+    "views_text": "9,396 vistas",
+    "views": 9396
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=b5ftA7TCXJA",
+    "title": "¿Cuándo hay liquidación en Diciembre? | SuperGIROS y Sured",
+    "channel": "WINTOR ABC",
+    "published": "hace 6 días",
+    "views_text": "19,530 vistas",
+    "views": 19530
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3m1VtOXaZtE",
+    "title": "Qué hacer en CÓRDOBA (España): la Mezquita GRATIS y la ciudad de NOCHE · Guía 2027",
+    "channel": "KILÓMETRO 0",
+    "published": "hace 1 día",
+    "views_text": "60 vistas",
+    "views": 60
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0FyO4LEAJpI",
+    "title": "Country Living | 2-1408 | Sector Cañaveral Floridablanca",
+    "channel": "Alquilamos Amoblados",
+    "published": "hace 5 días",
+    "views_text": "19 vistas",
+    "views": 19
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kd0ljk0xDMs",
+    "title": "Cómo la cocaína mueve la economía mundial.",
+    "channel": "Sabios del Dinero",
+    "published": "hace 1 día",
+    "views_text": "1 vista",
+    "views": 1
    }
   ],
   "freidora de aire": [
@@ -3357,15 +3331,15 @@
     "url": "https://www.youtube.com/watch?v=lliyHt73dSk",
     "title": "Lo que Viene Después de la Freidora de Aire",
     "channel": "El Genio Temporal",
-    "published": "hace 1 día",
-    "views_text": "524 vistas",
-    "views": 524
+    "published": "hace 2 días",
+    "views_text": "574 vistas",
+    "views": 574
    },
    {
     "url": "https://www.youtube.com/watch?v=EYVvh3Dq1iw",
     "title": "Empanadas saludables en freidora de aire 🥟 Crocantes y sin freír | Vida Healthy",
     "channel": "Vida Healty",
-    "published": "hace 1 día",
+    "published": "hace 2 días",
     "views_text": "5 vistas",
     "views": 5
    },
@@ -3373,75 +3347,75 @@
     "url": "https://www.youtube.com/watch?v=9SFnmEzo_HA",
     "title": "🚨 ÚLTIMO MINUTO  Colombia rompe relaciones con Cuba… y Abelardo les da 24 horas",
     "channel": "Un Café con Javi ",
-    "published": "hace 22 h",
-    "views_text": "113 vistas",
-    "views": 113
+    "published": "hace 1 día",
+    "views_text": "152 vistas",
+    "views": 152
    }
   ],
   "electrodomésticos": [
+   {
+    "url": "https://www.youtube.com/watch?v=SpSS4QtS0as",
+    "title": "La Calle de TEMU en Barranquilla: ¡Hay de TODO!",
+    "channel": "Salym Vlogs",
+    "published": "hace 3 días",
+    "views_text": "18,643 vistas",
+    "views": 18643
+   },
    {
     "url": "https://www.youtube.com/watch?v=uWiXHodkqso",
     "title": "Visitamos la bodega MÁS VIRAL de Bogotá, ¿de verdad es tan barata? ft. @crissinlimite",
     "channel": "Itsjoancamilo y Cris Sin Limite",
     "published": "hace 3 días",
-    "views_text": "22,266 vistas",
-    "views": 22266
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=SpSS4QtS0as",
-    "title": "La Calle de TEMU en Barranquilla: ¡Hay de TODO!",
-    "channel": "Salym Vlogs",
-    "published": "hace 2 días",
-    "views_text": "17,664 vistas",
-    "views": 17664
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=cc3nKrfGb_Y",
-    "title": "🦜 Lo Nuevo De Tiendas Ara  Está Semana 🌟 Tecnología 🏷️  excelente Precio 😱 #novedadesara",
-    "channel": "Todo con amor by Marce Gutierrez ",
-    "published": "hace 6 días",
-    "views_text": "58,761 vistas",
-    "views": 58761
+    "views_text": "23,473 vistas",
+    "views": 23473
    },
    {
     "url": "https://www.youtube.com/watch?v=iOqHRw-qy-0",
     "title": "Meraki Gen 2: Análisis completo y opinión tras varias semanas de uso",
     "channel": "enlacocinaconmarco",
-    "published": "hace 21 h",
-    "views_text": "400 vistas",
-    "views": 400
+    "published": "hace 1 día",
+    "views_text": "422 vistas",
+    "views": 422
    },
    {
     "url": "https://www.youtube.com/watch?v=eFvjXtTbih0",
     "title": "Lavadora TCL: Limpieza y tecnología superior.",
     "channel": "TCL Colombia",
     "published": "hace 5 días",
-    "views_text": "347 vistas",
-    "views": 347
+    "views_text": "349 vistas",
+    "views": 349
    },
    {
-    "url": "https://www.youtube.com/watch?v=bYZTATnnE8I",
-    "title": "Alerta por crecimiento de demanda energética ante riesgo de apagón: ¿qué tanto se está consumiendo?",
-    "channel": "Noticias Caracol",
-    "published": "hace 3 días",
-    "views_text": "23,591 vistas",
-    "views": 23591
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=0tZdwS0SRto",
-    "title": "¿lavadora samsung sera tarjeta ❌️Problemas con la puerta auxiliar ? ¡Así lo solucionamos!",
-    "channel": "REFRILAVADORAS",
-    "published": "hace 3 días",
-    "views_text": "2,582 vistas",
-    "views": 2582
+    "url": "https://www.youtube.com/watch?v=cc3nKrfGb_Y",
+    "title": "🦜 Lo Nuevo De Tiendas Ara  Está Semana 🌟 Tecnología 🏷️  excelente Precio 😱 #novedadesara",
+    "channel": "Todo con amor by Marce Gutierrez ",
+    "published": "hace 7 días",
+    "views_text": "60,639 vistas",
+    "views": 60639
    },
    {
     "url": "https://www.youtube.com/watch?v=_ap8-4RighI",
     "title": "PRIMERAS COMPRAS EN CARACAS 🇻🇪 VENEZUELA, comprando Articulos del HOGAR",
     "channel": "Kevin y Betsa ",
-    "published": "hace 5 días",
-    "views_text": "39,029 vistas",
-    "views": 39029
+    "published": "hace 6 días",
+    "views_text": "40,071 vistas",
+    "views": 40071
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-pPfe8zAO8M",
+    "title": "☕️ Recenze zrnkové kávy Dokonalá káva Decaf Colombia - Dokonalá i bez kofeinu? 👀",
+    "channel": "Domácí barista: Káva z paneláku",
+    "published": "hace 6 h",
+    "views_text": "842 vistas",
+    "views": 842
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uMTqJUQb2rU",
+    "title": "Nevecón Electrolux No Frost 528L Inverter Dispensador de Agua Gris",
+    "channel": "Electrolux Colombia",
+    "published": "hace 7 días",
+    "views_text": "34 vistas",
+    "views": 34
    },
    {
     "url": "https://www.youtube.com/watch?v=MWILybgVXwY",
@@ -3450,921 +3424,963 @@
     "published": "hace 7 días",
     "views_text": "11 vistas",
     "views": 11
-   }
-  ],
-  "eutanasia": [
-   {
-    "url": "https://www.youtube.com/watch?v=o2134lz_kNw",
-    "title": "La petición de una mujer reabre el debate sobre la eutanasia en México | Noticias Telemundo",
-    "channel": "Noticias Telemundo",
-    "published": "hace 6 días",
-    "views_text": "2,433 vistas",
-    "views": 2433
    },
    {
-    "url": "https://www.youtube.com/watch?v=YfrP0W4BhOE",
-    "title": "⚠️ EUTANASIA en ARGENTINA: LO QUE PASA en la CLANDESTINIDAD | LADO B",
-    "channel": "LADO B",
-    "published": "hace 2 días",
-    "views_text": "326 vistas",
-    "views": 326
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=drcaTVygWT0",
-    "title": "Quince meses después del plazo, la ley de eutanasia sigue sin llegar al Pleno",
-    "channel": "TVC Noticias",
-    "published": "hace 6 días",
-    "views_text": "64 vistas",
-    "views": 64
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=gEz8wk9NoDw",
-    "title": "Promotores de eutanasia superan firmas requeridas y exigen voto en congreso",
-    "channel": "MILENIO",
-    "published": "hace 6 días",
-    "views_text": "1,048 vistas",
-    "views": 1048
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=j5MUGesR3os",
-    "title": "El valor de la vida: Cremación y Eutanasia (Clase Final) | Mirtha Chiniec.",
-    "channel": "Iglesia Conexion Con Dios",
+    "url": "https://www.youtube.com/watch?v=bYZTATnnE8I",
+    "title": "Alerta por crecimiento de demanda energética ante riesgo de apagón: ¿qué tanto se está consumiendo?",
+    "channel": "Noticias Caracol",
     "published": "hace 4 días",
-    "views_text": "232 vistas",
-    "views": 232
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=bdG7X5MFYLg",
-    "title": "Eutanasia en CDMX: reúnen más de 23 mil firmas para impulsar su legalización",
-    "channel": "Animal Político",
-    "published": "hace 3 días",
-    "views_text": "268 vistas",
-    "views": 268
+    "views_text": "23,673 vistas",
+    "views": 23673
    }
   ],
-  "congreso de la república de colombia": [
+  "rayo majadahonda - osasuna": [
    {
-    "url": "https://www.youtube.com/watch?v=Kg2DabVp-5g",
-    "title": "PLENARIA  DEL SENADO DE LA REPÚBLICA - 14 DE DICIEMBRE 2026",
-    "channel": "Canal Congreso Colombia ",
-    "published": "Transmitido hace 1 día",
-    "views_text": "18,127 vistas",
-    "views": 18127
+    "url": "https://www.youtube.com/watch?v=dWgeYBhtEWA",
+    "title": "✅ LIVE | RAYO MAJADAHONDA VS OSASUNA | COPA DEL REY | LIVE SCORE",
+    "channel": "Fry Irish",
+    "published": null,
+    "views_text": "",
+    "views": null
    },
    {
-    "url": "https://www.youtube.com/watch?v=-0-BSg9SWhc",
-    "title": "PLENARIA  DEL SENADO DE LA REPÚBLICA - 15 de Diciembre de 2026",
-    "channel": "Canal Congreso Colombia ",
-    "published": "Transmitido hace 10 h",
-    "views_text": "36,978 vistas",
-    "views": 36978
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=QjUySM9e0Hw",
-    "title": "PLENARIA  DEL SENADO DE LA REPÚBLICA - 10 DE DICIEMBRE 2026",
-    "channel": "Canal Congreso Colombia ",
-    "published": "Transmitido hace 5 días",
-    "views_text": "12,165 vistas",
-    "views": 12165
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=S-Lq5aN7rxg",
-    "title": "PLENARIA  DEL SENADO DE LA REPÚBLICA - 9 DE DICIEMBRE 2026",
-    "channel": "Canal Congreso Colombia ",
-    "published": "Transmitido hace 6 días",
-    "views_text": "13,214 vistas",
-    "views": 13214
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=s1Ig__S4w-o",
-    "title": "PLENARIA DE LA CÁMARA DE REPRESENTANTES  - 9 de Diciembre de  2026",
-    "channel": "Canal Congreso Colombia ",
-    "published": "Transmitido hace 6 días",
-    "views_text": "6,006 vistas",
-    "views": 6006
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=rEqQTf_UzJk",
-    "title": "SESIÓN DEL CONGRESO PLENO  - Diciembre 15 de 2026",
-    "channel": "Canal Congreso Colombia ",
-    "published": "Transmitido hace 22 h",
-    "views_text": "4,802 vistas",
-    "views": 4802
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=9HAGIOj5Yv4",
-    "title": "Tensión en el Congreso: congresistas tendrán horas para leer 1.600 páginas | Daniel Coronell",
-    "channel": "Daniel Coronell",
+    "url": "https://www.youtube.com/watch?v=wIt7kavs9uY",
+    "title": "Rueda de prensa Jagoba Arrasate prepartido Rayo Majadahonda - Osasuna | Club Atlético Osasuna",
+    "channel": "Club Atlético Osasuna",
     "published": "hace 1 día",
-    "views_text": "14,526 vistas",
-    "views": 14526
+    "views_text": "1,999 vistas",
+    "views": 1999
    },
    {
-    "url": "https://www.youtube.com/watch?v=AHWqO8lIliE",
-    "title": "Fuego amigo en el Congreso: Centro Democrático no firmó la ponencia de la Ley de Rescate Fiscal",
-    "channel": "Daniel Coronell",
-    "published": "hace 18 h",
-    "views_text": "26,744 vistas",
-    "views": 26744
+    "url": "https://www.youtube.com/watch?v=V1hmeirGhHA",
+    "title": "🔴 EN DIRECTO |  Rayo Majadahonda - Osasuna de #CopadelRey",
+    "channel": "Onda Cero Navarra",
+    "published": null,
+    "views_text": "",
+    "views": null
    },
    {
-    "url": "https://www.youtube.com/watch?v=artP97Zcko4",
-    "title": "Congreso exige cambios a la ley de rescate fiscal de Abelardo de la Espriella | Canal 1 Noticias",
-    "channel": "Canal 1",
-    "published": "hace 2 días",
-    "views_text": "9,451 vistas",
-    "views": 9451
+    "url": "https://www.youtube.com/watch?v=ROyRPiBNWUI",
+    "title": "ใครเหนือกว่า CF Rayo Majadahonda vs Osasuna | สรุปคู่เด่นวันนี้ 16 ธ.ค. 2569",
+    "channel": "ศูนย์ทีเด็ด 0tded",
+    "published": "hace 16 h",
+    "views_text": "39 vistas",
+    "views": 39
    },
    {
-    "url": "https://www.youtube.com/watch?v=fPH9zq86A9E",
-    "title": "¡EL PACTO HISTÓRICO DEJÓ SOLO AL CANCILLER! NO FUERON A TRABAJAR",
-    "channel": "GERMAN RODRÍGUEZ",
-    "published": "hace 1 día",
-    "views_text": "16,513 vistas",
-    "views": 16513
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=E1wsGB5E1DM",
-    "title": "COMISIONES CUARTAS CONJUNTAS -  Diciembre 9 de 2026",
-    "channel": "Canal Congreso Colombia ",
-    "published": "Transmitido hace 6 días",
-    "views_text": "3,148 vistas",
-    "views": 3148
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=tNojRNuYsC0",
-    "title": "Ruptura de relaciones con Cuba y Nicaragua y el nuevo Congreso de EE. UU | Daniel Coronell",
-    "channel": "Daniel Coronell",
+    "url": "https://www.youtube.com/watch?v=4LuFsiy_76Y",
+    "title": "3 PRONÓSTICOS DE FUTBOL QUIRÚRGICOS 16/12/2026 Liverpool, Osasuna y Deportivo🔥",
+    "channel": "Ozzy Sport",
     "published": "hace 19 h",
-    "views_text": "9,906 vistas",
-    "views": 9906
+    "views_text": "3,125 vistas",
+    "views": 3125
    },
    {
-    "url": "https://www.youtube.com/watch?v=E4u-2iI01lg",
-    "title": "Centro Democrático recibe orden de votar a favor de la reforma tributaria | Julio Sánchez Cristo",
-    "channel": "Julio Sánchez Cristo",
-    "published": "hace 1 día",
-    "views_text": "5,981 vistas",
-    "views": 5981
+    "url": "https://www.youtube.com/watch?v=EobfyxkI_r0",
+    "title": "Quinielator Extra J30 | Análisis y pronósticos de La Quiniela",
+    "channel": "Quinielator",
+    "published": "hace 2 días",
+    "views_text": "294 vistas",
+    "views": 294
    },
    {
-    "url": "https://www.youtube.com/watch?v=_2orBDdACqs",
-    "title": "Gobierno De La Espriella cita al Congreso a sesiones extraordinarias",
-    "channel": "RED MÁS Noticias",
+    "url": "https://www.youtube.com/watch?v=4WqddIkSoH0",
+    "title": "🔴 Rayo Majadahonda vs Osasuna LIVE | Copa del Rey 2026/27 | Live Match eFootball PES 2021",
+    "channel": "KickTube Live",
     "published": "hace 3 h",
-    "views_text": "3,197 vistas",
-    "views": 3197
+    "views_text": "31 vistas",
+    "views": 31
    },
    {
-    "url": "https://www.youtube.com/watch?v=EdejL3NBUAM",
-    "title": "¡Enrique Gómez lanza fuertes acusaciones contra el Pacto Histórico tras el ataque en Pasto!",
-    "channel": "Canta Vallenato",
-    "published": "hace 5 días",
-    "views_text": "137,185 vistas",
-    "views": 137185
+    "url": "https://www.youtube.com/watch?v=3ciEFch0EuE",
+    "title": "16/12💸VIP Y YOUTUBE LLUVIAS DE ACIERTOS💼 LUNES BRUTAL 🏀🏒🏈 COPAS DE FÚTBOL ⚽ A COBRAR CON EL VENENO",
+    "channel": "EL VENENO SPORTS",
+    "published": "hace 1 día",
+    "views_text": "14,024 vistas",
+    "views": 14024
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=BlYjT3bA6s4",
+    "title": "Carrusel Deportivo Navarra: CF Rayo Majadahonda - Osasuna (16-12-2026)",
+    "channel": "CADENA SER NAVARRA",
+    "published": null,
+    "views_text": "",
+    "views": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VtqcrNwcV9s",
+    "title": "LA QUINIELA PRONÓSTICOS | Jornada 30 | Predicción de MISCASAS",
+    "channel": "MisCasasdeApuestas",
+    "published": "hace 2 días",
+    "views_text": "1,252 vistas",
+    "views": 1252
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0UEohYT4q4c",
+    "title": "FOOTBALL PREDICTION TODAY 16-12-2026 | Wednesday's Best Picks Liverpool vs Bournemouth",
+    "channel": "Double Daddy Tips",
+    "published": "hace 23 h",
+    "views_text": "104 vistas",
+    "views": 104
    }
   ],
-  "singularidad tecnológica": [
+  "sant andreu - valencia c. f.": [
    {
-    "url": "https://www.youtube.com/watch?v=ACWbm6323m8",
-    "title": "ÚLTIMA HORA | Punto de no retorno en la IA: Anthropic declara que ya ha superado a los humanos",
-    "channel": "Negocios TV",
-    "published": "hace 4 h",
-    "views_text": "16,331 vistas",
-    "views": 16331
+    "url": "https://www.youtube.com/watch?v=12Y_8oVM1R8",
+    "title": "PARTIDO UE SANT ANDREU - VALENCIA CF | DIECISEISAVOS DE FINAL DE LA COPA DEL REY MAPFRE 2026/2027",
+    "channel": "Valencia CF",
+    "published": null,
+    "views_text": "",
+    "views": null
    },
    {
-    "url": "https://www.youtube.com/watch?v=mH3PrEkKGys",
-    "title": "La Singularidad YA ESTÁ AQUÍ, TODO Cambia AHORA!",
-    "channel": "IA Innova",
-    "published": "hace 5 días",
-    "views_text": "5,754 vistas",
-    "views": 5754
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=eBmcHCs7Caw",
-    "title": "¿Estamos perdiendo el CONTROL de la Inteligencia Artificial?",
-    "channel": "ZDI y ZDI GEOPOLITICS",
-    "published": "hace 2 días",
-    "views_text": "20,387 vistas",
-    "views": 20387
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=-xArqar_vLQ",
-    "title": "La Singularidad Tecnológica Como Nadie Te Lo Explicó",
-    "channel": "Mayito",
-    "published": "hace 7 días",
-    "views_text": "431 vistas",
-    "views": 431
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=s-AodZrwZJg",
-    "title": "Elon Musk Dice Que Ya Estamos En La Singularidad De La IA",
-    "channel": "Drama Global y 2 más",
-    "published": "hace 5 días",
-    "views_text": "46,254 vistas",
-    "views": 46254
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=nZ_Ki9TByuk",
-    "title": "Singularidad tecnológica ",
-    "channel": "Dimm Academy",
-    "published": "hace 5 días",
-    "views_text": "8 vistas",
-    "views": 8
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=pZ-ceq9pZf8",
-    "title": "Por qué deberíamos ser optimistas con la inteligencia artificial | Tomás Trapé",
-    "channel": "Infobae y Cabaret Voltaire",
-    "published": "hace 4 días",
-    "views_text": "20,482 vistas",
-    "views": 20482
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=ikfLiZmi58s",
-    "title": "La Singularidad Ya Está Aquí Y Todo Va A Cambiar",
-    "channel": "Radar Robot y 3 más",
-    "published": "hace 6 días",
-    "views_text": "536 vistas",
-    "views": 536
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=DbIvTWV9-is",
-    "title": "2027: ¿EL AÑO EN QUE LA IA TOMARÁ EL CONTROL? | MR. X",
-    "channel": "Creativa Team",
-    "published": "hace 6 días",
-    "views_text": "4,122 vistas",
-    "views": 4122
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=vDNM9Mv_I-4",
-    "title": "ELON MUSK \"la SI dará órdenes de magnitud más inteligente que cualuier humano\" | EL PAÍS",
-    "channel": "EL PAÍS",
-    "published": "hace 7 días",
-    "views_text": "15,148 vistas",
-    "views": 15148
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=56gdZEam_BM",
-    "title": "¿La singularidad tecnológica ya comenzó?",
-    "channel": "Ovejas Eléctricas",
+    "url": "https://www.youtube.com/watch?v=5rmA37jBKeA",
+    "title": "DOS FICHAJES DE AGUIRRE LO CAMBIAN TODO EN EL VALENCIA CF ",
+    "channel": "GOTHAM VCF",
     "published": "hace 12 h",
-    "views_text": "1 vista",
-    "views": 1
+    "views_text": "7,362 vistas",
+    "views": 7362
    },
    {
-    "url": "https://www.youtube.com/watch?v=ZuppEH6eql0",
-    "title": "Ben Goertzel: We're in the Late Pre-Singularity",
-    "channel": "Singularity Weblog",
-    "published": "hace 3 días",
-    "views_text": "17,539 vistas",
-    "views": 17539
+    "url": "https://www.youtube.com/watch?v=FT9eoD7sgII",
+    "title": "JAVIER AGUIRRE, rueda de prensa COMPLETA previa al SANT ANDREU – VALENCIA | COPA DEL REY",
+    "channel": "Diario AS",
+    "published": "hace 1 día",
+    "views_text": "25,882 vistas",
+    "views": 25882
    },
    {
-    "url": "https://www.youtube.com/watch?v=ZIwvpS1-qUM",
-    "title": "La singularidad de la IA empezó en matemáticas: todos los retos legendarios que resolvió este mes",
-    "channel": "AI Revolution en Español",
+    "url": "https://www.youtube.com/watch?v=FqDUAUole-A",
+    "title": "JAVIER AGUIRRE, rueda de prensa COMPLETA previa al SANT ANDREU - VALENCIA | COPA DEL REY",
+    "channel": "Diario AS",
+    "published": "hace 1 día",
+    "views_text": "4,246 vistas",
+    "views": 4246
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8TuoHkJ2kvI",
+    "title": "RUEDA DE PRENSA DE JAVIER AGUIRRE PREVIA AL UE SANT ANDREU - VALENCIA CF EN L'INFORMATIU DEL VCF",
+    "channel": "Valencia CF",
+    "published": "Transmitido hace 1 día",
+    "views_text": "7,268 vistas",
+    "views": 7268
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3V6QfQBFecg",
+    "title": "Previa Sant Andreu Valencia",
+    "channel": "La Parabolica de Mestalla",
+    "published": "hace 11 h",
+    "views_text": "27 vistas",
+    "views": 27
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Pvvb1O19LMI",
+    "title": "MI PREDICCIÓN DEL ST ANDREU VS VALENCIA",
+    "channel": "TipsCarlitos",
+    "published": "hace 4 días",
+    "views_text": "82 vistas",
+    "views": 82
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FqejPna9iqI",
+    "title": "Conferència de premsa de Javi Rey - 16ens de final de la Copa del Rei: UE Sant Andreu - Valencia CF",
+    "channel": "UE Sant Andreu",
+    "published": "hace 1 día",
+    "views_text": "369 vistas",
+    "views": 369
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=1ihXS86K_Ak",
+    "title": "Javier Aguirre deja fuera a Gayà y Guido | Rueda de prensa previa al Sant Andreu - Valencia CF",
+    "channel": "RadarChe | Valencia CF",
+    "published": "hace 1 día",
+    "views_text": "2,660 vistas",
+    "views": 2660
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fR6kbyBHCA0",
+    "title": "ENTREVISTA a Lucas VIÑA: \"En el Narcís Sala les cuesta a todos y al VALENCIA se le va a complicar\"",
+    "channel": "Mundo Deportivo",
+    "published": "hace 10 h",
+    "views_text": "324 vistas",
+    "views": 324
+   }
+  ],
+  "psv - vitesse": [
+   {
+    "url": "https://www.youtube.com/watch?v=1kObHQmGUMY",
+    "title": "🇳🇱 PSV - Vitesse: LIVE score and stats of Dutch KNVB Cup",
+    "channel": "tab BRasileirão",
+    "published": null,
+    "views_text": "",
+    "views": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=u7pdIW6zgu0",
+    "title": "PSV Vs Vitesse | 1/16-Finals | 2026-27 KNVB Cup | Live Score Update",
+    "channel": "Sports Updates By Anupam",
+    "published": null,
+    "views_text": "",
+    "views": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=me6LE5E0v-Y",
+    "title": "PSV 0-0 Vitesse Live | 2e ronde KNVB Beker | Watch Along @KickoffMichael",
+    "channel": "MichaelTV10🔴⚪️",
+    "published": null,
+    "views_text": "",
+    "views": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FmK0LDOfh74",
+    "title": "✅ LIVE | PSV VS VITESSE LIVE SCORE | KNVB BEKER LIVE SCOREBOARD",
+    "channel": "ScoreBuzz Extra",
+    "published": null,
+    "views_text": "",
+    "views": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CTwY8mX39pQ",
+    "title": "PSV-Vitesse: el reencuentro especial de Peter Bosz",
+    "channel": "NewsDrop ES",
+    "published": "hace 6 min",
+    "views_text": "Sin vistas",
+    "views": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Hwcj9WTv5Hw",
+    "title": "Ruben Van Bommel 2026 • Incredible Goals, Dribbling & Speed • PSV ᴴᴰ",
+    "channel": "Mega Football",
     "published": "hace 6 días",
-    "views_text": "9,314 vistas",
-    "views": 9314
+    "views_text": "1,124 vistas",
+    "views": 1124
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=lilIGobTBOA",
+    "title": "Schikora kijkt uit naar PSV: \"Wij zullen vechten, wij hebben niets te verliezen\"",
+    "channel": "KKD Interviews",
+    "published": "hace 4 días",
+    "views_text": "2,105 vistas",
+    "views": 2105
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NwV5KbTRNYc",
+    "title": "NAFOUFAL BANNIS WEET HET NET WEER TE VINDEN ⚽️ | Samenvatting Vitesse - Helmond Sport",
+    "channel": "ESPN NL",
+    "published": "hace 4 días",
+    "views_text": "19,365 vistas",
+    "views": 19365
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=h87ps16KYKc",
+    "title": "Soccer Predictions Today UPDATE: 3 Picks Changed, PSV Safest | Dec 16",
+    "channel": "Field Daily Picks",
+    "published": "hace 5 h",
+    "views_text": "2 vistas",
+    "views": 2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=H7TZyEdG3Tg",
+    "title": "BOSZ OPENHARTIG over VAN BRONCKHORST-VERTREK: 'DAT deed ik DESTIJDS bij FEYENOORD'🙁",
+    "channel": "VoetbalPrimeur",
+    "published": "hace 1 día",
+    "views_text": "27,900 vistas",
+    "views": 27900
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0La92Rnm_3o",
+    "title": "PSG, Atlético Madrid, Liverpool & More Today 16 DEC 2026 Football Predictions ",
+    "channel": "Etap Sports Xtra",
+    "published": "hace 11 h",
+    "views_text": "2,380 vistas",
+    "views": 2380
    }
   ],
-  "loteria cruz roja 15 de diciembre": [
+  "napoli - fiorentina": [
    {
-    "url": "https://www.youtube.com/watch?v=IRliZ7gy100",
-    "title": "Resultado LOTERIA DE LA CRUZ ROJA Martes 15 de Diciembre 2026",
-    "channel": "El Gato de la Suerte",
-    "published": "Transmitido hace 10 h",
-    "views_text": "22,743 vistas",
-    "views": 22743
+    "url": "https://www.youtube.com/watch?v=lFAnZ4h_gBM",
+    "title": "🔴 NAPOLI - FIORENTINA | LIVE REACTION NAPOLETANI COPPA ITALIA",
+    "channel": "ShaleBoom",
+    "published": null,
+    "views_text": "",
+    "views": null
    },
    {
-    "url": "https://www.youtube.com/watch?v=GHEmGdFIpRA",
-    "title": "Resultados Lotería de la CRUZ ROJA del Martes 15 de Diciembre 2026  PREMIO MAYOR 😱💰💸",
-    "channel": "RESULTADOS DE LOTERIAS COLOMBIANAS",
-    "published": "hace 8 h",
-    "views_text": "6,023 vistas",
-    "views": 6023
+    "url": "https://www.youtube.com/watch?v=KjjCjXyFbHE",
+    "title": "Napoli 👕 vs. Fiorentina ⚜️ | Coppa Italia | Gratis y EN VIVO | 8vos de Final",
+    "channel": "Telemundo Deportes",
+    "published": null,
+    "views_text": "",
+    "views": null
    },
    {
-    "url": "https://www.youtube.com/watch?v=wrRIScfZ_1s",
-    "title": "Resultado de la LOTERÍA DE LA CRUZ ROJA del Martes 15 de DICIEMBRE del 2026 ✅✅",
-    "channel": "EL RESULTADO - Resultado de las loterías y sorteos",
-    "published": "hace 4 h",
-    "views_text": "1,021 vistas",
-    "views": 1021
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=QHwZTM6UuWA",
-    "title": "LOTERIA DE LA CRUZ ROJA Martes 15 de Diciembre 2026 Premios Secos",
-    "channel": "LOS SECOS DEL GATO",
-    "published": "hace 4 h",
-    "views_text": "1,154 vistas",
-    "views": 1154
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=glU1AqZpmA0",
-    "title": "Lotería de la Cruz Roja | Sorteo 3184 del 15 de diciembre de 2026",
-    "channel": "Lotería de la Cruz Roja Colombiana",
-    "published": "hace 10 h",
-    "views_text": "391 vistas",
-    "views": 391
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=IR-LnIJPGSM",
-    "title": "✅ RESULTADOS HOY: Cruz Roja, Huila y Super Astro Luna - martes 15 de diciembre 2026",
-    "channel": "JC Numerología Pronósticos loterías y Chances ",
-    "published": "hace 9 h",
-    "views_text": "1,629 vistas",
-    "views": 1629
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=qxZlH_fXJHU",
-    "title": "RESULTADO LOTERÍA DE LA CRUZ ROJA COLOMBIANA MARTES 15 de diciembre de 2026 | EN VIVO",
-    "channel": "Resultados de loterías y Chances en Colombia",
-    "published": "Transmitido hace 10 h",
-    "views_text": "3,622 vistas",
-    "views": 3622
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=QPMDQDFqYx0",
-    "title": "PREMIO MAYOR LOTERÍA DE LA CRUZ ROJA COLOMBIANA MARTES 15 de diciembre de 2026 | EN VIVO",
-    "channel": "Resultados de loterías y Chances en Colombia",
-    "published": "hace 10 h",
-    "views_text": "911 vistas",
-    "views": 911
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=R8GZDwWf0gM",
-    "title": "RESULTADO LOTERIAS MARTES 15 DE DICIEMBRE 2026",
-    "channel": "SUERTE CHANEL",
-    "published": "hace 10 h",
-    "views_text": "14,213 vistas",
-    "views": 14213
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=453z4TUNwHA",
-    "title": "Resultado LOTERIA DEL HUILA Martes 15 de Diciembre 2026",
-    "channel": "El Gato de la Suerte",
-    "published": "Transmitido hace 10 h",
-    "views_text": "11,066 vistas",
-    "views": 11066
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=4QkDVUahoEI",
-    "title": "🔮 Lotería Cruz Roja y Huila: Análisis y Probabilidades - Martes 15 Diciembre 2026",
-    "channel": "JC Numerología Pronósticos loterías y Chances ",
+    "url": "https://www.youtube.com/watch?v=NPPM7lKeGGc",
+    "title": "Paolo Del Genio, Napoli-Fiorentina da giocare come una finale! | NEL MERITO",
+    "channel": "Napolità",
     "published": "hace 1 día",
-    "views_text": "6,982 vistas",
-    "views": 6982
+    "views_text": "10,550 vistas",
+    "views": 10550
    },
    {
-    "url": "https://www.youtube.com/watch?v=mUaoRl2CGP4",
-    "title": "Resultado LOTERIA DE LA CRUZ ROJA Jueves 10 de Diciembre 2026",
-    "channel": "El Gato de la Suerte",
-    "published": "Transmitido hace 5 días",
-    "views_text": "18,432 vistas",
-    "views": 18432
+    "url": "https://www.youtube.com/watch?v=rx5N7A9nFJo",
+    "title": "🔴 Napoli-Fiorentina in diretta oggi | Coppa Italia 2026 | Partita in diretta oggi – eFootball PES 21",
+    "channel": "PRS SOUL",
+    "published": "hace 1 h",
+    "views_text": "205 vistas",
+    "views": 205
    },
    {
-    "url": "https://www.youtube.com/watch?v=9rqPiBPLUZI",
-    "title": "CHONTICO DIA Resultados del MARTES 15 de DICIEMBRE de 2026",
-    "channel": "Chontico de Hoy - Dorado",
-    "published": "hace 20 h",
-    "views_text": "4,659 vistas",
-    "views": 4659
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=35RjeBtftNc",
-    "title": "LOTERIA DE LA CRUZ ROJA Jueves 10 de Diciembre 2026 Premios Secos",
-    "channel": "LOS SECOS DEL GATO",
-    "published": "hace 5 días",
-    "views_text": "4,185 vistas",
-    "views": 4185
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=2G5G12LtK1k",
-    "title": "✅ Resultado de la LOTERÍA DE CUNDINAMARCA del Lunes 14 de Diciembre del 2026 💫 (Último Sorteo de ) 💰",
-    "channel": "EL RESULTADO - Resultado de las loterías y sorteos",
+    "url": "https://www.youtube.com/watch?v=bE4L8QGebFA",
+    "title": "LIVE REACTION NAPOLI-FIORENTINA COPPA ITALIA",
+    "channel": "Passione Fiorentina",
     "published": "hace 1 día",
-    "views_text": "17,084 vistas",
-    "views": 17084
+    "views_text": "493 vistas",
+    "views": 493
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rT7B0HI32BA",
+    "title": "Napoli vs Fiorentina - Relato en vivo - Coppa Italia Octavos de final",
+    "channel": "Olfato de GOL 2.0",
+    "published": null,
+    "views_text": "",
+    "views": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=H0sNytASRVE",
+    "title": "🏆 La FIORENTINA arriva a NAPOLI: guardate chi gli fa vista 👀",
+    "channel": "CalcioNapoli24",
+    "published": "hace 1 día",
+    "views_text": "19,351 vistas",
+    "views": 19351
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=X46erAQ-1mo",
+    "title": "Liverpool v Bournemouth | Napoli v Fiorentina Watchalong LIVE | TFHD",
+    "channel": "Talk Football HD",
+    "published": null,
+    "views_text": "",
+    "views": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=py79Bc0N8SE",
+    "title": "🏆🇮🇹 Pre NAPOLI - FIORENTINA: NON HAI PIÙ TEMPO",
+    "channel": "P3LO 96",
+    "published": "hace 1 día",
+    "views_text": "8,479 vistas",
+    "views": 8479
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zz7PpNu7QyU",
+    "title": "Napoli-Fiorentina, all in Coppa Italia! ADL promette quattro rinforzi ad Allegri! 🔴CN24 LIVE",
+    "channel": "CalcioNapoli24",
+    "published": "Transmitido hace 7 h",
+    "views_text": "5,404 vistas",
+    "views": 5404
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=24sjzCdKfHk",
+    "title": "É IL GIORNO DI NAPOLI-FIORENTINA",
+    "channel": "Passione Fiorentina",
+    "published": "Transmitido hace 5 h",
+    "views_text": "2,502 vistas",
+    "views": 2502
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=RNfUtHacDLg",
+    "title": "NAPOLI VS FIORENTINA FULL PENALTY SHOOTOUT | NAP VS FIO HIGHLIGHTS",
+    "channel": "D-plays",
+    "published": "hace 3 h",
+    "views_text": "70 vistas",
+    "views": 70
    }
   ],
-  "villancicos de navidad": [
+  "cubanos": [
    {
-    "url": "https://www.youtube.com/watch?v=JhfrZByjU78",
-    "title": "Los Mejores Villancicos para Navidad, Canciones Navideñas - Mundo Canticuentos",
-    "channel": "Mundo Canticuentos",
-    "published": "hace 1 día",
-    "views_text": "178,077 vistas",
-    "views": 178077
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=4EnLO2SCAgA",
-    "title": "Los Villancicos Tradicionales Más Populares 🎶 Canciones Navideñas que No Pueden Faltar 🎄✨",
-    "channel": "Soothing Dreams",
-    "published": "Transmitido hace 14 h",
-    "views_text": "5,067 vistas",
-    "views": 5067
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=1hjikGVRIiI",
-    "title": "LOS ÉXITOS de DICIEMBRE en COLOMBIA | CLÁSICOS de NAVIDAD",
-    "channel": "Zone07",
-    "published": "hace 8 días",
-    "views_text": "629,761 vistas",
-    "views": 629761
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=BMufKZhy060",
-    "title": "📀 ÉXITOS DE DICIEMBRE 🎄MIX NAVIDEÑO 🎶 Pastor López, Rodolfo Aicardi, Armando Hernández",
-    "channel": "Éxitos de Diciembre",
-    "published": "hace 2 m",
-    "views_text": "2,420,955 vistas",
-    "views": 2420955
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=BGnOA_Pe0M8",
-    "title": "Canciones Navideñas Populares",
-    "channel": "Rinconcito Navideño",
-    "published": "hace 1 a",
-    "views_text": "1,522,443 vistas",
-    "views": 1522443
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=DHfmlrRu86k",
-    "title": "LOS NIÑOS CANTORES DE NAVIDAD - 20 Villancicos Tradicionales Vol.1 (1999)",
-    "channel": "Simplementeuriel",
-    "published": "hace 5 a",
-    "views_text": "1,582,468 vistas",
-    "views": 1582468
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=f9i2G_HJMHw",
-    "title": "los mejores villancicos navideños (SIN ANUNCIOS)suscribete",
-    "channel": "my cossmusic",
-    "published": "hace 6 a",
-    "views_text": "3,713,435 vistas",
-    "views": 3713435
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=zDN6MwnEXW4",
-    "title": "Música Navideña 2026 🎄 Los Mejores Villancicos y Canciones de Navidad 🎅 Música de Navidad",
-    "channel": "Timeless Hits y 3 más",
-    "published": "hace 1 día",
-    "views_text": "66,621 vistas",
-    "views": 66621
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=Ru4T3cRuS2E",
-    "title": "MÚSICA CRISTIANA NAVIDEÑA🎄TOP 20 DE CANCIONES CRISTIANAS PARA NAVIDAD 2027",
-    "channel": "Musica Cristiana",
+    "url": "https://www.youtube.com/watch?v=YpHjS0yGSFA",
+    "title": "Obispos de Cuba piden un CAMBIO y Trump asegura que ya tiene una  \"Delcy\" cubana",
+    "channel": "Mario J. Pentón",
     "published": "hace 2 días",
-    "views_text": "37,951 vistas",
-    "views": 37951
+    "views_text": "254,760 vistas",
+    "views": 254760
    },
    {
-    "url": "https://www.youtube.com/watch?v=j790pJu_2lE",
-    "title": "🔥 Mix Navideño 2026 🎄 Pastor López Mix 📀 Traicionera, El Ausente, Tabaco & Ron | ÉXITOS DECEMBRINOS",
-    "channel": "Éxitos de Diciembre",
-    "published": "hace 2 m",
-    "views_text": "1,322,486 vistas",
-    "views": 1322486
+    "url": "https://www.youtube.com/watch?v=7xW5Tav9Yco",
+    "title": "La Administración Trump ofrece exilio en Turquía a líderes cubanos | Noticias Telemundo",
+    "channel": "Noticias Telemundo",
+    "published": "hace 4 días",
+    "views_text": "37,978 vistas",
+    "views": 37978
    },
    {
-    "url": "https://www.youtube.com/watch?v=4qxq8HvkbAU",
-    "title": "NAVIDAD 2027🎄ALABANZAS CRISTIANAS NAVIDEÑAS QUE DAN PAZ Y TRANQUILIDAD",
-    "channel": "Musica Cristiana",
-    "published": "hace 7 días",
-    "views_text": "55,696 vistas",
-    "views": 55696
+    "url": "https://www.youtube.com/watch?v=ELYMAlk2m7c",
+    "title": "Cuba: ¿Quiénes se irían y quién asumiría el poder?",
+    "channel": "Telemundo 51 Miami",
+    "published": "hace 3 h",
+    "views_text": "6,998 vistas",
+    "views": 6998
    },
    {
-    "url": "https://www.youtube.com/watch?v=Uxn4lXYZ51o",
-    "title": "Las 50 Mejores Villancicos Navideños 🎄 Música Navideña Clásica 🎅🏻 Feliz Navidad 2027",
-    "channel": "Soothing Dreams",
-    "published": "Transmitido hace 14 h",
-    "views_text": "29,963 vistas",
-    "views": 29963
+    "url": "https://www.youtube.com/watch?v=E0xjXtHOHyE",
+    "title": "Exilio en Turquía: la presunta propuesta de Washington a los dirigentes cubanos",
+    "channel": "CNN en Español",
+    "published": "hace 3 días",
+    "views_text": "64,895 vistas",
+    "views": 64895
    },
    {
-    "url": "https://www.youtube.com/watch?v=caUk2vhTLsc",
-    "title": "El truco oculto en la canción de Navidad de MARIAH CAREY #análisismusical #MariahCarey #navidad",
-    "channel": "Jordi Longán | Compositor",
-    "published": "hace 20 h",
-    "views_text": "27,586 vistas",
-    "views": 27586
+    "url": "https://www.youtube.com/watch?v=3Yp0s6KGVnk",
+    "title": "«EL EXILIO NO ES UNA OPCIÓN»: El enviado de Cuba ante la ONU niega la oferta de exilio de EE. UU.",
+    "channel": "MS NOW",
+    "published": "hace 2 días",
+    "views_text": "90,580 vistas",
+    "views": 90580
    },
    {
-    "url": "https://www.youtube.com/watch?v=VOBrqeK4Hs0",
-    "title": "Villancicos para Encender la Navidad | Campana Sobre Campana y Feliz Navidad",
-    "channel": "Nuevo Corrido",
-    "published": "hace 5 días",
-    "views_text": "206,431 vistas",
-    "views": 206431
+    "url": "https://www.youtube.com/watch?v=urnjpNNeYVQ",
+    "title": "Trump acelera la presión sobre Cuba: ¿obedecerá el ejército a Díaz-Canel?",
+    "channel": "Mario J. Pentón",
+    "published": "hace 1 día",
+    "views_text": "137,514 vistas",
+    "views": 137514
    },
    {
-    "url": "https://www.youtube.com/watch?v=awg1stBuOYU",
-    "title": "Top 50 Canciones de Navidad de Todos los Tiempos 🎅🎄 Los Mejores Villancicos y Música Navideña 2027",
-    "channel": "Beyond Havana",
-    "published": "hace 7 días",
-    "views_text": "1,168 vistas",
-    "views": 1168
+    "url": "https://www.youtube.com/watch?v=rjJOI_YhONs",
+    "title": "TRAS LA HUELLA : CAPITULO PASAJE | NUEVA TEMPORADA | POLICIACO CUBANO 🚨",
+    "channel": "Familia Cubana TV y Tras La Huella",
+    "published": "hace 2 días",
+    "views_text": "415,449 vistas",
+    "views": 415449
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0WJTMRP_BjY",
+    "title": "Líderes del régimen cubano buscan garantías para una salida segura de la isla | Noticias Telemundo",
+    "channel": "Noticias Telemundo",
+    "published": "hace 4 días",
+    "views_text": "113,186 vistas",
+    "views": 113186
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MfrFYAI1mcA",
+    "title": "¿Exilio para la cúpula cubana? Revelan presiones de Washington",
+    "channel": "Telemundo 51 Miami",
+    "published": "hace 4 días",
+    "views_text": "67,308 vistas",
+    "views": 67308
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gV_e4DriRc0",
+    "title": "¿Estados Unidos va a intervenir en Cuba? El plan de Trump y la respuesta de Díaz-Canel",
+    "channel": "CM | Historia y Decisiones",
+    "published": "hace 3 días",
+    "views_text": "97,035 vistas",
+    "views": 97035
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=PG1IeKp9CtY",
+    "title": "Trump marca su línea roja ante el régimen cubano ¿Cuba libre antes de enero?",
+    "channel": "Mario J. Pentón y 2 más",
+    "published": "hace 1 día",
+    "views_text": "166,959 vistas",
+    "views": 166959
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wdEiNTXj3E4",
+    "title": "¡ALTOS MANDOS DE CUBA PIDEN SALVOCONDUCTOS A TRUMP! CUBA ARREMETE CONTRA NYT POR INFORMACION",
+    "channel": "America Noticias USA",
+    "published": "hace 4 días",
+    "views_text": "139,425 vistas",
+    "views": 139425
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=BXMbkq6tjhs",
+    "title": "Cuba frente a Washington: el peligro de una agresión militar",
+    "channel": "Almaplustv",
+    "published": "hace 4 días",
+    "views_text": "30,973 vistas",
+    "views": 30973
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=G0AIzP4BMFw",
+    "title": "Gobierno Trump propone exilio en Turquía a cúpula cubana o enfrentar operación militar",
+    "channel": "UNIVISION MIAMI",
+    "published": "hace 3 días",
+    "views_text": "70,152 vistas",
+    "views": 70152
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qWLSb8OOANM",
+    "title": "🚨 ¡MIKE HAMMER HABLA SOBRE CUBA CON UNO DE LOS MILITARES MÁS PODEROSOS DE EEUU!",
+    "channel": "America Noticias USA",
+    "published": "hace 3 días",
+    "views_text": "45,898 vistas",
+    "views": 45898
    }
   ],
   "Cuba": [
    {
-    "url": "https://www.youtube.com/watch?v=2j9fd9tH5Vw",
-    "title": "Reportan la llegada de una delegación de Turquía a Cuba para negociar exilio de cabezas del régimen",
-    "channel": "NTN24",
-    "published": "hace 17 h",
-    "views_text": "156,946 vistas",
-    "views": 156946
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=c7q_HwVK4VQ",
-    "title": "🟣 EE. UU. tiene lista una operación militar en Cuba, según medios estadounidenses",
-    "channel": "DW Español",
-    "published": "hace 1 día",
-    "views_text": "180,576 vistas",
-    "views": 180576
-   },
-   {
     "url": "https://www.youtube.com/watch?v=sPV2fvnH0lk",
     "title": "Estado de emergencia, apagones y protestas ¿Cuba en una encrucijada? | DW Documental",
     "channel": "DW Documental",
-    "published": "hace 18 h",
-    "views_text": "258,474 vistas",
-    "views": 258474
+    "published": "hace 1 día",
+    "views_text": "282,599 vistas",
+    "views": 282599
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_ZL0kjFURoI",
+    "title": "¿CAMBIO DE RÉGIMEN EN CUBA? CANCILLER RUSO LAVROV REVELA LA RESPUESTA DE MARCO RUBIO",
+    "channel": "America Noticias USA",
+    "published": "hace 21 h",
+    "views_text": "85,728 vistas",
+    "views": 85728
    },
    {
     "url": "https://www.youtube.com/watch?v=NTWDkVEztiQ",
     "title": "ÚLTIMA HORA: Alerta en Cuba: el pentágono prepara el despliegue de cientos de soldados en Guantánamo",
     "channel": "Negocios TV",
-    "published": "hace 6 h",
-    "views_text": "14,949 vistas",
-    "views": 14949
+    "published": "hace 12 h",
+    "views_text": "27,638 vistas",
+    "views": 27638
    },
    {
     "url": "https://www.youtube.com/watch?v=klq8FRrHr7A",
     "title": "🚨 NOTICIAS  CUBA URGENTE TRUMP ENVIARÁ CIENTOS DE TROPAS A GUANTANAMO",
     "channel": "Estrategias Militares",
-    "published": "Transmitido hace 9 h",
-    "views_text": "122,520 vistas",
-    "views": 122520
+    "published": "Transmitido hace 15 h",
+    "views_text": "153,117 vistas",
+    "views": 153117
    },
    {
-    "url": "https://www.youtube.com/watch?v=z0EgNfc0IcQ",
-    "title": "Embajador cubano sale de Colombia tras ultimátum",
+    "url": "https://www.youtube.com/watch?v=ELYMAlk2m7c",
+    "title": "Cuba: ¿Quiénes se irían y quién asumiría el poder?",
     "channel": "Telemundo 51 Miami",
-    "published": "hace 12 h",
-    "views_text": "19,261 vistas",
-    "views": 19261
+    "published": "hace 3 h",
+    "views_text": "6,998 vistas",
+    "views": 6998
    },
    {
-    "url": "https://www.youtube.com/watch?v=xkDBcAqo5Ks",
-    "title": "🚨URGENTE: RUSIA LE ENTREGA A CUBA A MARCO RUBIO Y A TRUMP.. SU CANCILLER LO CONFIRMA",
-    "channel": "America Noticias USA",
-    "published": "hace 14 h",
-    "views_text": "100,019 vistas",
-    "views": 100019
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=k4OykA6kw-U",
-    "title": "Abelardo de la Espriella exige salida inmediata del embajador de Cuba en Colombia • FRANCE 24",
-    "channel": "FRANCE 24 Español",
-    "published": "hace 18 h",
-    "views_text": "14,156 vistas",
-    "views": 14156
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=hz6pEXndYcM",
-    "title": "Dos Realidades de CUBA. Probando helado estatal vs privado.",
-    "channel": "Luglez",
-    "published": "hace 1 día",
-    "views_text": "25,926 vistas",
-    "views": 25926
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=mFu7yOl6CNo",
-    "title": "Cuba reconoce una “ineficiencia interna” mientras Trump continúa presionando a la isla",
-    "channel": "CNN en Español",
-    "published": "hace 1 día",
-    "views_text": "41,172 vistas",
-    "views": 41172
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=pYiupV1X5hA",
-    "title": "La Presidenta Claudia Sheibaum pide energía para Cuba ￼",
-    "channel": "Citlalli Hernández Mora ",
-    "published": "hace 12 h",
-    "views_text": "12,083 vistas",
-    "views": 12083
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=E01IljsmvWY",
-    "title": "ENTRE AGUAS | CAP - 69  | La Novela Cubana",
-    "channel": "La Novela Cubana",
-    "published": "hace 1 día",
-    "views_text": "381,850 vistas",
-    "views": 381850
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=7uP-DkbCLEU",
-    "title": "Cuba vs Colombia | #FreestyleWorldCup - Fase de Grupos | Urban Roosters",
-    "channel": "Urban Roosters y 2 más",
-    "published": "hace 5 días",
-    "views_text": "196,875 vistas",
-    "views": 196875
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=N4rMl7U1ecg",
-    "title": "Nuevo presidente de Colombia rompe relaciones con Cuba",
-    "channel": "Canal Caribe",
-    "published": "hace 20 h",
-    "views_text": "4,213 vistas",
-    "views": 4213
+    "url": "https://www.youtube.com/watch?v=Xv8xKLPLQHY",
+    "title": "Pentagon movement heightens fears of possible U.S. operations with Cuba",
+    "channel": "CBS News",
+    "published": "hace 5 h",
+    "views_text": "5,978 vistas",
+    "views": 5978
    },
    {
     "url": "https://www.youtube.com/watch?v=vb4biI_pIow",
     "title": "ULTIMA: ALGO GRANDE PODRÍA ESTAR A PUNTO DE ANUNCIARSE EN CUBA Y AUMENTAN LAS EXPECTATIVAS",
     "channel": "ALAIN PAPARAZZI CUBANO",
-    "published": "Transmitido hace 20 h",
-    "views_text": "36,922 vistas",
-    "views": 36922
+    "published": "Transmitido hace 1 día",
+    "views_text": "38,650 vistas",
+    "views": 38650
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NwwXYCUjAnI",
+    "title": "State of emergency, blackouts, protests - Has Cuba hit a turning point? | DW Documentary",
+    "channel": "DW Documentary",
+    "published": "hace 1 día",
+    "views_text": "485,145 vistas",
+    "views": 485145
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=THVjOGyRCtI",
+    "title": "Entré al último barrio de guapos en Cuba 🇨🇺 ¿Como se acostumbraron a esto❓",
+    "channel": "Paquito Vlogs777",
+    "published": "hace 2 días",
+    "views_text": "173,732 vistas",
+    "views": 173732
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=PG1IeKp9CtY",
+    "title": "Trump marca su línea roja ante el régimen cubano ¿Cuba libre antes de enero?",
+    "channel": "Mario J. Pentón y 2 más",
+    "published": "hace 1 día",
+    "views_text": "166,959 vistas",
+    "views": 166959
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=clCGRIznpQs",
+    "title": "What Cuba’s Hunger Crisis Looks Like Under Trump’s Fuel Blockade",
+    "channel": "The New York Times",
+    "published": "hace 3 h",
+    "views_text": "3,799 vistas",
+    "views": 3799
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2j9fd9tH5Vw",
+    "title": "Reportan la llegada de una delegación de Turquía a Cuba para negociar exilio de cabezas del régimen",
+    "channel": "NTN24",
+    "published": "hace 22 h",
+    "views_text": "175,404 vistas",
+    "views": 175404
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=q9G1rODl0yo",
+    "title": "🚨 ¡TENSIONES CON CUBA! EEUU DESPLIEGA EL BUQUE HOSPITAL USNS COMFORT HACIA EL CARIBE",
+    "channel": "America Noticias USA",
+    "published": "hace 1 día",
+    "views_text": "41,810 vistas",
+    "views": 41810
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=xkDBcAqo5Ks",
+    "title": "🚨URGENTE: RUSIA LE ENTREGA A CUBA A MARCO RUBIO Y A TRUMP.. SU CANCILLER LO CONFIRMA",
+    "channel": "America Noticias USA",
+    "published": "hace 19 h",
+    "views_text": "122,944 vistas",
+    "views": 122944
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CwPjplk1Akg",
+    "title": "¡SE TIENEN QUE IR TODOS! Médicos cubanos revelan lo que ocurre en Venezuela",
+    "channel": "Mario J. Pentón",
+    "published": "hace 2 días",
+    "views_text": "206,353 vistas",
+    "views": 206353
    }
   ],
   "Movistar": [
    {
-    "url": "https://www.youtube.com/watch?v=GGB1NIuQ7Fs",
-    "title": "¿Qué Pasó con Tigo y Movistar Hoy Caída MASIVA de Internet y Señal en Colombia",
-    "channel": "Expediente Digital",
-    "published": "hace 12 h",
-    "views_text": "199 vistas",
-    "views": 199
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=DdNDxboQZ70",
-    "title": "Movistar presenta nuevas fallas: usuarios reportan problemas de conexión | Última Hora Caracol",
-    "channel": "Caracol Radio",
-    "published": "hace 17 h",
-    "views_text": "1,433 vistas",
-    "views": 1433
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=w4amzZm_UjA",
-    "title": "AYER FUE LUNES 🆚 CHOCOCHIFLES |  100% HINCHAS - MOVISTAR DEPORTES | T4 - EP30",
-    "channel": "100% Hinchas",
-    "published": "hace 1 día",
-    "views_text": "13,895 vistas",
-    "views": 13895
+    "url": "https://www.youtube.com/watch?v=b-G8ajD88n0",
+    "title": "Conoce a BrokenBlade, el nuevo toplaner de Movistar KOI",
+    "channel": "Movistar KOI League of Legends",
+    "published": "hace 4 h",
+    "views_text": "12,728 vistas",
+    "views": 12728
    },
    {
     "url": "https://www.youtube.com/watch?v=HQrQJtq6-o8",
     "title": "Un día con las chicas en el Training Camp",
     "channel": "Movistar Team",
-    "published": "hace 2 días",
-    "views_text": "74,680 vistas",
-    "views": 74680
+    "published": "hace 3 días",
+    "views_text": "77,409 vistas",
+    "views": 77409
    },
    {
-    "url": "https://www.youtube.com/watch?v=tLqV07y0NWU",
-    "title": "El regreso de Supersubmarina al Movistar Arena: el nuevo disco y 'El Despertar de los Bichos'",
-    "channel": "Movistar Arena España",
-    "published": "hace 5 días",
-    "views_text": "11,447 vistas",
-    "views": 11447
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=AYDCdI5Fn0s",
-    "title": "YA NOS HEMOS DIVERTIDO ACÁ 🆚 GALAXIA FC |  100% HINCHAS - MOVISTAR DEPORTES | T4 - EP31",
-    "channel": "100% Hinchas",
-    "published": "hace 13 h",
-    "views_text": "1,661 vistas",
-    "views": 1661
+    "url": "https://www.youtube.com/watch?v=mF9mH0nRu1s",
+    "title": "La Primera Semana de Brokenblade y Carzzy en Movistar KOI",
+    "channel": "Movistar KOI League of Legends",
+    "published": "hace 3 días",
+    "views_text": "88,945 vistas",
+    "views": 88945
    },
    {
     "url": "https://www.youtube.com/watch?v=NBU9Ivg7gnw",
     "title": "ALIANZA LIMA CAMPEÓN NACIONAL: ANÁLISIS DEL TÍTULO DE LA LIGA 1 2026 | DESPUÉS DE TODO",
     "channel": "Movistar Deportes Perú",
+    "published": "hace 2 días",
+    "views_text": "52,859 vistas",
+    "views": 52859
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jIch3ijS0ok",
+    "title": "ALIANZA LIMA HACE HISTORIA Y SE PROCLAMA CAMPEÓN NACIONAL | AL ÁNGULO 🥅⚽",
+    "channel": "Movistar Deportes Perú",
     "published": "hace 1 día",
-    "views_text": "52,151 vistas",
-    "views": 52151
+    "views_text": "24,272 vistas",
+    "views": 24272
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jchWAixFOHk",
+    "title": "SLAYER en el Movistar Arena: cánticos polémicos y una extraña despedida",
+    "channel": "Metalero Gamer",
+    "published": "hace 1 día",
+    "views_text": "23,442 vistas",
+    "views": 23442
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ylVIiYvINj4",
+    "title": "Ilustres Ignorantes: Los castigos con Eva Amaral y Juan Aguirre | Movistar Plus",
+    "channel": "Ilustres Ignorantes por Movistar Plus",
+    "published": "hace 7 días",
+    "views_text": "63,091 vistas",
+    "views": 63091
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NXQsX3jTJKQ",
+    "title": "Slayer en vivo en el Movistar Arena / 14.12.2026",
+    "channel": "Auri TV",
+    "published": "hace 1 día",
+    "views_text": "18,569 vistas",
+    "views": 18569
    },
    {
     "url": "https://www.youtube.com/watch?v=XVeall6Dzj4",
     "title": "ARSENAL 2-4 REAL MADRID | ASÍ SE NARRARON LOS GOLES EN MOVISTAR, SER, COPE Y ONDA CERO",
     "channel": "IkerEvans",
     "published": "hace 6 días",
-    "views_text": "24,072 vistas",
-    "views": 24072
+    "views_text": "24,227 vistas",
+    "views": 24227
    },
    {
-    "url": "https://www.youtube.com/watch?v=qdZjMayo4zs",
-    "title": "El Día Después (14/12/26): Creer para poder ver",
+    "url": "https://www.youtube.com/watch?v=vUMnzVYSTYg",
+    "title": "ENTREVISTA a IVÁN ROMEO: La victoria de Enric en La Vuelta, el Tour y renovación con Movistar",
+    "channel": "Eurosport España",
+    "published": "hace 2 días",
+    "views_text": "10,424 vistas",
+    "views": 10424
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=xmrD8YC4f0U",
+    "title": "El Día Después (07/12/26): \"¡𝐀́𝐫𝐛𝐢𝐭𝐫𝐨! ¿𝐃𝐨́𝐧𝐝𝐞 𝐞𝐬𝐭𝐚́ 𝐞𝐥 𝐛𝐚𝐥𝐨́𝐧?\"",
     "channel": "El Día Después por Movistar Plus",
-    "published": "hace 1 día",
-    "views_text": "28,126 vistas",
-    "views": 28126
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=I6JxO1CXIt0",
-    "title": "Los Chilenos Se NIEGAN a CAMBIAR de Celular y las Empresas Están en PÁNICO",
-    "channel": "La Economía Importa Chile",
     "published": "hace 7 días",
-    "views_text": "157,621 vistas",
-    "views": 157621
+    "views_text": "149,560 vistas",
+    "views": 149560
    },
    {
-    "url": "https://www.youtube.com/watch?v=Ud3aVVqOyWM",
-    "title": "Bersuit Vergarabat - Vuelos (En Vivo Movistar Arena)",
-    "channel": "BersuitTV",
-    "published": "hace 6 días",
-    "views_text": "30,335 vistas",
-    "views": 30335
+    "url": "https://www.youtube.com/watch?v=H9LDyeWkizs",
+    "title": "CUIDADO si Tienes Este Router de Movistar u O2",
+    "channel": "Antonio Cañavate | Telematico",
+    "published": "hace 5 días",
+    "views_text": "47,990 vistas",
+    "views": 47990
+   }
+  ],
+  "Doomsday": [
+   {
+    "url": "https://www.youtube.com/watch?v=fp1ByxaUBuY",
+    "title": "Doomsday REVIEW | Harry Potter and the Curse of BAD NEWS - Nerdrotic Nooner 643 w Chris Gore",
+    "channel": "Nerdrotic",
+    "published": null,
+    "views_text": "",
+    "views": null
    },
    {
-    "url": "https://www.youtube.com/watch?v=krGE44Aa9t8",
-    "title": "LAS REACCIONES A LA CONFERENCIA DE UNIVERSITARIO TRAS LA PRIMERA FINAL | AL ÁNGULO 🥅⚽",
-    "channel": "Movistar Deportes Perú",
-    "published": "hace 4 días",
-    "views_text": "32,427 vistas",
-    "views": 32427
+    "url": "https://www.youtube.com/watch?v=rS-MpDztZPE",
+    "title": "Avengers: Doomsday - Reseña de la película",
+    "channel": "Jeremy Jahns",
+    "published": "hace 6 h",
+    "views_text": "974,903 vistas",
+    "views": 974903
    },
    {
-    "url": "https://www.youtube.com/watch?v=F7mBLGkJg3k",
-    "title": "Fibra de 2 Gbps en Movistar y O2, eSIM de WhatsApp y nuevos decos de DIGI y Movistar",
-    "channel": "Sir Gamba",
-    "published": "hace 6 días",
-    "views_text": "1,304 vistas",
-    "views": 1304
+    "url": "https://www.youtube.com/watch?v=pZNmOG94CRY",
+    "title": "Explicación del final de AVENGERS DOOMSDAY | Análisis completo de la película, escena postcrédito...",
+    "channel": "Heavy Spoilers",
+    "published": "hace 2 h",
+    "views_text": "28,396 vistas",
+    "views": 28396
    },
    {
-    "url": "https://www.youtube.com/watch?v=TvE7F38BrdM",
-    "title": "K4OS - The one Live Studio From Movistar Arena",
-    "channel": "K4OTICO ",
-    "published": "hace 7 h",
-    "views_text": "1,080 vistas",
-    "views": 1080
+    "url": "https://www.youtube.com/watch?v=kUm8Q4k6QcE",
+    "title": "Avengers: Doomsday - Official 'You Messed With The Wrong Earth' Clip (2026) James Marsden",
+    "channel": "IGN",
+    "published": "hace 2 días",
+    "views_text": "4,910,639 vistas",
+    "views": 4910639
    },
    {
-    "url": "https://www.youtube.com/watch?v=jIch3ijS0ok",
-    "title": "ALIANZA LIMA HACE HISTORIA Y SE PROCLAMA CAMPEÓN NACIONAL | AL ÁNGULO 🥅⚽",
-    "channel": "Movistar Deportes Perú",
-    "published": "hace 20 h",
-    "views_text": "21,968 vistas",
-    "views": 21968
+    "url": "https://www.youtube.com/watch?v=mPilxRMqSAc",
+    "title": "Opinión sincera Avengers Doomsday SIN spoilers, Doctor Doom, Steve Rogers, X-Men, Thor",
+    "channel": "Pelicomic",
+    "published": "hace 21 h",
+    "views_text": "1,303,102 vistas",
+    "views": 1303102
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qAgnR-LlK14",
+    "title": "Avengers Doomsday PRIMERAS IMPRESIONES - The Top Comics",
+    "channel": "The Top Comics",
+    "published": "hace 14 h",
+    "views_text": "768,840 vistas",
+    "views": 768840
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hVrf2BO6hWg",
+    "title": "Avengers Doomsday: Everything You Need to Know",
+    "channel": "El FedeWolf",
+    "published": "hace 5 días",
+    "views_text": "4,650,404 vistas",
+    "views": 4650404
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6heh-xS8Jxg",
+    "title": "“I Will Be Your End” Magneto vs. Doctor Doom Fight Scene - AVENGERS 5: DOOMSDAY (2026) Marvel",
+    "channel": "KinoCheck.com",
+    "published": "hace 3 días",
+    "views_text": "563,756 vistas",
+    "views": 563756
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=lcEBm74g4Sc",
+    "title": "Doctor Doom Destroys The Marvel Universe | Avengers Doomsday",
+    "channel": "Emergency Awesome",
+    "published": "hace 2 días",
+    "views_text": "826,940 vistas",
+    "views": 826940
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pg0lp_C20Nw",
+    "title": "Avengers: Doomsday | Did You Do This Victor?",
+    "channel": "Marvel Philippines",
+    "published": "hace 3 días",
+    "views_text": "90,977 vistas",
+    "views": 90977
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YG4X8ZgNbJ0",
+    "title": "¡¡AVENGERS DOOMSDAY FINAL Y ESCENAS POST-CRÉDITOS!!",
+    "channel": "El Loco De Los Comics",
+    "published": "hace 23 h",
+    "views_text": "312,622 vistas",
+    "views": 312622
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Hvn5UytSA8U",
+    "title": "Fortnite Reload - Official Doctor Doom + Avengers: Doomsday Sneak Peek Trailer",
+    "channel": "IGN",
+    "published": "hace 3 días",
+    "views_text": "926,192 vistas",
+    "views": 926192
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Pj-htbvZtww",
+    "title": "Todo lo que debes saber antes de ver Avengers Doomsday - The Top Comics",
+    "channel": "The Top Comics",
+    "published": "hace 7 días",
+    "views_text": "4,444,906 vistas",
+    "views": 4444906
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ELr8qyrGxHY",
+    "title": "Avengers Doomsday with Ashish Chanchlani Ft. Chris Evans & Kevin Feige | Marvel Studios",
+    "channel": "ashish chanchlani vines",
+    "published": "hace 3 días",
+    "views_text": "4,705,935 vistas",
+    "views": 4705935
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VQqxdibWrXY",
+    "title": "“But you can call me the Gambit.” ♠️ Channing Tatum at the Avengers: Doomsday World Premiere.",
+    "channel": "Marvel Entertainment",
+    "published": "hace 22 h",
+    "views_text": "101,053 vistas",
+    "views": 101053
    }
   ],
   "China": [
    {
-    "url": "https://www.youtube.com/watch?v=spTC_y5eYxE",
-    "title": "BT CHINA - 16/12/26 - Jairo Straccia / Yamila Segovia / Déborah de Urieta / Agustín Castro",
-    "channel": "Buenas Tardes China",
-    "published": "Transmitido hace 3 h",
-    "views_text": "27,197 vistas",
-    "views": 27197
+    "url": "https://www.youtube.com/watch?v=V15XoUBILfk",
+    "title": "ESTA ES LA REALIDAD DE VISITAR CHINA HOY EN DÍA",
+    "channel": "Dana Lucia",
+    "published": "hace 6 días",
+    "views_text": "362,551 vistas",
+    "views": 362551
    },
    {
-    "url": "https://www.youtube.com/watch?v=6FQaxCJg6tA",
-    "title": "Así es la ciudad MÁS RICA de China 🇨🇳",
-    "channel": "PlanetaJuan",
+    "url": "https://www.youtube.com/watch?v=1l0V9w8CJPA",
+    "title": "¡El tren bala MÁS RÁPIDO de China! 🇨🇳 Pekín-Shanghái (400 km/h)",
+    "channel": "Alfonso and Jessica",
     "published": "hace 6 días",
-    "views_text": "1,093,327 vistas",
-    "views": 1093327
+    "views_text": "90,217 vistas",
+    "views": 90217
    },
    {
     "url": "https://www.youtube.com/watch?v=0z1E20LtlKA",
     "title": "Asi es LA CIUDAD MAS FUTURISTA del MUNDO en CHINA",
     "channel": "Oscar Alejandro",
     "published": "hace 4 días",
-    "views_text": "483,402 vistas",
-    "views": 483402
+    "views_text": "489,509 vistas",
+    "views": 489509
    },
    {
-    "url": "https://www.youtube.com/watch?v=V15XoUBILfk",
-    "title": "ESTA ES LA REALIDAD DE VISITAR CHINA HOY EN DÍA",
-    "channel": "Dana Lucia",
-    "published": "hace 5 días",
-    "views_text": "360,496 vistas",
-    "views": 360496
+    "url": "https://www.youtube.com/watch?v=uBCCGVNiBCE",
+    "title": "¡La crisis demográfica de China se agrava! 10 muertes por cada nacimiento: 100 millones de jóvene...",
+    "channel": "China Observer",
+    "published": "hace 7 h",
+    "views_text": "12,581 vistas",
+    "views": 12581
    },
    {
-    "url": "https://www.youtube.com/watch?v=qf16MLC13T0",
-    "title": "¿VALE LA PENA VISITAR LA CAPITAL DE CHINA?",
-    "channel": "Oscar Alejandro",
-    "published": "hace 2 días",
-    "views_text": "196,797 vistas",
-    "views": 196797
+    "url": "https://www.youtube.com/watch?v=Vz428yOLOcA",
+    "title": "BREAKING: Chinese President Xi Jinping Delivers Remarks On Energy And AI At G20 Summit In Miami",
+    "channel": "Forbes Breaking News",
+    "published": "hace 1 día",
+    "views_text": "137,932 vistas",
+    "views": 137932
    },
    {
-    "url": "https://www.youtube.com/watch?v=-Nq-Wo7RPs8",
-    "title": "Así se vive el país MÁS VIGILADO del mundo 🇨🇳",
+    "url": "https://www.youtube.com/watch?v=6FQaxCJg6tA",
+    "title": "Así es la ciudad MÁS RICA de China 🇨🇳",
     "channel": "PlanetaJuan",
-    "published": "hace 3 días",
-    "views_text": "998,246 vistas",
-    "views": 998246
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=nhaEDyQgIvg",
-    "title": "TERREMOTO en CHINA: sube a 61 el número de MUERTOS y hay 121 heridos tras sismo de 5,8 en Gansu",
-    "channel": "Blu Radio",
-    "published": "hace 2 días",
-    "views_text": "47,069 vistas",
-    "views": 47069
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=77BV2M1hcxw",
-    "title": "Los \"Mejores\" Xiaolongbaos de Shangai 🥟 📍 Lailai Snack Dumpling , Shangai, China #shangai",
-    "channel": "El Arturito",
-    "published": "hace 13 h",
-    "views_text": "21,391 vistas",
-    "views": 21391
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=M9rCFuLz7aY",
-    "title": "Terremoto en China: rescates bajo cero tras sismo con decenas de muertos",
-    "channel": "Ciudadano news y Noelia Castro Bonamico",
-    "published": "hace 2 días",
-    "views_text": "74,986 vistas",
-    "views": 74986
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=jchXXfPhEiw",
-    "title": "Algo MUY EXTRAÑO está pasando con las FÁBRICAS de CHINA ⁨@VisualEconomik⁩",
-    "channel": "VisualEconomik",
-    "published": "hace 5 días",
-    "views_text": "496,502 vistas",
-    "views": 496502
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=Jebq9CVHj8k",
-    "title": "🟢 Brasil amplía lazos con China y ya es el primer país de América Latina que emite deuda en yuanes",
-    "channel": "DW Español",
-    "published": "hace 1 día",
-    "views_text": "524,542 vistas",
-    "views": 524542
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=E4_NIyBF2ZM",
-    "title": "TERREMOTO DE 5,8 EN CHINA DEJA 61 MUERTOS Y MÁS DE 100 HERIDOS #lr",
-    "channel": "La República - LR+",
-    "published": "hace 2 días",
-    "views_text": "62,166 vistas",
-    "views": 62166
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=JMyc4HjYsFk",
-    "title": "El Nuevo Invento De China Que Podría Reemplazar Las Máquinas De ASML Para Siempre",
-    "channel": "Ingenio Chino y 4 más",
     "published": "hace 7 días",
-    "views_text": "54,670 vistas",
-    "views": 54670
+    "views_text": "1,100,957 vistas",
+    "views": 1100957
    },
    {
-    "url": "https://www.youtube.com/watch?v=Tzl_dZQtfIc",
-    "title": "MENSAJE A OCCIDENTE: China exhibe su poderío militar de última generación",
-    "channel": "Andres Repetto | Noticias Internacionales",
+    "url": "https://www.youtube.com/watch?v=LsPY_ImWL_I",
+    "title": "China's President Xi Jinping Delivers Powerful Closing Remarks at G20 Summit - 12/15/26",
+    "channel": "Right Side Broadcasting Network",
     "published": "hace 1 día",
-    "views_text": "110,513 vistas",
-    "views": 110513
+    "views_text": "569,143 vistas",
+    "views": 569143
    },
    {
-    "url": "https://www.youtube.com/watch?v=wXXTz5nTSdg",
-    "title": "🔵 Noticias 14 diciembre: TERREMOTO EN CHINA DEJA AL MENOS 62 MUERTOS | Noticiero",
-    "channel": "Gestión Mundo",
+    "url": "https://www.youtube.com/watch?v=UJhfGSKFzVE",
+    "title": "China acaba de provocar un reinicio del oro IMPENSABLE.",
+    "channel": "Bravos Research",
     "published": "hace 1 día",
-    "views_text": "103,253 vistas",
-    "views": 103253
+    "views_text": "274,560 vistas",
+    "views": 274560
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=JeqAqtj2mmc",
+    "title": "Remembering history: China commemorates Nanjing Massacre victims",
+    "channel": "CGTN",
+    "published": "hace 3 días",
+    "views_text": "28,486 vistas",
+    "views": 28486
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZE9Bqk2Wy6A",
+    "title": "Huge earthquake rocks China",
+    "channel": "CBS News",
+    "published": "hace 2 días",
+    "views_text": "232,311 vistas",
+    "views": 232311
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=U26-FOhLb0s",
+    "title": "¡ES TRÁGICO! Doctores por todas partes en China: 22 años de estudio y sin trabajo al graduarse",
+    "channel": "China Observer",
+    "published": "hace 2 días",
+    "views_text": "324,384 vistas",
+    "views": 324384
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=GRI5O4_p3j0",
+    "title": "I Didn't Realize How Bad Things Were In China",
+    "channel": "China Uncensored",
+    "published": "hace 2 días",
+    "views_text": "141,906 vistas",
+    "views": 141906
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dJZRkDO4g2o",
+    "title": "Terremoto en China: sismo de 5,8 deja 61 MUERTOS y decenas de atrapados",
+    "channel": "Ciudadano news",
+    "published": "hace 2 días",
+    "views_text": "156,201 vistas",
+    "views": 156201
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SAu3zt83bN0",
+    "title": "ALL AROUND XI? World Leaders Pack In Close Around China's President at G20 | NDTV World",
+    "channel": "NDTV World",
+    "published": "hace 1 día",
+    "views_text": "48,282 vistas",
+    "views": 48282
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=OEZsVCf9J6U",
+    "title": "Top 23 weapons of China airshow & defense expo 2026",
+    "channel": "Binkov's Battlegrounds",
+    "published": "hace 4 días",
+    "views_text": "176,424 vistas",
+    "views": 176424
    }
   ],
   "#ElMilagroDeBucaramanga": [
-   {
-    "url": "https://www.youtube.com/watch?v=AOPlAT6bFP4",
-    "title": "Bucaramanga tiene los números a su favor y Santa Fe necesita una hazaña histórica | La Polémica",
-    "channel": "AS Colombia",
-    "published": "hace 23 h",
-    "views_text": "2,907 vistas",
-    "views": 2907
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=Vtu2O9Lq6lc",
-    "title": "Presidente De La Espriella rompe el silencio en Barranquilla luego de salir ileso en Pasto",
-    "channel": "RED MÁS Noticias",
-    "published": "Transmitido hace 5 días",
-    "views_text": "50,517 vistas",
-    "views": 50517
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=k9fHToISQN0",
-    "title": "DOS AÑOS 🎉 de EL CONTROL defendiendo los valores democráticos y la libertad🇨🇴 ¡GRACIAS! | #ElControl",
-    "channel": "El Control con María Andrea Nieto",
-    "published": "hace 1 día",
-    "views_text": "13,952 vistas",
-    "views": 13952
-   },
    {
     "url": "https://www.youtube.com/watch?v=ezN_1Pkbg1U",
     "title": "EN VIVO | Mañana de Milagros - 9 de DI-SIEMBRE 2026 |Church Online",
@@ -4374,44 +4390,52 @@
     "views": 344
    },
    {
-    "url": "https://www.youtube.com/watch?v=5JJ0ckHGPeA",
-    "title": "Gamero presume su radio de $1M USD que sintoniza hasta con pasajero incluido 😂 | Humor Tropicana",
-    "channel": "Tropicana Colombia",
-    "published": "hace 15 h",
-    "views_text": "2,183 vistas",
-    "views": 2183
+    "url": "https://www.youtube.com/watch?v=AOPlAT6bFP4",
+    "title": "Bucaramanga tiene los números a su favor y Santa Fe necesita una hazaña histórica | La Polémica",
+    "channel": "AS Colombia",
+    "published": "hace 1 día",
+    "views_text": "3,044 vistas",
+    "views": 3044
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=k9fHToISQN0",
+    "title": "DOS AÑOS 🎉 de EL CONTROL defendiendo los valores democráticos y la libertad🇨🇴 ¡GRACIAS! | #ElControl",
+    "channel": "El Control con María Andrea Nieto",
+    "published": "hace 1 día",
+    "views_text": "14,088 vistas",
+    "views": 14088
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=PkWc5Ks5rz0",
+    "title": "Barristas desataron balaceras antes de la final entre Alianza Lima y Universitario",
+    "channel": "Latina Noticias",
+    "published": "hace 2 días",
+    "views_text": "153,653 vistas",
+    "views": 153653
    },
    {
     "url": "https://www.youtube.com/watch?v=rD_FKWzFzrM",
     "title": "¡POR DEFENDER A MI MAMÁ TERMINÉ CONDENADO A 18 AÑOS!: ASÍ UNA FIESTA FAMILIAR ACABÓ EN HOMICIDIO",
     "channel": "Más Allá del Silencio Podcast",
-    "published": "hace 6 días",
-    "views_text": "1,465,325 vistas",
-    "views": 1465325
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=Bw_tVv38AN0",
-    "title": "🚨 MILLONARIOS, ¡ELIMINADO!; ESCÁNDALO en el Pascual; Bucaramanga, A LA FINAL; CALI se quedó SIN DT 🚨",
-    "channel": "Gol Caracol",
     "published": "hace 7 días",
-    "views_text": "7,558 vistas",
-    "views": 7558
+    "views_text": "1,476,222 vistas",
+    "views": 1476222
    },
    {
     "url": "https://www.youtube.com/watch?v=i2X_yW-1IV4",
     "title": "¡SANTA FE VA POR LA REMONTADA EN BUCARAMANGA! ¿HABRÁ MILAGRO CARDENAL EN LA FINAL?",
     "channel": "Alejo Deportes",
     "published": "hace 1 día",
-    "views_text": "246 vistas",
-    "views": 246
+    "views_text": "264 vistas",
+    "views": 264
    },
    {
-    "url": "https://www.youtube.com/watch?v=O-35u2JTxtY",
-    "title": "🔴El Pulso Del Fútbol En Vivo - Santa Fe-Bucaramanga ¿Final inesperada, justa o aburrida?",
-    "channel": "Caracol Radio y 2 más",
-    "published": "Transmitido hace 5 días",
-    "views_text": "37,842 vistas",
-    "views": 37842
+    "url": "https://www.youtube.com/watch?v=Vtu2O9Lq6lc",
+    "title": "Presidente De La Espriella rompe el silencio en Barranquilla luego de salir ileso en Pasto",
+    "channel": "RED MÁS Noticias",
+    "published": "Transmitido hace 6 días",
+    "views_text": "50,665 vistas",
+    "views": 50665
    },
    {
     "url": "https://www.youtube.com/watch?v=IPeuw0L0Jeo",
@@ -4422,20 +4446,20 @@
     "views": 55
    },
    {
-    "url": "https://www.youtube.com/watch?v=PkWc5Ks5rz0",
-    "title": "Barristas desataron balaceras antes de la final entre Alianza Lima y Universitario",
-    "channel": "Latina Noticias",
-    "published": "hace 2 días",
-    "views_text": "153,247 vistas",
-    "views": 153247
+    "url": "https://www.youtube.com/watch?v=5JJ0ckHGPeA",
+    "title": "Gamero presume su radio de $1M USD que sintoniza hasta con pasajero incluido 😂 | Humor Tropicana",
+    "channel": "Tropicana Colombia",
+    "published": "hace 21 h",
+    "views_text": "2,511 vistas",
+    "views": 2511
    },
    {
-    "url": "https://www.youtube.com/watch?v=fFuXr7aaQy8",
-    "title": "LA HORA DEL MILAGRO 10-12-2026",
-    "channel": "Novedad Bucaramanga",
-    "published": "Transmitido hace 5 días",
-    "views_text": "Sin vistas",
-    "views": null
+    "url": "https://www.youtube.com/watch?v=Bw_tVv38AN0",
+    "title": "🚨 MILLONARIOS, ¡ELIMINADO!; ESCÁNDALO en el Pascual; Bucaramanga, A LA FINAL; CALI se quedó SIN DT 🚨",
+    "channel": "Gol Caracol",
+    "published": "hace 7 días",
+    "views_text": "7,565 vistas",
+    "views": 7565
    },
    {
     "url": "https://www.youtube.com/watch?v=yJ1OrdfBKqU",
@@ -4446,12 +4470,28 @@
     "views": 3988
    },
    {
-    "url": "https://www.youtube.com/watch?v=kiQqbasbFcI",
-    "title": "ÚLTIMA HORA: INTENTO DE ASESINATO DEL PRESIDENTE DE COLOMBIA: ataque contra Abelardo de la Espriella",
-    "channel": "Negocios TV",
+    "url": "https://www.youtube.com/watch?v=O-35u2JTxtY",
+    "title": "🔴El Pulso Del Fútbol En Vivo - Santa Fe-Bucaramanga ¿Final inesperada, justa o aburrida?",
+    "channel": "Caracol Radio y 2 más",
+    "published": "Transmitido hace 6 días",
+    "views_text": "37,846 vistas",
+    "views": 37846
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dwKtprPEbnY",
+    "title": "Por Volverte a Ver & Amor de mi Juventud - Julio Rojas | Milagro Club Monteria",
+    "channel": "Milagro Club",
     "published": "hace 6 días",
-    "views_text": "74,325 vistas",
-    "views": 74325
+    "views_text": "460 vistas",
+    "views": 460
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fFuXr7aaQy8",
+    "title": "LA HORA DEL MILAGRO 10-12-2026",
+    "channel": "Novedad Bucaramanga",
+    "published": "Transmitido hace 5 días",
+    "views_text": "Sin vistas",
+    "views": null
    },
    {
     "url": "https://www.youtube.com/watch?v=3b30d3v0tdg",
@@ -4461,216 +4501,54 @@
     "views_text": "5 vistas",
     "views": 5
    }
-  ],
-  "Sandra Ramírez": [
-   {
-    "url": "https://www.youtube.com/watch?v=oUdv9GAKfUg",
-    "title": "JEP toma decisión sobre Sandra Ramírez por hechos de violencia sexual",
-    "channel": "Noticias Caracol",
-    "published": "hace 22 h",
-    "views_text": "10,338 vistas",
-    "views": 10338
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=FAlk_CfxoiM",
-    "title": "JEP remite a Sandra Ramírez a la Unidad de Investigación por casos de violencia contra menores",
-    "channel": "Blu Radio",
-    "published": "hace 21 h",
-    "views_text": "12,809 vistas",
-    "views": 12809
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=j-3BE45xf9M",
-    "title": "¡POR FIN! Sandra Ramírez a juicio en la JEP por sus presuntos delitos en las FARC | #ElPrimerGolpe",
-    "channel": "El Control con María Andrea Nieto",
-    "published": "hace 17 h",
-    "views_text": "81,315 vistas",
-    "views": 81315
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=GnzIz9DrFDg",
-    "title": "Los documentos y testimonios que ponen a Sandra Ramírez ante un juicio adversarial en la JEP",
-    "channel": "Noticias RCN",
-    "published": "hace 21 h",
-    "views_text": "10,455 vistas",
-    "views": 10455
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=jRgXXkf1su0",
-    "title": "20 AÑOS DE PRISIÓN podría pagar Sandra Ramírez: condiciones están dadas para juicio, según víctimas",
-    "channel": "NTN24",
-    "published": "hace 2 h",
-    "views_text": "2,229 vistas",
-    "views": 2229
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=wIU-IM-N1gc",
-    "title": "Las \"FOSAS\" que relacionan a Sandra Ramírez: JEP no tendría otra que dictar condena pronto",
-    "channel": "RED MÁS Noticias",
-    "published": "hace 10 h",
-    "views_text": "18,229 vistas",
-    "views": 18229
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=ACvoW_XYuuw",
-    "title": "Así era el poder de Sandra Ramírez como pareja de \"Tirofijo\" en las FARC: las DETERMINANTES PRUEBAS",
-    "channel": "NTN24",
-    "published": "hace 2 h",
-    "views_text": "963 vistas",
-    "views": 963
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=Iymfd_SXeDc",
-    "title": "\"¿HABRÁ JUSTICIA PARA LAS VÍCTIMAS?\": Sandra Ramírez y la nueva decisión de la JEP",
-    "channel": "RED MÁS Noticias",
-    "published": "hace 12 h",
-    "views_text": "4,301 vistas",
-    "views": 4301
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=pNMghut-No4",
-    "title": "\"Que no me fallen nuevamente\": Deisy Guanaro por juicio de la JEP a Sandra Ramírez | Dos Puntos",
-    "channel": "Caracol Radio",
-    "published": "hace 2 h",
-    "views_text": "288 vistas",
-    "views": 288
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=4ArwnnV97G8",
-    "title": "¿Sandra Ramírez se voló? | Vicky Dávila Digital",
-    "channel": "Vicky Dávila Digital",
-    "published": "hace 17 h",
-    "views_text": "97,349 vistas",
-    "views": 97349
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=4y9IbP_A4Es",
-    "title": "PRUEBA DE FUEGO de la JEP en el caso de Sandra Ramírez de las FARC: ¿Habrá justicia?",
-    "channel": "NTN24",
-    "published": "hace 2 h",
-    "views_text": "306 vistas",
-    "views": 306
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=yfDzu2IQV3k",
-    "title": "Sandra Ramírez, excongresista de Comunes, irá a juicio adversarial en la JEP",
-    "channel": "RED MÁS Noticias",
-    "published": "hace 1 día",
-    "views_text": "20,697 vistas",
-    "views": 20697
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=hbNgXsrg8-0",
-    "title": "Sandra Ramírez será enviada a juicio ante la JEP por caso de reclutamiento de menores",
-    "channel": "Noticias RCN",
-    "published": "hace 1 día",
-    "views_text": "8,092 vistas",
-    "views": 8092
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=GrZxEE7SSaY",
-    "title": "Sandra Ramírez  Negó todo. ¿Justicia de verdad, o libre como los demás jefes de las FARC? Te leo.",
-    "channel": "Lorena Murcia",
-    "published": "hace 19 h",
-    "views_text": "15,261 vistas",
-    "views": 15261
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=KMcyr--8yUU",
-    "title": "ExFarc Sandra Ramírez irá a juicio ante la JEP por delitos contra menores",
-    "channel": "RED MÁS Noticias",
-    "published": "hace 11 h",
-    "views_text": "1,661 vistas",
-    "views": 1661
-   }
   ]
  },
  "autocomplete_new": {
   "decoración": [
-   "decoración navidad falabella",
-   "ideas decoración de navidad"
+   "decoración navidad grinch"
   ],
   "construcción": [
+   "impermeabilizante acrilico",
    "mejor pintura para autos",
-   "mejor piso para farmear hierro stardew valley",
-   "pintura para cuero",
-   "pintura para zapatos",
-   "piso para apartamento"
+   "mejor piso para farmear hierro stardew valley"
   ],
   "ferretería": [
-   "ferretería 24 horas cerca de mi",
-   "ferretería bogota",
-   "ferretería cerca a mi",
-   "ferretería cerca de mi abierta",
-   "ferretería chapinero",
-   "ferreterías cerca a mi ubicación",
-   "ferreterías cerca de mi ubicación abiertas",
-   "tornillos para despinchar llantas",
-   "tornillos para motos"
+   "tornillos para techo"
   ],
   "herramientas": [
-   "herramientas total bogotá",
    "mejor taladro de impacto calidad precio",
+   "taladro device",
    "taladro inalambrico makita"
   ],
   "muebles": [
-   "closet easy",
-   "closet ikea",
-   "escritorio ikea",
-   "mueble para ropa",
-   "mueble para tv alkosto"
-  ],
-  "jardinería": [
-   "materas bogota",
-   "materas elegantes",
-   "materas para orquideas",
-   "plantas de interior altas",
-   "plantas de interior bogota",
-   "plantas de interior que no sean toxicas para gatos"
+   "mueble para tv alkosto",
+   "mueble para tv homecenter"
   ],
   "DIY": [
+   "cómo hacer natilla",
    "cómo hacer stickers con sonido en whatsapp",
-   "diy vape shop"
+   "diyons"
   ],
   "mejoramiento del hogar": [
-   "cortinas bogota",
-   "cortinas chapinero",
-   "cortinas enrollables",
-   "cortinas modernas",
-   "lámpara solar",
-   "lámparas de mesa",
-   "lámparas de pared para sala",
-   "lámparas de techo para sala"
+   "lámpara solar"
   ],
   "línea blanca": [
-   "aire acondicionado bogota",
+   "aire acondicionado precio",
    "congelador como regular",
-   "estufa electrica 2 puestos",
-   "estufas",
-   "estufas alkosto",
-   "freidora de aire universal",
-   "horno air fryer",
-   "horno magico",
-   "horno microondas alkosto",
-   "lavadora secadora lg",
-   "lavadoras en promoción",
-   "mejor estufa de gas calidad precio",
-   "mejor estufa de leña calidad precio",
-   "mejor freidora de aire profeco 2026",
-   "mejor horno con freidora de aire",
+   "lavadora semiautomática",
    "mejor horno de sobremesa",
+   "mejor horno electrico calidad precio",
+   "mejor lavavajillas balay",
+   "mejor lavavajillas chile",
+   "mejor lavavajillas clase a",
+   "mejor lavavajillas integrable",
    "mejor microondas del mercado",
-   "mejor secadora bomba de calor 2026",
-   "mejor secadora calidad precio bomba de calor",
-   "mejor secadora de cabello segun profeco",
-   "mejor secadora de ropa segun profeco",
-   "neveras en promoción",
    "precio aire acondicionado olimpo",
    "precio estufa a gas 2 puestos",
-   "precio lavadoras alkosto",
+   "precio lavavajillas carrefour",
    "precio nevera lg",
    "precio secadora",
-   "secadora lg",
+   "secadora whirlpool no calienta",
    "vale la pena un lavavajillas"
   ]
  }
