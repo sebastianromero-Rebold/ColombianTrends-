@@ -2,7 +2,7 @@
 
 Radar diario del equipo de Intelligence de Rebold: tendencias nacionales, tendencias de la
 categoría de mejoramiento del hogar, productos que ganan relevancia en redes y recomendaciones
-de contenido para Homecenter. Llega por Slack a las 8:00 a. m. y se acumula en un dashboard con
+de contenido para Homecenter. Llega por Slack a las 10:30 a. m. y se acumula en un dashboard con
 rankings por semana, mes y año.
 
 **Dashboard:** https://sebastianromero-rebold.github.io/ColombianTrends-/
@@ -12,20 +12,20 @@ rankings por semana, mes y año.
 ```
 5:40 a. m.  GitHub Action collect.yml: Google Trends, X, YouTube, autocompletar, Mercado Libre
             └─ data/raw/AAAA-MM-DD/signals.json
-6:50 a. m.  Tarea en Chrome del PC de Sebastián (prompts/chrome_recoleccion.md)
+9:30 a. m.  Tarea en Chrome del PC de Sebastián (prompts/chrome_recoleccion.md)
             └─ data/raw/AAAA-MM-DD/chrome.json: TikTok, Instagram, Facebook
-7:20 a. m.  Rutina de Claude (claude.ai/code/routines)
+10:00 a. m. Rutina de Claude (claude.ai/code/routines)
             └─ sigue prompts/radar_diario.md: investiga en web y redes públicas,
                escribe data/reports/AAAA-MM-DD.json y lo sube a GitHub
             ↓  push
-~7:40 a. m. GitHub Action .github/workflows/radar.yml
+~10:10 a. m. GitHub Action .github/workflows/radar.yml
             ├─ valida el reporte (scripts/validate_report.py)
             ├─ regenera data/index.json y data/history.json (scripts/build_history.py)
             └─ programa el mensaje con chat.scheduleMessage (scripts/slack_send.py)
-8:00 a. m.  Slack entrega el radar al canal y por DM a las personas de config/slack.json
+10:30 a. m. Slack entrega el radar al canal y por DM a las personas de config/slack.json
 ```
 
-Si el reporte llega después de las 8:00, el mensaje sale de inmediato. `data/slack_log.json`
+Si el reporte llega después de las 10:30, el mensaje sale de inmediato. `data/slack_log.json`
 evita envíos duplicados del mismo día.
 
 ## Qué datos son reales

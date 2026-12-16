@@ -2,7 +2,7 @@ name: Radar diario
 
 # El agente de Claude sube data/reports/AAAA-MM-DD.json (a main o a una rama claude/radar-*).
 # Este workflow lo trae a main, regenera el historial del dashboard y programa el mensaje
-# de Slack para las 8:00 a. m. (hora Colombia).
+# de Slack para las 10:30 a. m. (hora Colombia).
 on:
   push:
     branches: [main, "claude/**"]
