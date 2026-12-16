@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-16",
+   "headline": "Navidad en casa y ahorro de energía son los temas de marca; Cuba, Congreso y la JEP dominan la conversación pero hay que evitarlos",
+   "counts": {
+    "national_trends": 7,
+    "homecenter_trends": 7,
+    "products": 7,
+    "white_goods": 4,
+    "recommendations": 6
+   }
+  },
+  {
    "date": "2026-12-15",
    "headline": "Navidad en casa y el ahorro de energía por El Niño marcan el día; la política (Cuba y Nicaragua, Padilla) domina X pero es tema a evitar",
    "counts": {
