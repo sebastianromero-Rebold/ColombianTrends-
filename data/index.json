@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-17",
+   "headline": "Sin señales nuevas hoy: la Navidad en casa y el ahorro de energía siguen siendo lo más útil para Homecenter; Cuba, Congreso y la JEP, a evitar",
+   "counts": {
+    "national_trends": 7,
+    "homecenter_trends": 7,
+    "products": 7,
+    "white_goods": 4,
+    "recommendations": 6
+   }
+  },
+  {
    "date": "2026-12-16",
    "headline": "Navidad en casa y ahorro de energía son los temas de marca; Cuba, Congreso y la JEP dominan la conversación pero hay que evitarlos",
    "counts": {
