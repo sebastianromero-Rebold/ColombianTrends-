@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-18",
+   "headline": "Santa Fe campeón y Cuba dominan X, pero para Homecenter lo útil sigue siendo la última semana de Navidad en casa; evitar Cuba, JEP y Congreso",
+   "counts": {
+    "national_trends": 8,
+    "homecenter_trends": 8,
+    "products": 7,
+    "white_goods": 4,
+    "recommendations": 7
+   }
+  },
+  {
    "date": "2026-12-17",
    "headline": "Sin señales nuevas hoy: la Navidad en casa y el ahorro de energía siguen siendo lo más útil para Homecenter; Cuba, Congreso y la JEP, a evitar",
    "counts": {
