@@ -1,0 +1,1741 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T10:20:00-05:00",
+ "headline": "Santa Fe campeón y Cuba dominan X, pero para Homecenter lo útil sigue siendo la última semana de Navidad en casa; evitar Cuba, JEP y Congreso",
+ "summary": [
+  "Santa Fe ganó la final de la Liga BetPlay en penales: es lo más fuerte de X hoy, pero tribal; la marca debe sumarse solo con humor ligero y sin tomar partido.",
+  "Cuba (145.853 tuits), el Congreso y Sandra Ramírez/JEP son temas de orden político: marcados como 'evitar'.",
+  "La conversación de Navidad en casa (decoración, novenas, madrugones) sigue siendo lo más útil para Homecenter; el pago doble de Colombia Mayor el 23-dic añade liquidez a hogares de adultos mayores, pero es tema político y solo sirve como contexto.",
+  "Las búsquedas nuevas de hoy apuntan a remodelar baños, closets en melamina, jardines verticales y lavavajillas (estas dos últimas sin enlaces para sustentarlas como ítems, solo en autocompletar)."
+ ],
+ "national_trends": [
+  {
+   "id": "final-santa-fe-bucaramanga",
+   "title": "Santa Fe campeón de la Liga BetPlay",
+   "topic": "deportes",
+   "description": "Santa Fe remontó y ganó la final a Bucaramanga en penales (global 3-3, 4-3 en la tanda) y levantó su estrella 11. 'Santa Fe' y 'Bucaramanga' ocuparon los puestos 1 y 2 de las tendencias de X en Colombia durante las 6 horas medidas; la polémica del penal de Sambueza sigue en conversación.",
+   "why_now": "La final se jugó la noche del 16-dic; hoy son las celebraciones, polémicas y rueda de prensa.",
+   "brand_angle": "Conversación muy masiva pero tribal: Homecenter puede sumarse con humor ligero (rojo y blanco en el hogar) sin tomar partido; evitar la polémica arbitral.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "precaución",
+   "strength": 5,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube",
+    "X"
+   ],
+   "hashtags": [
+    "#LigaBetPlayDimayor"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 3,
+    "potential_reach": 1117068,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Final en Win Sports con 618 mil vistas; X: 'Santa Fe' 57.818 tuits y 'Bucaramanga' 36.181, 6 h en el top",
+    "source": "Videos de YouTube y x_trends de signals.json del 17-dic (muestra, no universo)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=nzFgyaQG8SQ",
+     "platform": "YouTube",
+     "author": "Win Sports",
+     "date": null,
+     "description": "Win Sports: goles y penales de la final (publicado hace 13 h respecto al 17-dic)",
+     "engagement": "618.374 vistas",
+     "reach": 618374,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=x6NSNhYMet0",
+     "platform": "YouTube",
+     "author": "Win Sports",
+     "date": null,
+     "description": "Win Sports: resumen de la final (publicado hace 13 h respecto al 17-dic)",
+     "engagement": "298.402 vistas",
+     "reach": 298402,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZDIwPkYSUzQ",
+     "platform": "YouTube",
+     "author": "Win Sports",
+     "date": null,
+     "description": "Win Sports: atajada que dio el título a Santa Fe (publicado hace 14 h respecto al 17-dic)",
+     "engagement": "123.979 vistas",
+     "reach": 123979,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=tAyEFvdgrck",
+     "platform": "YouTube",
+     "author": "Foco Deportivo",
+     "date": null,
+     "description": "Foco Deportivo: Santa Fe campeón (publicado hace 12 h respecto al 17-dic)",
+     "engagement": "56.734 vistas",
+     "reach": 56734,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RP-sTBYFMi4",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": null,
+     "description": "Noticias Caracol: celebración de hinchas (publicado hace 5 h respecto al 17-dic)",
+     "engagement": "19.579 vistas",
+     "reach": 19579,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "ruptura-relaciones-cuba-nicaragua",
+   "title": "Cuba: tensión con EE. UU. y ruptura diplomática con Colombia",
+   "topic": "política",
+   "description": "'Cuba' sigue en el top de X Colombia (puesto 4, 145.853 tuits). Los videos más vistos hablan del despliegue militar de EE. UU. en Guantánamo, y en medios colombianos sigue el choque diplomático por la expulsión de diplomáticos cubanos.",
+   "why_now": "Escalada militar y diplomática en curso.",
+   "brand_angle": "Tema político y de orden público: no usarlo; solo monitorear.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 5,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 748639,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de hasta 354 mil vistas; 'Cuba' con 145.853 tuits en X, 6 h en el top",
+    "source": "Videos de YouTube y x_trends de signals.json del 17-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=_E8L858I8rI",
+     "platform": "YouTube",
+     "author": "NTN24",
+     "date": null,
+     "description": "NTN24: unidad militar de EE. UU. en Cuba (publicado hace 1 día respecto al 17-dic)",
+     "engagement": "353.868 vistas",
+     "reach": 353868,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ujq83d7B1RE",
+     "platform": "YouTube",
+     "author": "Solo Fonseca",
+     "date": null,
+     "description": "Solo Fonseca: Trump y el régimen cubano (publicado hace 20 h respecto al 17-dic)",
+     "engagement": "258.478 vistas",
+     "reach": 258478,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=IixY1vK7mKc",
+     "platform": "YouTube",
+     "author": "DNews",
+     "date": null,
+     "description": "DNews: despliegue militar de EE. UU. (publicado hace 1 día respecto al 17-dic)",
+     "engagement": "114.797 vistas",
+     "reach": 114797,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=V0x_Bd7IyNE",
+     "platform": "YouTube",
+     "author": "Noticias Telemundo",
+     "date": null,
+     "description": "Noticias Telemundo: más tropas en Guantánamo (publicado hace 21 h respecto al 17-dic)",
+     "engagement": "21.496 vistas",
+     "reach": 21496,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "ley-rescate-fiscal-congreso",
+   "title": "Ley de rescate fiscal y salario mínimo 2027",
+   "topic": "economía",
+   "description": "El Congreso no logra avanzar en la ley de rescate fiscal (reforma tributaria) en plenarias de Senado y Cámara. 'congreso de la república de colombia' tiene 10000+ búsquedas y #salariominimo2027 está 6/6 horas en X.",
+   "why_now": "Congreso convocado a sesiones extraordinarias.",
+   "brand_angle": "Política: evitar. Solo vigilar impacto en bolsillo (prima, salario) para el tono de ofertas.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "evitar",
+   "strength": 5,
+   "momentum": "pico",
+   "platforms": [
+    "Google",
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [
+    "#salariominimo2027"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 2,
+    "potential_reach": 78248,
+    "basis": "muestra",
+    "search_volume": "10000+",
+    "visible_engagement": "Plenaria del Senado del 15-dic con 36.978 vistas; Coronell 26.744",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones) — ejemplos del 16-dic, dentro de la ventana de 72 h; 'Sandra Ramírez' (21.042 tuits) y 'Cámara de Representantes' siguen en el top de X el 17-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=-0-BSg9SWhc",
+     "platform": "YouTube",
+     "author": "Canal Congreso Colombia",
+     "date": null,
+     "description": "Plenaria del Senado 15 de diciembre (publicado Transmitido hace 10 h)",
+     "engagement": "36.978 vistas",
+     "reach": 36978,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AHWqO8lIliE",
+     "platform": "YouTube",
+     "author": "Daniel Coronell",
+     "date": null,
+     "description": "Daniel Coronell: Centro Democrático no firmó la ponencia (publicado hace 18 h)",
+     "engagement": "26.744 vistas",
+     "reach": 26744,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=9HAGIOj5Yv4",
+     "platform": "YouTube",
+     "author": "Daniel Coronell",
+     "date": null,
+     "description": "Coronell: horas para leer 1.600 páginas (publicado hace 1 día)",
+     "engagement": "14.526 vistas",
+     "reach": 14526,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.eltiempo.com/politica/congreso/plenarias-de-senado-y-camara-no-pueden-avanzar-en-el-tramite-de-la-ley-de-rescate-fiscal-apenas-votaron-los-impedimentos-3609683",
+     "platform": "Prensa",
+     "author": "El Tiempo",
+     "date": null,
+     "description": "Plenarias sin avanzar en la ley de rescate fiscal",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "navidad-en-casa-colombia",
+   "title": "Navidad 2026: decoración, alumbrados y villancicos",
+   "topic": "cultura",
+   "description": "Los videos de decoración, novenas y ofertas navideñas dominan YouTube Colombia. Claro Colombia (583 mil), Metro (342 mil) y el Madrugón de Jamar (37 mil) muestran marcas compitiendo por la Navidad; el video más visto (1,19 M) es de una creadora no colombiana.",
+   "why_now": "Última semana antes de Nochebuena: novenas, madrugones y compras de decoración; el pago doble de Colombia Mayor llega el 23-dic.",
+   "brand_angle": "Alta afinidad: guías de decoración, luces, árboles y organización de la casa para recibir visitas.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 5,
+    "authors": 5,
+    "potential_reach": 2234317,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Hasta 1,19 M de vistas (Karla Bustillos, contenido no colombiano); Claro 583 mil; Metro 342 mil",
+    "source": "Videos de YouTube de signals.json del 17-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=aZ_Cl7HpKhQ",
+     "platform": "YouTube",
+     "author": "Karla Bustillos",
+     "date": null,
+     "description": "Karla Bustillos: casa de árbol navideña destruida por tormenta (publicado hace 2 días respecto al 17-dic)",
+     "engagement": "1.193.443 vistas",
+     "reach": 1193443,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7HD5xbRM30c",
+     "platform": "YouTube",
+     "author": "Claro Colombia",
+     "date": null,
+     "description": "Claro Colombia: ¡Navidad HONOR! (publicado hace 6 días respecto al 17-dic)",
+     "engagement": "582.665 vistas",
+     "reach": 582665,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=PvwdpbAaplg",
+     "platform": "YouTube",
+     "author": "Metro Colombia",
+     "date": null,
+     "description": "Metro Colombia: novenas y ahorro (publicado hace 5 días respecto al 17-dic)",
+     "engagement": "341.672 vistas",
+     "reach": 341672,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UnnT_0OrhWY",
+     "platform": "YouTube",
+     "author": "KOTO de JAPÓN",
+     "date": null,
+     "description": "KOTO de JAPÓN: cómo celebran la Navidad los colombianos (publicado hace 5 días respecto al 17-dic)",
+     "engagement": "79.841 vistas",
+     "reach": 79841,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=NzhRoS2OF3U",
+     "platform": "YouTube",
+     "author": "Jamar Colombia",
+     "date": null,
+     "description": "Jamar Colombia: último Madrugón del año (publicado hace 6 días respecto al 17-dic)",
+     "engagement": "36.696 vistas",
+     "reach": 36696,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "avengers-doomsday-estreno",
+   "title": "Avengers: Doomsday y el universo Marvel",
+   "topic": "entretenimiento",
+   "description": "'Doomsday' lidera con 995.453 tuits y Marvel, Secret Wars, Thor y Loki aparecen juntos en el top de X Colombia durante 6 horas. Reseñas y finales explicados superan 1 M de vistas en YouTube (contenido global, no colombiano).",
+   "why_now": "Estreno reciente de la película; vienen spoilers y análisis.",
+   "brand_angle": "Humor de 'el hogar contraataca' o 'ensamble de herramientas' con cuidado de no usar IP de Marvel sin licencia; mejor reaccionar al meme sin imágenes de la película.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 4865113,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de 1,2 a 1,5 M de vistas; 'Doomsday' con 995.453 tuits en X Colombia",
+    "source": "Videos de YouTube y x_trends de signals.json del 17-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=NK4do74B6KQ",
+     "platform": "YouTube",
+     "author": "Pro Resumen",
+     "date": null,
+     "description": "Pro Resumen: recap de Avengers Doomsday (publicado hace 1 día respecto al 17-dic)",
+     "engagement": "1.375.909 vistas",
+     "reach": 1375909,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=mfgLIVLP3Mg",
+     "platform": "YouTube",
+     "author": "New Rockstars",
+     "date": null,
+     "description": "New Rockstars: final explicado (publicado hace 16 h respecto al 17-dic)",
+     "engagement": "1.548.363 vistas",
+     "reach": 1548363,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lYFSd4u0hlw",
+     "platform": "YouTube",
+     "author": "The Top Comics",
+     "date": null,
+     "description": "The Top Comics: reseña con spoilers (publicado hace 21 h respecto al 17-dic)",
+     "engagement": "1.248.108 vistas",
+     "reach": 1248108,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lBWLvmi4hTY",
+     "platform": "YouTube",
+     "author": "FilmSelect",
+     "date": null,
+     "description": "FilmSelect: clip de la película (publicado hace 5 días respecto al 17-dic)",
+     "engagement": "692.733 vistas",
+     "reach": 692733,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "sandra-ramirez-jep",
+   "title": "JEP lleva a juicio a Sandra Ramírez",
+   "topic": "política",
+   "description": "La JEP remitió a Sandra Ramírez a la Unidad de Investigación por violencia sexual y reclutamiento de menores. 'Sandra Ramírez' está 6/6 horas en X.",
+   "why_now": "Decisión de la JEP de ayer.",
+   "brand_angle": "Tema judicial sensible: evitar.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "subiendo",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 201811,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Hasta 97 mil vistas por video en YouTube",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones) — ejemplos del 16-dic, dentro de la ventana de 72 h; 'Sandra Ramírez' (21.042 tuits) y 'Cámara de Representantes' siguen en el top de X el 17-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=4ArwnnV97G8",
+     "platform": "YouTube",
+     "author": "Vicky Dávila Digital",
+     "date": null,
+     "description": "Vicky Dávila Digital (publicado hace 17 h)",
+     "engagement": "97.349 vistas",
+     "reach": 97349,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=j-3BE45xf9M",
+     "platform": "YouTube",
+     "author": "El Control con María Andrea Nieto",
+     "date": null,
+     "description": "El Control con María Andrea (publicado hace 17 h)",
+     "engagement": "81.315 vistas",
+     "reach": 81315,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FAlk_CfxoiM",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": null,
+     "description": "Blu Radio: JEP remite a Sandra Ramírez (publicado hace 21 h)",
+     "engagement": "12.809 vistas",
+     "reach": 12809,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=oUdv9GAKfUg",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": null,
+     "description": "Noticias Caracol: decisión de la JEP (publicado hace 22 h)",
+     "engagement": "10.338 vistas",
+     "reach": 10338,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "colombia-mayor-pago-doble",
+   "title": "Colombia Mayor: pago doble antes de Navidad",
+   "topic": "economía",
+   "description": "El Gobierno anunció un giro doble del subsidio Colombia Mayor desde el 23 de diciembre para 2,8 millones de adultos mayores (Caracol Radio, El Tiempo, Portafolio). Está en Google Trends (500+) y los videos de fechas de pago suman decenas de miles de vistas.",
+   "why_now": "Anuncio del 17-dic; el giro llega justo antes de Nochebuena.",
+   "brand_angle": "Anuncio de gobierno: sensible políticamente. Solo útil como contexto de consumo (hogares mayores con más liquidez en Navidad); no vincular la marca al anuncio.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "precaución",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 5,
+    "authors": 4,
+    "potential_reach": 62512,
+    "basis": "muestra",
+    "search_volume": "500+",
+    "visible_engagement": "Video más visto: 47 mil vistas",
+    "source": "Videos de YouTube de signals.json del 17-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=0Gr87Qlg9sM",
+     "platform": "YouTube",
+     "author": "Consulta Ciudadana Colombia",
+     "date": null,
+     "description": "Consulta Ciudadana Colombia: pago de diciembre (publicado hace 17 h respecto al 17-dic)",
+     "engagement": "47.080 vistas",
+     "reach": 47080,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CrJPEEkVlTM",
+     "platform": "YouTube",
+     "author": "Jey Te Informa",
+     "date": null,
+     "description": "Jey Te Informa: fecha de pago (publicado Transmitido hace 1 h respecto al 17-dic)",
+     "engagement": "3.149 vistas",
+     "reach": 3149,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DI0IjGa56os",
+     "platform": "YouTube",
+     "author": "Mario Cardona Mas Familias",
+     "date": null,
+     "description": "Mario Cardona Mas Familias: fecha oficial de pago (publicado Transmitido hace 1 h respecto al 17-dic)",
+     "engagement": "4.256 vistas",
+     "reach": 4256,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SGeUBfWRnP8",
+     "platform": "YouTube",
+     "author": "Consulta Ciudadana Colombia",
+     "date": null,
+     "description": "Consulta Ciudadana Colombia: aviso urgente (publicado Transmitido hace 35 min respecto al 17-dic)",
+     "engagement": "5.954 vistas",
+     "reach": 5954,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=l2-5lQAxRwQ",
+     "platform": "YouTube",
+     "author": "Abelardo De La Espriella",
+     "date": null,
+     "description": "Canal de Abelardo De La Espriella: pago doble (publicado hace 1 h respecto al 17-dic)",
+     "engagement": "2.073 vistas",
+     "reach": 2073,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "relevo-noticias-caracol",
+   "title": "Relevo en Noticias Caracol: Ana Milena Gutiérrez y Andreina Solórzano",
+   "topic": "entretenimiento",
+   "description": "Tras la despedida de María Lucía Fernández, Noticias Caracol anunció a Ana Milena Gutiérrez y Andreina Solórzano en el prime (Caracol TV, El Espectador). La búsqueda tiene 500+ en Google Trends.",
+   "why_now": "Anuncio y primera emisión del 17-dic.",
+   "brand_angle": "Poco ángulo de marca; sin relación con el hogar.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "segura",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 10865,
+    "basis": "muestra",
+    "search_volume": "500+",
+    "visible_engagement": "Videos de 2 a 8 mil vistas",
+    "source": "Videos de YouTube de signals.json del 17-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=tGk8Im81fD0",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": null,
+     "description": "Noticias Caracol: llegada de las nuevas presentadoras (publicado hace 3 h respecto al 17-dic)",
+     "engagement": "2.372 vistas",
+     "reach": 2372,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=dyXI1cReZFQ",
+     "platform": "YouTube",
+     "author": "Mayans Magazine",
+     "date": null,
+     "description": "Mayans Magazine: ¿quién reemplaza a Malú? (publicado hace 1 día respecto al 17-dic)",
+     "engagement": "8.493 vistas",
+     "reach": 8493,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-casa",
+   "title": "Decoración navideña de la casa",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "Vlogs de decorar sala y árbol lideran la categoría: 200 mil vistas en 'Decorando mi casa' y 17 mil en una sala 'cozy & elegant'. Homecenter tiene página de Navidad y catálogo digital.",
+   "why_now": "Últimos días para decorar antes de Nochebuena; autocompletar 'decoración navidad falabella' es nuevo hoy. En el signals del 17-dic, Jamar y Metro empujan ofertas y novenas; Homecenter es mencionado en video de 'Exempleados de Homecenter alertan' (6 vistas, sin tracción).",
+   "opportunity": "Guía de 'decora tu sala por menos de X' con productos del catálogo Navidad.",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 224046,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Hasta 200.879 vistas",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=FOStnmSDaCo",
+     "platform": "YouTube",
+     "author": "Ismael Sánchez",
+     "date": null,
+     "description": "Decorando mi casa (publicado hace 5 días)",
+     "engagement": "200.879 vistas",
+     "reach": 200879,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
+     "platform": "YouTube",
+     "author": "Casa Cristalia",
+     "date": null,
+     "description": "Casa Cristalia: sala navideña (publicado hace 6 días)",
+     "engagement": "17.160 vistas",
+     "reach": 17160,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vie3VP6ii7Q",
+     "platform": "YouTube",
+     "author": "Estefany V",
+     "date": null,
+     "description": "Árbol nuevo y momentos en familia (publicado hace 13 h)",
+     "engagement": "1.320 vistas",
+     "reach": 1320,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DVHrs0QnFUE",
+     "platform": "YouTube",
+     "author": "Los Travelnautas",
+     "date": null,
+     "description": "Casas decoradas del sur de Cali (publicado hace 6 días)",
+     "engagement": "4.687 vistas",
+     "reach": 4687,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/content/navidad-homecenter/",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Página de Navidad de Homecenter",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "coleccion-mawisa-homecenter",
+   "title": "Colección Mawisa en Homecenter",
+   "subcategory": "decoración",
+   "conversation_type": "producto",
+   "description": "Video de Homecenter Colombia sobre la colección Mawisa (inspiración ancestral) suma 314 mil vistas; una arquitecta lo comenta en 'lo que está haciendo Homecenter me sorprendió'.",
+   "why_now": "Lanzamiento hace 6 días con alcance orgánico alto.",
+   "opportunity": "Reciclar el video en Reels y mostrar cómo combinarla en sala y comedor.",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 315705,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "314.815 vistas en el video de lanzamiento",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=zBtQhOxgmsY",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": null,
+     "description": "Homecenter: nueva colección Mawisa (publicado hace 6 días)",
+     "engagement": "314.815 vistas",
+     "reach": 314815,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BkUoHrOtZ44",
+     "platform": "YouTube",
+     "author": "Arquitecta Fran · Colombia",
+     "date": null,
+     "description": "Arquitecta Fran: lo que hace Homecenter (publicado hace 1 día)",
+     "engagement": "890 vistas",
+     "reach": 890,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "eficiencia-energetica-hogar",
+   "title": "Ahorro de energía y riesgo de apagón",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "recomendación",
+   "description": "Noticias Caracol reporta alerta por crecimiento de la demanda de energía ante riesgo de apagón (23 mil vistas).",
+   "why_now": "Alerta de demanda energética reportada hoy.",
+   "opportunity": "Contenido de ahorro: bombillos LED, neveras eficientes, lámparas solares.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 23591,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "23.591 vistas",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=bYZTATnnE8I",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": null,
+     "description": "Noticias Caracol: demanda energética y riesgo de apagón (publicado hace 3 días)",
+     "engagement": "23.591 vistas",
+     "reach": 23591,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "herramientas-precio-calidad",
+   "title": "Herramientas: baratas vs. calidad",
+   "subcategory": "herramientas",
+   "conversation_type": "experiencia de compra",
+   "description": "'Compré las herramientas más baratas de Bogotá' suma 30 mil vistas; autocompletar muestra 'mejor taladro de impacto calidad precio' y 'taladro inalámbrico makita'.",
+   "why_now": "Regalos de Navidad y obras de fin de año.",
+   "opportunity": "Comparativo de taladros por rango de precio.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 30085,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "30.084 vistas",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=ZmJCdd4q8w0",
+     "platform": "YouTube",
+     "author": "Modo Brandon",
+     "date": null,
+     "description": "Modo Brandon: herramientas más baratas de Bogotá (publicado hace 4 días)",
+     "engagement": "30.084 vistas",
+     "reach": 30084,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cBw6soOzubg",
+     "platform": "YouTube",
+     "author": "Alerta Canasta",
+     "date": null,
+     "description": "Alerta Canasta: Makita en Colombia (publicado hace 1 día)",
+     "engagement": "1 vistas",
+     "reach": 1,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "plantas-interior-jardin",
+   "title": "Plantas de interior y jardines",
+   "subcategory": "jardinería",
+   "conversation_type": "idea",
+   "description": "Videos de jardines (20 mil vistas) y anturios; autocompletar nuevo: 'plantas de interior que no sean tóxicas para gatos'.",
+   "why_now": "Plantas como regalo y decoración de Navidad.",
+   "opportunity": "Guía de plantas seguras para mascotas con materas.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 25200,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "20.884 vistas",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=p8q_FxnF1sc",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": null,
+     "description": "Aventura Paisajística: jardín más hermoso (publicado hace 1 día)",
+     "engagement": "20.884 vistas",
+     "reach": 20884,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DW7vRQDq-Vw",
+     "platform": "YouTube",
+     "author": "Señoras de las Plantas",
+     "date": null,
+     "description": "Señoras de las Plantas: Anthurium (publicado hace 3 días)",
+     "engagement": "3.035 vistas",
+     "reach": 3035,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=z05kauJjAN4",
+     "platform": "YouTube",
+     "author": "TvAgro",
+     "date": null,
+     "description": "TvAgro: plantas en la sabana de Bogotá (publicado hace 1 día)",
+     "engagement": "1.281 vistas",
+     "reach": 1281,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "remodelar-sin-obra-bajo-costo",
+   "title": "Remodelar sin obra y a bajo costo",
+   "subcategory": "remodelación",
+   "conversation_type": "tutorial",
+   "description": "Autocompletar de Google y YouTube: 'remodelar cocina sin obra', 'baño con láminas PVC', 'baño con pintura'. Los videos de YouTube de hoy tienen poco alcance.",
+   "why_now": "Remodelaciones de fin de año con prima. Hoy son nuevas en el autocompletar: 'quiero remodelar mi baño', 'remodelar baño antiguo', 'remodelar baño sodimac' y 'remodelar apartamento'.",
+   "opportunity": "Tutorial de remodelar baño o cocina sin romper.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 236,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos con 8 a 123 vistas; la señal fuerte es el autocompletar",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=MvdmSXZVhH8",
+     "platform": "YouTube",
+     "author": "Gabriel Obrien",
+     "date": null,
+     "description": "Flipping en Belén, Medellín (publicado hace 1 día)",
+     "engagement": "105 vistas",
+     "reach": 105,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MXsmeWyhDys",
+     "platform": "YouTube",
+     "author": "Una familia, mil raíces",
+     "date": null,
+     "description": "Renovación de apartamento (publicado hace 5 días)",
+     "engagement": "123 vistas",
+     "reach": 123,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=TygK6dKTB8E",
+     "platform": "YouTube",
+     "author": "CONSTRUCCION E INGENIERIA SINERKIA",
+     "date": null,
+     "description": "Construye y remodela en Colombia (publicado hace 4 días)",
+     "engagement": "8 vistas",
+     "reach": 8,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "hagalo-usted-mismo-muebles",
+   "title": "DIY: mueble para esconder la basura",
+   "subcategory": "DIY",
+   "conversation_type": "tutorial",
+   "description": "Video de Hágalo Usted Mismo con Sodimac sobre esconder un contenedor con un mueble de madera, 24 mil vistas.",
+   "why_now": "Alcance de 6 días.",
+   "opportunity": "Serie corta de DIY con materiales de la tienda.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 24947,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "24.947 vistas",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=THaWT5kT7x0",
+     "platform": "YouTube",
+     "author": "Hágalo Usted Mismo con Sodimac",
+     "date": null,
+     "description": "Hágalo Usted Mismo con Sodimac (publicado hace 6 días)",
+     "engagement": "24.947 vistas",
+     "reach": 24947,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "jardin-vertical-balcon",
+   "title": "Jardín vertical para balcón y materas en concreto",
+   "subcategory": "jardinería",
+   "conversation_type": "idea",
+   "description": "Nuevas búsquedas del 17-dic: 'jardín vertical para balcón', 'jardín vertical DIY con botellas', 'materas en concreto' y 'plantas de interior no tóxicas para gatos'.",
+   "why_now": "Búsquedas nuevas hoy en el autocompletar.",
+   "opportunity": "Contenido 'jardín vertical de balcón en un fin de semana' con materas y soportes.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 29720,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de jardinería de 3 mil y 26 mil vistas (contexto; no tratan jardines verticales) más búsquedas nuevas en autocompletar",
+    "source": "Videos de YouTube de signals.json del 17-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=p8q_FxnF1sc",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": null,
+     "description": "Aventura Paisajística: el jardín más hermoso de Colombia (publicado hace 2 días respecto al 17-dic)",
+     "engagement": "26.523 vistas",
+     "reach": 26523,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DW7vRQDq-Vw",
+     "platform": "YouTube",
+     "author": "Señoras de las Plantas",
+     "date": null,
+     "description": "Señoras de las Plantas: Anthurium warocqueanum (publicado hace 5 días respecto al 17-dic)",
+     "engagement": "3.197 vistas",
+     "reach": 3197,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "luces-led-navidad",
+   "name": "Luces LED de Navidad",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Los videos de decoración navideña y alumbrados lideran YouTube.",
+   "strength": 4,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Homecenter tiene categoría de luces de Navidad; el video de decoración suma 200 mil vistas. Mercado Libre vino vacío hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Comparativo de luces cálidas vs. multicolor en la sala.",
+   "platforms": [
+    "YouTube",
+    "Web"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 266025,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=FOStnmSDaCo",
+     "platform": "YouTube",
+     "author": "Ismael Sánchez",
+     "date": null,
+     "description": "Decoración con luces (publicado hace 5 días)",
+     "engagement": "200.879 vistas",
+     "reach": 200879,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=llz8Bhiuw-A",
+     "platform": "YouTube",
+     "author": "VDVvamonosdeviaje",
+     "date": null,
+     "description": "Alumbrado de Cali (publicado hace 7 días)",
+     "engagement": "65.146 vistas",
+     "reach": 65146,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat4130001/luces-de-navidad/?cid=_lnd_1444938",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría de luces de Navidad",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "arboles-de-navidad",
+   "name": "Árboles de Navidad",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Videos de árbol nuevo y decoración; Homecenter lista varias marcas.",
+   "strength": 3,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Categoría activa de Navidad en Homecenter; vlogs de 'árbol nuevo'."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cómo armar el árbol en 5 minutos.",
+   "platforms": [
+    "YouTube",
+    "Web"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 18480,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=vie3VP6ii7Q",
+     "platform": "YouTube",
+     "author": "Estefany V",
+     "date": null,
+     "description": "Árbol nuevo y decoración en familia (publicado hace 13 h)",
+     "engagement": "1.320 vistas",
+     "reach": 1320,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vXXEhttJS9g",
+     "platform": "YouTube",
+     "author": "Casa Cristalia",
+     "date": null,
+     "description": "Sala navideña (publicado hace 6 días)",
+     "engagement": "17.160 vistas",
+     "reach": 17160,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat40002/navidad/?cid=vtrhom1008670",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría Navidad",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "pato-chismoso-adorno",
+   "name": "Adorno 'pato chismoso' para el pesebre",
+   "subcategory": "decoración",
+   "signal": "viral",
+   "why_trending": "Latina Noticias lo reporta como nuevo adorno que 'arrasa' y se agota.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Nota de prensa dice que se agota; sin datos de ventas."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Humor: buscar un adorno similar en pesebres.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 17076,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=utiCG--uCmI",
+     "platform": "YouTube",
+     "author": "Latina Noticias",
+     "date": null,
+     "description": "Latina Noticias: el pato chismoso (publicado hace 1 día)",
+     "engagement": "17.076 vistas",
+     "reach": 17076,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "taladro-inalambrico",
+   "name": "Taladro inalámbrico",
+   "subcategory": "herramientas",
+   "signal": "en crecimiento",
+   "why_trending": "Autocompletar: 'mejor taladro de impacto calidad precio', 'taladro inalámbrico makita'.",
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Búsquedas de 'precio' y 'calidad precio' en autocompletar; video de herramientas con 30 mil vistas."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Taladro por presupuesto.",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 30085,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=ZmJCdd4q8w0",
+     "platform": "YouTube",
+     "author": "Modo Brandon",
+     "date": null,
+     "description": "Herramientas baratas de Bogotá (publicado hace 4 días)",
+     "engagement": "30.084 vistas",
+     "reach": 30084,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cBw6soOzubg",
+     "platform": "YouTube",
+     "author": "Alerta Canasta",
+     "date": null,
+     "description": "Makita en Colombia (publicado hace 1 día)",
+     "engagement": "1 vistas",
+     "reach": 1,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "laminas-pvc-pared-bano",
+   "name": "Láminas de PVC para baño y cocina",
+   "subcategory": "remodelación",
+   "signal": "en crecimiento",
+   "why_trending": "Autocompletar: 'remodelar baño con láminas pvc' en Google y YouTube.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsquedas 'remodelar baño con pvc' en YouTube y Google; sin videos con alcance hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Antes y después de un baño con PVC.",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 228,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=MvdmSXZVhH8",
+     "platform": "YouTube",
+     "author": "Gabriel Obrien",
+     "date": null,
+     "description": "Remodelación flipping (publicado hace 1 día)",
+     "engagement": "105 vistas",
+     "reach": 105,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MXsmeWyhDys",
+     "platform": "YouTube",
+     "author": "Una familia, mil raíces",
+     "date": null,
+     "description": "Renovación de apartamento (publicado hace 5 días)",
+     "engagement": "123 vistas",
+     "reach": 123,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "plantas-y-materas",
+   "name": "Plantas de interior y materas",
+   "subcategory": "jardinería",
+   "signal": "en crecimiento",
+   "why_trending": "Autocompletar nuevo: 'materas elegantes', 'plantas de interior altas'.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsquedas 'materas bogota' y 'materas para orquideas' nuevas hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "5 plantas seguras para gatos.",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 25200,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=p8q_FxnF1sc",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": null,
+     "description": "Jardín en Colombia (publicado hace 1 día)",
+     "engagement": "20.884 vistas",
+     "reach": 20884,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DW7vRQDq-Vw",
+     "platform": "YouTube",
+     "author": "Señoras de las Plantas",
+     "date": null,
+     "description": "Anthurium (publicado hace 3 días)",
+     "engagement": "3.035 vistas",
+     "reach": 3035,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=z05kauJjAN4",
+     "platform": "YouTube",
+     "author": "TvAgro",
+     "date": null,
+     "description": "Plantas en la sabana (publicado hace 1 día)",
+     "engagement": "1.281 vistas",
+     "reach": 1281,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "lamparas-solares-exterior",
+   "name": "Lámparas solares",
+   "subcategory": "mejoramiento del hogar",
+   "signal": "en crecimiento",
+   "why_trending": "'lámpara solar' es búsqueda nueva; riesgo de apagón impulsa ahorro.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Autocompletar nuevo 'lámpara solar'; alerta de demanda energética."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Iluminar el jardín sin gastar energía.",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 23591,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=bYZTATnnE8I",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": null,
+     "description": "Demanda de energía y apagón (publicado hace 3 días)",
+     "engagement": "23.591 vistas",
+     "reach": 23591,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "freidoras-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Autocompletar: 'horno air fryer', 'mejor horno con freidora de aire'.",
+   "drivers": [
+    "Búsquedas calidad-precio",
+    "Recetas navideñas"
+   ],
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'precio freidora de aire' y 'mejor freidora de aire' en autocompletar Nuevo en autocompletar del 17-dic: 'mejor freidora de aire para 2 personas' y 'precio freidora de aire cecotec'."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Recetas navideñas en freidora.",
+   "platforms": [
+    "Google",
+    "YouTube",
+    "Web"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 529,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=lliyHt73dSk",
+     "platform": "YouTube",
+     "author": "El Genio Temporal",
+     "date": null,
+     "description": "El Genio Temporal: después de la freidora (publicado hace 1 día)",
+     "engagement": "524 vistas",
+     "reach": 524,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=EYVvh3Dq1iw",
+     "platform": "YouTube",
+     "author": "Vida Healty",
+     "date": null,
+     "description": "Empanadas en freidora (publicado hace 1 día)",
+     "engagement": "5 vistas",
+     "reach": 5,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat10408/freidoras-de-aire-y-air-fryer/?cid=cat10220023ftg",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría de freidoras",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "neveras-bajo-consumo",
+   "name": "Neveras no frost de bajo consumo",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "'neveras en promoción' y 'precio nevera lg' en autocompletar; alerta de energía.",
+   "drivers": [
+    "Ahorro de energía",
+    "Promociones de fin de año"
+   ],
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Promoción de $150.000 de descuento con CMR en compras mayores a $1.699.900 hasta 03/01/2027 en Homecenter Nuevo del 17-dic: 'nevera pequeña'."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cómo leer la etiqueta de consumo.",
+   "platforms": [
+    "Google",
+    "YouTube",
+    "Web"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 23625,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=uMTqJUQb2rU",
+     "platform": "YouTube",
+     "author": "Electrolux Colombia",
+     "date": null,
+     "description": "Electrolux: nevecón no frost (publicado hace 7 días)",
+     "engagement": "34 vistas",
+     "reach": 34,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=bYZTATnnE8I",
+     "platform": "YouTube",
+     "author": "Noticias Caracol",
+     "date": null,
+     "description": "Demanda de energía (publicado hace 3 días)",
+     "engagement": "23.591 vistas",
+     "reach": 23591,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat50004208/neveras-y-nevecones-refrigeracion-vacaciones/",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Neveras y nevecones",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "lavadoras-y-lavadora-secadora",
+   "name": "Lavadoras y lavadora-secadora",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "'lavadoras en promoción', 'lavadora secadora lg' y 'precio lavadoras alkosto' en autocompletar.",
+   "drivers": [
+    "Promociones",
+    "Fallas de puerta",
+    "Espacio en apartamentos"
+   ],
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Búsquedas 'precio lavadoras alkosto' Nuevo en autocompletar del 17-dic: 'lavadora electrolux', 'lavadora secadora lg' y 'mejor secadora calidad precio bomba de calor'."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Guía de tamaño y fallas.",
+   "platforms": [
+    "Google",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 2929,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=0tZdwS0SRto",
+     "platform": "YouTube",
+     "author": "REFRILAVADORAS",
+     "date": null,
+     "description": "Refrilavadoras: lavadora Samsung (publicado hace 3 días)",
+     "engagement": "2.582 vistas",
+     "reach": 2582,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=eFvjXtTbih0",
+     "platform": "YouTube",
+     "author": "TCL Colombia",
+     "date": null,
+     "description": "TCL Colombia: lavadora (publicado hace 5 días)",
+     "engagement": "347 vistas",
+     "reach": 347,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "aire-acondicionado-inverter",
+   "name": "Aire acondicionado",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "'precio aire acondicionado olimpo' y 'aire acondicionado bogota' en autocompletar.",
+   "drivers": [
+    "Ahorro de energía"
+   ],
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsquedas de precio"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Cuánta energía consume.",
+   "platforms": [
+    "Google"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de signals.json del 16-dic (sin chrome.json; búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat10374/electrohogar-tecnologia-y-climatizacion/?cid=_lnd_1302667",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Electrohogar y climatización",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Guía de decoración navideña por presupuesto",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Tu sala lista para Nochebuena en 3 pasos",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Intro con luces que se encienden de golpe",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Reel con luces, árbol y adornos del catálogo.",
+   "products_to_feature": [
+    "Luces LED",
+    "Árboles"
+   ],
+   "timing": "Hoy",
+   "why": "Navidad domina YouTube.",
+   "trend_ids": [
+    "navidad-en-casa-colombia",
+    "decoracion-navidena-casa"
+   ],
+   "product_ids": [
+    "luces-led-navidad",
+    "arboles-de-navidad"
+   ]
+  },
+  {
+   "title": "Ahorra energía en casa",
+   "priority": "alta",
+   "format": "carrusel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "Alerta de apagón: 5 ajustes en tu casa",
+   "description": "Neveras eficientes, LED y lámparas solares.",
+   "products_to_feature": [
+    "Neveras",
+    "Lámparas solares"
+   ],
+   "timing": "Esta semana",
+   "why": "Alerta de demanda energética.",
+   "trend_ids": [
+    "eficiencia-energetica-hogar"
+   ],
+   "product_ids": [
+    "neveras-bajo-consumo",
+    "lamparas-solares-exterior"
+   ]
+  },
+  {
+   "title": "Recetas navideñas en freidora de aire",
+   "priority": "media",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hook": "Cena navideña sin horno",
+   "description": "Tres recetas rápidas.",
+   "products_to_feature": [
+    "Freidoras de aire"
+   ],
+   "timing": "Antes del 24 de diciembre",
+   "why": "Búsquedas de precio.",
+   "trend_ids": [
+    "navidad-en-casa-colombia"
+   ],
+   "product_ids": [
+    "freidoras-de-aire"
+   ]
+  },
+  {
+   "title": "Colección Mawisa: cómo combinarla",
+   "priority": "media",
+   "format": "Reel",
+   "channels": [
+    "Instagram"
+   ],
+   "hook": "Mawisa en tu sala",
+   "description": "Reutilizar el video de lanzamiento.",
+   "products_to_feature": [
+    "Colección Mawisa"
+   ],
+   "timing": "Esta semana",
+   "why": "314 mil vistas.",
+   "trend_ids": [
+    "coleccion-mawisa-homecenter"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "Taladro por presupuesto",
+   "priority": "media",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "YouTube"
+   ],
+   "hook": "¿Taladro barato o bueno?",
+   "description": "Comparativo.",
+   "products_to_feature": [
+    "Taladro inalámbrico"
+   ],
+   "timing": "Esta semana",
+   "why": "Búsquedas calidad-precio.",
+   "trend_ids": [
+    "herramientas-precio-calidad"
+   ],
+   "product_ids": [
+    "taladro-inalambrico"
+   ]
+  },
+  {
+   "title": "Plantas seguras para gatos",
+   "priority": "baja",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "¿Tu planta es tóxica para tu gato?",
+   "description": "Cinco plantas seguras con materas.",
+   "products_to_feature": [
+    "Plantas",
+    "Materas"
+   ],
+   "timing": "Antes de Navidad",
+   "why": "Búsqueda nueva.",
+   "trend_ids": [
+    "plantas-interior-jardin"
+   ],
+   "product_ids": [
+    "plantas-y-materas"
+   ]
+  },
+  {
+   "title": "Remodelar el baño sin obra negra",
+   "priority": "media",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Tu baño de hace 20 años, renovado en un fin de semana",
+   "description": "Antes y después de un baño con láminas, grifería y pintura, con lista de materiales.",
+   "products_to_feature": [
+    "Láminas PVC para pared de baño"
+   ],
+   "timing": "Esta semana; el interés de enero en remodelación arranca ahora",
+   "why": "'quiero remodelar mi baño' y 'remodelar baño antiguo' son nuevas hoy en el autocompletar.",
+   "trend_ids": [
+    "remodelar-sin-obra-bajo-costo"
+   ],
+   "product_ids": [
+    "laminas-pvc-pared-bano"
+   ]
+  }
+ ],
+ "methodology": "AVISO: el 18-dic no existía data/raw/2026-12-18/ (ni signals.json ni chrome.json). Usé el signals.json del 17-dic (recolectado 11:54 a. m. del 17-dic; Google Trends, X, YouTube, autocompletar; Mercado Libre vino vacío), dentro de la ventana de 72 h; las vistas son las de ese momento y no se actualizaron. Complementé con WebSearch: confirmó titulares de la semana (Cuba, Presupuesto 2027, final de la Liga) y las páginas de Navidad de Homecenter, pero las búsquedas site: de TikTok/Instagram/Facebook no devolvieron publicaciones, por lo que todos los ejemplos son de YouTube (y algunos de Web/Prensa heredados del 17-dic). Los items 'ley-rescate-fiscal-congreso' y 'sandra-ramirez-jep', y gran parte de productos y línea blanca, conservan ejemplos del signals del 16-dic (todavía vigentes en X el 17-dic). Los items sin ejemplos son señales solo de autocompletar. Los precios no se verificaron. Las métricas son de la muestra de YouTube, no del universo de la conversación."
+}
