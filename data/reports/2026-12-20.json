@@ -1,0 +1,1245 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T10:15:00-05:00",
+ "headline": "Navidad domina el hogar: decoración de última hora y freidoras de aire para las visitas, mientras la política y el fútbol copan lo nacional.",
+ "summary": [
+  "Hoy no hubo señales del día (ni signals.json ni chrome.json): el reporte usa las señales del 19/12 y búsquedas, solo con YouTube y prensa como ejemplos.",
+  "Lo nacional lo mueven la política (Angie Rodríguez, reforma tributaria y 4x1.000), MasterChef Celebrity y el fútbol europeo; la política va como 'evitar'.",
+  "Para Homecenter, la decoración navideña y la cocina de visitas son las oportunidades más claras.",
+  "En línea blanca, freidoras y lavadoras tienen señal de compra alta; neveras y estufas solo tienen señal de búsqueda.",
+  "La conversación de precio bajo (Ara, Temu, bodegas) pide contenido comparativo."
+ ],
+ "national_trends": [
+  {
+   "id": "angie-rodriguez-petro",
+   "title": "Angie Rodríguez y el caso Petro en EE. UU.",
+   "topic": "política",
+   "description": "Los medios reportan que Angie Rodríguez viajó a EE. UU. y sería testigo en un proceso contra el presidente Gustavo Petro. Estuvo 6 de las últimas 6 horas en el top de X (mejor puesto: 3).",
+   "why_now": "Titulares sobre la devolución de su visa y su viaje a EE. UU. dominaron YouTube y X el 18 y 19 de diciembre.",
+   "brand_angle": "Tema político: no es para marcas ni para Homecenter. Solo monitorear que ningún contenido de la marca quede cerca.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube",
+    "X"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 5,
+    "authors": 5,
+    "potential_reach": 615486,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de Blu Radio con 414.688 vistas; 17.926 tuits en X según el listado de tendencias",
+    "source": "Videos de YouTube de la semana en data/raw/2026-12-19/signals.json (muestra; no hubo señales de TikTok/Instagram/Facebook hoy)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=fIATOVFyyf0",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": "2026-12-19",
+     "description": "Angie Rodríguez, protegida por EE. UU.: lo que revela Felipe Zuleta sobre Petro",
+     "engagement": "414.688 vistas",
+     "reach": 414688,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xQwzT2yH5sw",
+     "platform": "YouTube",
+     "author": "RED MÁS Noticias",
+     "date": "2026-12-19",
+     "description": "Decisión de Angie Rodríguez cambia todo para Petro",
+     "engagement": "87.112 vistas",
+     "reach": 87112,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MMVNSiwZaRs",
+     "platform": "YouTube",
+     "author": "LA FM Colombia",
+     "date": "2026-12-19",
+     "description": "Le devuelven la visa a Angie Rodríguez",
+     "engagement": "84.139 vistas",
+     "reach": 84139,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=rer9oK1Txd0",
+     "platform": "YouTube",
+     "author": "Eduard The Rex",
+     "date": "2026-12-19",
+     "description": "Directo sobre la declaración de Angie Rodríguez en EE. UU.",
+     "engagement": "4.086 vistas",
+     "reach": 4086,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=NYAUgIfI3H4",
+     "platform": "YouTube",
+     "author": "Caracol Radio",
+     "date": "2026-12-19",
+     "description": "Angie Rodríguez viajó a EE. UU. y sería testigo en proceso contra Petro",
+     "engagement": "10.291 vistas",
+     "reach": 10291,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "reforma-tributaria-4x1000",
+   "title": "Reforma tributaria y 4x1.000 en el Congreso",
+   "topic": "economía",
+   "description": "El Congreso discute la reforma tributaria y la exención del 4x1.000 entre cuentas del mismo titular. 'Congreso' fue la tendencia #4 de X durante 7 horas y '4x1000' aparece en Google Trends.",
+   "why_now": "El Universal (17/12) reporta artículos aún pendientes de votación; los medios dicen que la reforma debe aprobarse antes del 20 de diciembre.",
+   "brand_angle": "Interés de bolsillo para el consumidor antes de Navidad. Una marca puede hablar de ahorro o cuotas sin tomar partido político.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "precaución",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 1,
+    "potential_reach": 40563,
+    "basis": "muestra",
+    "search_volume": "1000+",
+    "visible_engagement": "Plenarias del Congreso con 19.182 y 21.381 vistas; 'Congreso' con 60.166 tuits en X",
+    "source": "Videos de YouTube de la semana en data/raw/2026-12-19/signals.json (muestra; no hubo señales de TikTok/Instagram/Facebook hoy); Google Trends 4x1000"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=_juRoiLaAW8",
+     "platform": "YouTube",
+     "author": "Canal Congreso Colombia",
+     "date": "2026-12-18",
+     "description": "Plenaria de la Cámara, sesión extraordinaria del 18/12",
+     "engagement": "19.182 vistas",
+     "reach": 19182,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=rO0DYkHXIVk",
+     "platform": "YouTube",
+     "author": "Canal Congreso Colombia",
+     "date": "2026-12-16",
+     "description": "Plenaria de la Cámara del 16/12",
+     "engagement": "21.381 vistas",
+     "reach": 21381,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.portafolio.co/economia/finanzas/cambios-en-el-4x1-000-aprueban-exencion-para-mover-dinero-entre-cuentas-del-mismo-titular-en-diferentes-bancos-508631",
+     "platform": "Prensa",
+     "author": "Portafolio.co",
+     "date": "2026-12-19",
+     "description": "Aprueban exención del 4x1.000 entre cuentas del mismo titular",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.eluniversal.com.co/colombia/2026/12/17/reforma-tributaria-las-decisiones-que-tomo-el-congreso-y-lo-que-falta/",
+     "platform": "Prensa",
+     "author": "El Universal",
+     "date": "2026-12-17",
+     "description": "Decisiones del Congreso en la reforma tributaria y lo que falta",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "masterchef-celebrity-final",
+   "title": "Final de MasterChef Celebrity Colombia 2026",
+   "topic": "entretenimiento",
+   "description": "El reality de Canal RCN llega a su final con los últimos finalistas. '#MasterChefCelebrityColombia' estuvo 4 horas en el top de X y 'ganador de masterchef celebrity colombia 2026' está en Google Trends.",
+   "why_now": "La final es inminente y los canales de avances y chismes suben videos a diario.",
+   "brand_angle": "Cocina y electrodomésticos: la final es buen gancho para contenido de cocina con freidora, hornos y utensilios.",
+   "homecenter_fit": "medio",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "X"
+   ],
+   "hashtags": [
+    "#MasterChefCelebrityColombia"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 3,
+    "potential_reach": 208403,
+    "basis": "muestra",
+    "search_volume": "200+",
+    "visible_engagement": "Entrevista de Trapitos al Sol con 82.357 vistas; video de Canal RCN con 42.499",
+    "source": "Videos de YouTube de la semana en data/raw/2026-12-19/signals.json (muestra; no hubo señales de TikTok/Instagram/Facebook hoy); Google Trends"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=Q9IawkeKEDA",
+     "platform": "YouTube",
+     "author": "Trapitos al Sol Podcast",
+     "date": "2026-12-15",
+     "description": "Claudia Bahamón habla de MasterChef",
+     "engagement": "82.357 vistas",
+     "reach": 82357,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=pF54oVZ4IlE",
+     "platform": "YouTube",
+     "author": "Canal RCN",
+     "date": "2026-12-19",
+     "description": "Sebastián Villalobos y su expareja en MasterChef",
+     "engagement": "42.499 vistas",
+     "reach": 42499,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=JFUgkX87gyg",
+     "platform": "YouTube",
+     "author": "Canal RCN",
+     "date": "2026-12-15",
+     "description": "Tuto Patiño habla de la lesión que lo sacó del reality",
+     "engagement": "61.523 vistas",
+     "reach": 61523,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=u0RGuArQa2E",
+     "platform": "YouTube",
+     "author": "Mar TV",
+     "date": "2026-12-19",
+     "description": "Avance de la final de MasterChef Celebrity",
+     "engagement": "13.413 vistas",
+     "reach": 13413,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hySKVvQtUpw",
+     "platform": "YouTube",
+     "author": "Mar TV",
+     "date": "2026-12-18",
+     "description": "Avance sobre la ganadora",
+     "engagement": "13.050 vistas",
+     "reach": 13050,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "navidad-novenas-2026",
+   "title": "Novenas y Navidad 2026",
+   "topic": "cultura",
+   "description": "Con las novenas en curso, '#bitinovena' estuvo 6 horas en el top de X y los videos sobre Navidad en Colombia superan las decenas de miles de vistas.",
+   "why_now": "Faltan pocos días para el 24 y 25 de diciembre y la gente prepara casa, visitas y comida.",
+   "brand_angle": "Alto: decoración, visitas en casa, cocina y electrodomésticos para anfitriones.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube",
+    "X"
+   ],
+   "hashtags": [
+    "#bitinovena"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 121081,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "'Navidad en Colombia después de 5 años' con 39.529 vistas",
+    "source": "Videos de YouTube de la semana en data/raw/2026-12-19/signals.json (muestra; no hubo señales de TikTok/Instagram/Facebook hoy)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=wtsj25kxbaQ",
+     "platform": "YouTube",
+     "author": "Diego el quesos Romero",
+     "date": "2026-12-16",
+     "description": "Navidad en Colombia después de 5 años",
+     "engagement": "39.529 vistas",
+     "reach": 39529,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uY_6PMRhAls",
+     "platform": "YouTube",
+     "author": "VIEJERAS",
+     "date": "2026-12-19",
+     "description": "La Navidad de nuestra niñez",
+     "engagement": "23.226 vistas",
+     "reach": 23226,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CWd30OZdW7A",
+     "platform": "YouTube",
+     "author": "Paz y Bien Music",
+     "date": "2026-12-16",
+     "description": "Día 1 de la Novena de Navidad y Aguinaldos 2026",
+     "engagement": "19.905 vistas",
+     "reach": 19905,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=GNpawGGtgoo",
+     "platform": "YouTube",
+     "author": "Ana María B",
+     "date": "2026-12-13",
+     "description": "Vlogmas: decoré mi casa en Bucaramanga",
+     "engagement": "443 vistas",
+     "reach": 443,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "futbol-europeo-fin-de-semana",
+   "title": "Fútbol europeo del fin de semana",
+   "topic": "deportes",
+   "description": "Google Trends en Colombia lo domina el fútbol europeo: Manchester City–Hull (10.000+), Leverkusen–Frankfurt (1.000+), Valencia–Espanyol, Leeds–Fulham y Sassuolo–Parma (500+ cada uno).",
+   "why_now": "Fecha de sábado con varias ligas jugando a la vez.",
+   "brand_angle": "Solo sirve para contenido oportunista de 'reunión para ver el partido' (televisores, snacks); no hay una ventaja clara para Homecenter.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": "10000+",
+    "visible_engagement": "Solo volumen de búsquedas en Google Trends",
+    "source": "Google Trends Colombia 2026-12-19; no se vio ninguna publicación de redes"
+   },
+   "examples": [
+    {
+     "url": "https://www.espn.com.co/futbol/inglaterra/nota/_/id/17657315/manchester-city-vs-hull-city-premier-league-equipo-fecha-hora-y-tv-en-vivo",
+     "platform": "Prensa",
+     "author": "ESPN Colombia",
+     "date": "2026-12-19",
+     "description": "Manchester City vs. Hull City: fecha, hora y TV",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.marca.com/futbol/laliga-ea-sports/valencia-espanyol/2026/12/19/01_0101_20261219_191_177-directo.html",
+     "platform": "Prensa",
+     "author": "MARCA",
+     "date": "2026-12-19",
+     "description": "Valencia–Espanyol en directo",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-2026",
+   "title": "Decoración navideña: últimos días de compra",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "En el autocompletar aparecen 'decoración navidad 2026', 'decoración navidad 2026 tendencias', 'decoración sala navidad', 'decoración navidad puerta' y 'decoración navidad exterior'. Homecenter ya tiene una guía de inspiración navideña y la categoría de decoración de Navidad.",
+   "why_now": "Quedan días para el 24; la búsqueda pasa de inspiración a compra de última hora.",
+   "opportunity": "Contenido de decoración exprés (puerta, sala, exterior) con productos de la categoría Navidad de Homecenter.",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 24112,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Vlogmas de Ana María B con 443 vistas; autocompletar con varias variantes de 'decoración navidad 2026'",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=GNpawGGtgoo",
+     "platform": "YouTube",
+     "author": "Ana María B",
+     "date": "2026-12-13",
+     "description": "Vlogmas: decoré mi casa y compras navideñas",
+     "engagement": "443 vistas",
+     "reach": 443,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uY_6PMRhAls",
+     "platform": "YouTube",
+     "author": "VIEJERAS",
+     "date": "2026-12-19",
+     "description": "La Navidad de nuestra niñez",
+     "engagement": "23.226 vistas",
+     "reach": 23226,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YlPtPqvT3o0",
+     "platform": "YouTube",
+     "author": "estelasesencialeshome",
+     "date": "2026-12-19",
+     "description": "Rutina de mañana con toques navideños",
+     "engagement": "114 vistas",
+     "reach": 114,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/content/inspiracion-proyectos-hogar-navidad/",
+     "platform": "Prensa",
+     "author": "Homecenter",
+     "date": "2026-12-20",
+     "description": "Guía de inspiración navideña de Homecenter",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "hogar-barato-ara-temu-bodegas",
+   "title": "Hogar y electro a precio bajo: Ara, Temu y bodegas virales",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "experiencia de compra",
+   "description": "Videos de recorridos y comparativos de precios de hogar y tecnología en Tiendas Ara, la 'calle de Temu' en Barranquilla y una bodega viral de Bogotá.",
+   "why_now": "Diciembre: la gente compara precios para regalos y para la casa.",
+   "opportunity": "Comparativo transparente de precio y garantía en categorías clave frente a estas alternativas.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 89443,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Calle de Temu en Barranquilla con 48.086 vistas",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=SpSS4QtS0as",
+     "platform": "YouTube",
+     "author": "Salym Vlogs",
+     "date": "2026-12-14",
+     "description": "La calle de Temu en Barranquilla",
+     "engagement": "48.086 vistas",
+     "reach": 48086,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uWiXHodkqso",
+     "platform": "YouTube",
+     "author": "Itsjoancamilo y Cris Sin Limite",
+     "date": "2026-12-14",
+     "description": "La bodega más viral de Bogotá",
+     "engagement": "33.519 vistas",
+     "reach": 33519,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1M2cElARHuY",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": "2026-12-19",
+     "description": "Lo nuevo de Tiendas Ara: freidora de aire y hogar",
+     "engagement": "7.046 vistas",
+     "reach": 7046,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3TgHNSfS-mY",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": "2026-12-19",
+     "description": "Comparamos precios reales de hogar y tecnología en Ara",
+     "engagement": "1.300 vistas",
+     "reach": 1300,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "remodelar-apartamento-vis",
+   "title": "Remodelar apartamento pequeño y VIS a bajo costo",
+   "subcategory": "remodelación",
+   "conversation_type": "proyecto",
+   "description": "En Google aparecen 'remodelar apartamento vis' y 'remodelar apartamento pequeño'; 'remodelacion apto vis' es una búsqueda nueva. También 'remodelar cocina/baño sin obra', 'con pvc' y 'con poco dinero'.",
+   "why_now": "Las vacaciones de fin de año son el momento en que la gente planea y ejecuta remodelaciones.",
+   "opportunity": "Series de antes y después de bajo presupuesto (cocina y baño sin obra, láminas de PVC, pintura) con kits de producto.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 50055,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "'Así quedó mi nuevo hogar' con 49.895 vistas",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=x8BBdhq4OEI",
+     "platform": "YouTube",
+     "author": "Brago",
+     "date": "2026-12-17",
+     "description": "Así quedó mi nuevo hogar",
+     "engagement": "49.895 vistas",
+     "reach": 49895,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MvdmSXZVhH8",
+     "platform": "YouTube",
+     "author": "Gabriel Obrien",
+     "date": "2026-12-14",
+     "description": "Flipping en Belén Las Mercedes, Medellín",
+     "engagement": "160 vistas",
+     "reach": 160,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=4B7MRLx8Fuo",
+     "platform": "YouTube",
+     "author": "Lisdany Mira",
+     "date": "2026-12-15",
+     "description": "Primera jornada en la nueva casa",
+     "engagement": "3.276 vistas",
+     "reach": 3276,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "jardin-vertical-plantas-interior",
+   "title": "Jardín vertical y plantas de interior",
+   "subcategory": "jardinería",
+   "conversation_type": "idea",
+   "description": "Autocompletar: 'jardín vertical homecenter', 'jardín vertical artificial', 'plantas de interior poca luz', 'materas en concreto' y 'jardín vertical suculentas' (nuevas).",
+   "why_now": "Búsquedas de decoración verde para apartamentos pequeños.",
+   "opportunity": "Tutorial de jardín vertical para balcón o apartamento con productos de jardinería.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 31722,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video del jardín más hermoso de Colombia con 30.873 vistas",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=p8q_FxnF1sc",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": "2026-12-15",
+     "description": "¿Encontramos el jardín más hermoso de Colombia?",
+     "engagement": "30.873 vistas",
+     "reach": 30873,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Piw1h5ON8Po",
+     "platform": "YouTube",
+     "author": "Lo que Sabemos",
+     "date": "2026-12-16",
+     "description": "Wilson Loaiza y los secretos de un vivero rentable",
+     "engagement": "37 vistas",
+     "reach": 37,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "homecenter-conversacion-marca",
+   "title": "Conversación sobre Homecenter y Sodimac",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "experiencia de compra",
+   "description": "Videos recientes sobre la marca: redención de CMR Puntos en Homecenter.co, trabajo con artesanos colombianos, viviendas en Chocó y un tour por sus oficinas. 'taladro homecenter', 'closet homecenter' y 'mueble para tv homecenter' aparecen en autocompletar.",
+   "why_now": "Campañas de fin de año de la marca y sus aliados.",
+   "opportunity": "Amplificar la historia de artesanos y el uso de puntos CMR en canales propios.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 2499,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de 1.254 y 1.189 vistas",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=BkUoHrOtZ44",
+     "platform": "YouTube",
+     "author": "Arquitecta Fran · Colombia",
+     "date": "2026-12-16",
+     "description": "Lo que está haciendo Homecenter con los artesanos de Colombia",
+     "engagement": "1.254 vistas",
+     "reach": 1254,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=aVsh1oamjJk",
+     "platform": "YouTube",
+     "author": "CMR Puntos Colombia",
+     "date": "2026-12-19",
+     "description": "Redime tus CMR Puntos en Homecenter.co y su app",
+     "engagement": "1.189 vistas",
+     "reach": 1189,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yhiHM838f3o",
+     "platform": "YouTube",
+     "author": "Homecenter Colombia",
+     "date": "2026-12-19",
+     "description": "22 familias en Chocó tienen un hogar",
+     "engagement": "56 vistas",
+     "reach": 56,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "closets-y-muebles-tv",
+   "title": "Closets y muebles de TV",
+   "subcategory": "muebles",
+   "conversation_type": "producto",
+   "description": "Autocompletar: 'closet de melamina', 'closet armable', 'closet para bebés', 'mueble para tv flotante', 'mejor mueble para cocina'.",
+   "why_now": "Búsquedas de mueble antes de la mudanza o la llegada de visitas.",
+   "opportunity": "Guías de elección de material (melamina vs. madera) y armado.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 122,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Una sola publicación en la muestra",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=dp_U6PF1FGk",
+     "platform": "YouTube",
+     "author": "estelasesencialeshome",
+     "date": "2026-12-16",
+     "description": "Por fin me entregaron el mueble de la cocina",
+     "engagement": "122 vistas",
+     "reach": 122,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "arbol-y-luces-navidad",
+   "name": "Árboles y luces de Navidad",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Autocompletar con 'decoración navidad 2026' y variantes; Homecenter tiene categoría activa de decoración navideña.",
+   "strength": 4,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'decoración navidad 2026' y 'mejor decoración arbol de navidad' aparecen en el autocompletar de Google"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Montaje exprés de la sala en 60 segundos con luces y adornos.",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 23669,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de Navidad con decenas de miles de vistas",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=uY_6PMRhAls",
+     "platform": "YouTube",
+     "author": "VIEJERAS",
+     "date": "2026-12-19",
+     "description": "La Navidad de nuestra niñez",
+     "engagement": "23.226 vistas",
+     "reach": 23226,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=GNpawGGtgoo",
+     "platform": "YouTube",
+     "author": "Ana María B",
+     "date": "2026-12-13",
+     "description": "Decoré mi casa para Navidad",
+     "engagement": "443 vistas",
+     "reach": 443,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat4200036/decoracion-de-navidad/",
+     "platform": "Prensa",
+     "author": "Homecenter",
+     "date": "2026-12-20",
+     "description": "Categoría Decoración de Navidad de Homecenter",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "aspiradora-inalambrica",
+   "name": "Aspiradora inalámbrica",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "CMR Puntos destaca una aspiradora inalámbrica por 1.500 puntos; también 'pelos en el piso' y limpieza en vlogs de hogar.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Video promocional con redención por puntos; sin señal de búsqueda de precio en el autocompletar"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Limpieza rápida antes de las visitas con una aspiradora inalámbrica.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 8436,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Vlog de Laura Vásquez con 7.608 vistas",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=pMGnNGjQA0w",
+     "platform": "YouTube",
+     "author": "CMR Puntos Colombia",
+     "date": "2026-12-19",
+     "description": "¿Una aspiradora por 1.500 CMR Puntos?",
+     "engagement": "828 vistas",
+     "reach": 828,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Lc-aGAkQudQ",
+     "platform": "YouTube",
+     "author": "Día de Sol | By Laura Vásquez",
+     "date": "2026-12-19",
+     "description": "Vlogmas 18: limpieza de pisos",
+     "engagement": "7.608 vistas",
+     "reach": 7608,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "closet-melamina-armable",
+   "name": "Closet de melamina y armable",
+   "subcategory": "muebles",
+   "signal": "en crecimiento",
+   "why_trending": "Aparecen 'closet de melamina', 'closet rimax', 'closet para bebés' como búsquedas nuevas; 'closet mejor precio' y 'closet mejor calidad' en autocompletar.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "'closet de melamina' y 'closet rimax' están en autocomplete_new; 'closet mejor precio' en autocompletar"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Cómo armar un closet en una tarde y cuánto cuesta.",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 122,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Una publicación en la muestra",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=dp_U6PF1FGk",
+     "platform": "YouTube",
+     "author": "estelasesencialeshome",
+     "date": "2026-12-16",
+     "description": "Por fin me entregaron el mueble de la cocina",
+     "engagement": "122 vistas",
+     "reach": 122,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "plantas-materas-jardin-vertical",
+   "name": "Materas, plantas de interior y jardín vertical",
+   "subcategory": "jardinería",
+   "signal": "en crecimiento",
+   "why_trending": "'materas en concreto' y 'jardín vertical suculentas' son búsquedas nuevas; 'jardín vertical homecenter' aparece en autocompletar.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "'jardín vertical homecenter' y 'materas en concreto' en el autocompletar"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Jardín vertical para balcón de apartamento paso a paso.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 30873,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video con 30.873 vistas",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=p8q_FxnF1sc",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": "2026-12-15",
+     "description": "El jardín más hermoso de Colombia",
+     "engagement": "30.873 vistas",
+     "reach": 30873,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "freidora-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Aparece en Tiendas Ara, en recetas saludables y en 'freidora de aire exito' (búsqueda nueva). Diario del Sur cita a Euromonitor 2026: siguen impulsando los pequeños electrodomésticos.",
+   "drivers": [
+    "Cocina rápida para las visitas de Navidad",
+    "Recetas saludables",
+    "Competencia de precio de Ara y D1",
+    "Final de MasterChef Celebrity"
+   ],
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'freidora de aire exito' y 'mejor freidora de aire' en autocomplete_new; Homecenter tiene promociones activas de freidoras"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Menú de Navidad solo con freidora de aire.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 7738,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de Ara con 7.046 vistas",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=1M2cElARHuY",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": "2026-12-19",
+     "description": "Lo nuevo de Tiendas Ara con freidora de aire",
+     "engagement": "7.046 vistas",
+     "reach": 7046,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lliyHt73dSk",
+     "platform": "YouTube",
+     "author": "El Genio Temporal",
+     "date": "2026-12-16",
+     "description": "Lo que viene después de la freidora de aire",
+     "engagement": "685 vistas",
+     "reach": 685,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=EYVvh3Dq1iw",
+     "platform": "YouTube",
+     "author": "Vida Healthy",
+     "date": "2026-12-16",
+     "description": "Empanadas saludables en freidora de aire",
+     "engagement": "7 vistas",
+     "reach": 7,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://hsbnoticias.com/noticias/freidora-de-aire-el-electrodomestico-que-conquista-los-hogares-colombianos",
+     "platform": "Prensa",
+     "author": "HSB Noticias",
+     "date": "2026-12-20",
+     "description": "Freidora de aire: el electrodoméstico que conquista los hogares colombianos",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "lavadoras-durabilidad-y-fallas",
+   "name": "Lavadoras (durabilidad, fallas, lavasecadoras)",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Videos sobre por qué las lavadoras ya no duran 30 años y fallas de puertas; autocompletar con 'lavadora mabe', 'lavadora pequeña' y 'precio lavadora secadora samsung'.",
+   "drivers": [
+    "Durabilidad frente a las de antes",
+    "Fallas frecuentes (puerta, tarjeta)",
+    "Comparativo de marcas Mabe y Samsung",
+    "Espacio en apartamentos"
+   ],
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'precio lavadora secadora samsung' y 'lavadora mabe' en autocomplete_new"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Guía de mantenimiento para que la lavadora dure más y cómo elegir una.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 3067,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de reparación con 2.842 vistas",
+    "source": "Videos de YouTube y autocompletar de Google/YouTube en data/raw/2026-12-19/signals.json (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=0tZdwS0SRto",
+     "platform": "YouTube",
+     "author": "REFRILAVADORAS",
+     "date": "2026-12-14",
+     "description": "Lavadora Samsung: problemas con la puerta",
+     "engagement": "2.842 vistas",
+     "reach": 2842,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SiuUFSrK9uE",
+     "platform": "YouTube",
+     "author": "Dinero En Tinta",
+     "date": "2026-12-18",
+     "description": "Por qué tu lavadora ya no dura 30 años",
+     "engagement": "224 vistas",
+     "reach": 224,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cynWrdhYAMw",
+     "platform": "YouTube",
+     "author": "Letra Fina",
+     "date": "2026-12-19",
+     "description": "La lavadora de tu mamá duró 20 años",
+     "engagement": "1 vistas",
+     "reach": 1,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "neveras-no-frost",
+   "name": "Neveras no frost",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Autocompletar: 'mejor nevera calidad precio colombia', 'mejor nevera calidad precio 2026', 'precio neveras alkosto/exito'; 'nevera no frost' es búsqueda nueva.",
+   "drivers": [
+    "Comparativos calidad-precio",
+    "Ahorro de energía",
+    "Ofertas de Navidad y prima"
+   ],
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'precio nevera haceb', 'precio neveras exito' y 'nevera no frost' en el autocompletar"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cómo elegir nevera para apartamento pequeño.",
+   "platforms": [
+    "Google"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Solo señales de autocompletar; sin publicaciones vistas",
+    "source": "Autocompletar de Google 2026-12-19"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat4470037/linea-blanca/?currentpage=1",
+     "platform": "Prensa",
+     "author": "Homecenter",
+     "date": "2026-12-20",
+     "description": "Categoría de línea blanca de Homecenter",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "estufas-y-hornos",
+   "name": "Estufas y hornos (convección, pizza)",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "Autocomplete nuevo: 'estufa haceb 4 puestos', 'precio estufa haceb 4 puestos con horno', 'horno de convección', 'horno para pizza'.",
+   "drivers": [
+    "Cocina de fiestas",
+    "Comparar precio de estufas Haceb"
+   ],
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'precio estufa haceb 4 puestos con horno' en autocomplete_new"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Hornear para Navidad: qué horno elegir.",
+   "platforms": [
+    "Google"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Solo señales de autocompletar",
+    "source": "Autocompletar de Google 2026-12-19"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat4470037/linea-blanca/?currentpage=1",
+     "platform": "Prensa",
+     "author": "Homecenter",
+     "date": "2026-12-20",
+     "description": "Categoría de línea blanca de Homecenter",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Casa lista para el 24 en 60 segundos",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Tu casa estaba así a las 3 p. m. y así a las 6",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Corte sorpresa del cuarto vacío a decorado",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Montaje rápido de sala y puerta con árbol, luces y adornos de la categoría Navidad.",
+   "products_to_feature": [
+    "Árboles y luces de Navidad"
+   ],
+   "timing": "Hoy y mañana",
+   "why": "Quedan pocos días de compra navideña y la decoración lidera las búsquedas.",
+   "trend_ids": [
+    "decoracion-navidena-2026",
+    "navidad-novenas-2026"
+   ],
+   "product_ids": [
+    "arbol-y-luces-navidad"
+   ]
+  },
+  {
+   "title": "Menú de Navidad solo con freidora de aire",
+   "priority": "alta",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hook": "Cena de Navidad sin prender el horno",
+   "description": "Tres recetas rápidas en freidora de aire, con una nota de precio y garantía.",
+   "products_to_feature": [
+    "Freidoras de aire"
+   ],
+   "timing": "Hoy y mañana",
+   "why": "Freidoras se mencionan en videos de Ara y tienen alta intención; la final de MasterChef mantiene la cocina de moda.",
+   "trend_ids": [
+    "masterchef-celebrity-final",
+    "navidad-novenas-2026"
+   ],
+   "product_ids": [
+    "freidora-de-aire"
+   ]
+  },
+  {
+   "title": "Cómo hacer que tu lavadora dure más",
+   "priority": "media",
+   "format": "carrusel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "Tu lavadora no tiene que morir en 5 años",
+   "description": "Cinco hábitos de mantenimiento y señales de falla (puerta, tarjeta), con guía de compra.",
+   "products_to_feature": [
+    "Lavadoras"
+   ],
+   "timing": "Esta semana",
+   "why": "Videos sobre durabilidad y fallas, y búsquedas de precio de lavadora.",
+   "trend_ids": [
+    "navidad-novenas-2026"
+   ],
+   "product_ids": [
+    "lavadoras-durabilidad-y-fallas"
+   ]
+  },
+  {
+   "title": "Remodela tu apartamento VIS sin obra",
+   "priority": "media",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok",
+    "YouTube"
+   ],
+   "hook": "Cocina nueva sin romper una pared",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Transición de antes y después tapando con láminas",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Antes y después de cocina o baño con PVC, pintura y presupuesto en COP.",
+   "products_to_feature": [
+    "Closet de melamina y armable"
+   ],
+   "timing": "Semana del 28 de diciembre",
+   "why": "Búsquedas de remodelación VIS y sin obra.",
+   "trend_ids": [
+    "remodelar-apartamento-vis"
+   ],
+   "product_ids": [
+    "closet-melamina-armable"
+   ]
+  },
+  {
+   "title": "Comparativo honesto de precios del hogar",
+   "priority": "media",
+   "format": "UGC con creador",
+   "channels": [
+    "YouTube",
+    "TikTok"
+   ],
+   "hook": "Comparamos el mismo producto en 3 tiendas",
+   "description": "Creador compara precio, garantía y servicio en Homecenter frente a Ara, Temu y bodegas.",
+   "products_to_feature": [
+    "Aspiradora inalámbrica",
+    "Freidoras de aire"
+   ],
+   "timing": "Antes de enero",
+   "why": "Videos de precios bajos con decenas de miles de vistas.",
+   "trend_ids": [
+    "hogar-barato-ara-temu-bodegas"
+   ],
+   "product_ids": [
+    "aspiradora-inalambrica",
+    "freidora-de-aire"
+   ]
+  }
+ ],
+ "methodology": "No existían data/raw/2026-12-20/signals.json ni chrome.json al momento de la corrida. Se usaron las señales del 19/12 (Google Trends, X, YouTube, autocompletar, Mercado Libre vacío) y WebSearch. No se encontraron publicaciones de TikTok, Instagram ni Facebook: las búsquedas con site: no devolvieron resultados de esas redes, por eso los ejemplos son de YouTube y prensa. Las métricas con basis 'muestra' cuentan solo los videos de YouTube vistos; no son el universo. Menciones y alcance son null en tendencias sin publicaciones vistas. Los productos son menos de los 6 a 10 pedidos porque no hubo suficiente evidencia con enlaces."
+}
