@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-20",
+   "headline": "Navidad domina el hogar: decoración de última hora y freidoras de aire para las visitas, mientras la política y el fútbol copan lo nacional.",
+   "counts": {
+    "national_trends": 5,
+    "homecenter_trends": 6,
+    "products": 4,
+    "white_goods": 4,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-18",
    "headline": "Santa Fe campeón y Cuba dominan X, pero para Homecenter lo útil sigue siendo la última semana de Navidad en casa; evitar Cuba, JEP y Congreso",
    "counts": {
