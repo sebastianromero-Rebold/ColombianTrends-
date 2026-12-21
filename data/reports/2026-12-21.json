@@ -1,0 +1,1169 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T10:30:00-05:00",
+ "headline": "Calor récord y última semana de compras navideñas: neveras, freidoras de aire y decoración son la oportunidad para Homecenter.",
+ "summary": [
+  "Ideam reporta récords de temperatura; un video de TikTok sobre el calor llega a 104.100 vistas.",
+  "Prensa: las novenas mueven el consumo, con 62% que gastaría más de $600.000 en regalos.",
+  "Freidora Kalley de 9 litros a cerca de $180.000: dos TikTok suman 54.200 vistas.",
+  "Hoy no hubo signals.json: las cifras salen de 32 publicaciones de Chrome y búsquedas web."
+ ],
+ "national_trends": [
+  {
+   "id": "ola-de-calor-colombia",
+   "title": "Ola de calor y récords de temperatura",
+   "topic": "clima",
+   "description": "Ideam reporta récords en 14 estaciones y hasta 38-39 °C en Neiva y Valledupar. Un video de Revista Semana en TikTok sobre el calor llegó a 104.100 vistas.",
+   "why_now": "Récords de diciembre; un meteorólogo prevé alivio con lluvias el 21 y 22 de diciembre en centro y sur, y más olas hasta marzo de 2027.",
+   "brand_angle": "Ventiladores, aires, neveras y plantas resistentes al calor; ahorro de energía.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "TikTok",
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 104100,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de Revista Semana: 104.100 vistas y 5.230 likes",
+    "source": "Una publicación de TikTok en chrome.json (muestra) y prensa en búsquedas web"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@revistasemana/video/7720710412022369556",
+     "platform": "TikTok",
+     "author": "@revistasemana",
+     "date": "2026-12-18",
+     "description": "Bogotá ya no parece la nevera y el calor golpea varias regiones",
+     "engagement": "104.100 vistas · 5.230 likes",
+     "reach": 104100,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.noticiasrcn.com/colombia/ideam-reporta-records-de-temperatura-en-siete-departamentos-1092141",
+     "platform": "Prensa",
+     "author": "Noticias RCN",
+     "date": null,
+     "description": "Ideam reporta récords de temperatura en siete departamentos",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.elpais.com.co/colombia/cuando-terminara-la-ola-de-calor-en-colombia-esto-dijo-el-meteorologo-max-henriquez-1643.html",
+     "platform": "Prensa",
+     "author": "El País Cali",
+     "date": null,
+     "description": "Meteorólogo prevé fin de la ola de calor el 21 y 22 de diciembre en centro y sur",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://occidente.co/colombia/records-de-temperatura-golpean-a-14-estaciones-en-el-pais/",
+     "platform": "Prensa",
+     "author": "Occidente",
+     "date": "2026-12-16",
+     "description": "Récords de temperatura en 14 estaciones",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "navidad-novenas-2026",
+   "title": "Novenas y compras de Navidad",
+   "topic": "comercio",
+   "description": "Portafolio reporta que las novenas mueven el consumo; según Fenalco, 62% gastaría más de $600.000 en regalos. Centro Mayor espera 73.000 visitantes diarios del 16 al 24 de diciembre.",
+   "why_now": "Última semana de compras antes del 24 y 25.",
+   "brand_angle": "Montajes de última hora, mesa navideña, regalos útiles para el hogar.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "Prensa",
+    "Instagram",
+    "TikTok"
+   ],
+   "hashtags": [
+    "#Navidad"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": null,
+    "visible_engagement": "Cifras de Fenalco y Centro Mayor citadas por prensa",
+    "source": "Portafolio y La República (fuente publicada)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhB-FVRt4xL/",
+     "platform": "Instagram",
+     "author": "@medellinflorece",
+     "date": "2026-12-16",
+     "description": "Casa de Los Juanchos, la más iluminada de Medellín",
+     "engagement": "1.229 likes · 37 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhLY9rkhzYI/",
+     "platform": "Instagram",
+     "author": "@tlr.col",
+     "date": "2026-12-19",
+     "description": "Artículo sobre la obsesión navideña en Colombia",
+     "engagement": "123 likes · 6 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.portafolio.co/negocios/empresas/las-novenas-de-navidad-mueven-el-consumo-en-colombia-asi-se-preparan-los-hogares-para-las-celebraciones-508188",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "Las novenas mueven el consumo en Colombia",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.portafolio.co/negocios/comercio/colombianos-seran-generosos-esta-navidad-62-gastara-mas-de-600-000-en-regalos-508595",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "62% gastaría más de $600.000 en regalos (Fenalco)",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/empresas/centro-mayor-espera-recibir-73-000-personas-diarias-durante-la-temporada-de-novenas-4540725",
+     "platform": "Prensa",
+     "author": "La República",
+     "date": null,
+     "description": "Centro Mayor espera 73.000 personas diarias en novenas",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "el-nino-calor-hasta-marzo",
+   "title": "El Niño: más olas de calor hasta marzo de 2027",
+   "topic": "clima",
+   "description": "Meteorólogos advierten que la ola actual es la primera de varias hasta marzo de 2027.",
+   "why_now": "Récords recientes reactivan la conversación sobre ahorro de energía y agua.",
+   "brand_angle": "Educar sobre eficiencia energética y productos de ahorro.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Declaración de un meteorólogo en prensa",
+    "source": "Prensa citada en búsquedas web del día; sin publicaciones de redes vistas hoy (sin signals.json)"
+   },
+   "examples": [
+    {
+     "url": "https://www.elpais.com.co/colombia/cuando-terminara-la-ola-de-calor-en-colombia-esto-dijo-el-meteorologo-max-henriquez-1643.html",
+     "platform": "Prensa",
+     "author": "El País Cali",
+     "date": null,
+     "description": "Meteorólogo prevé fin de la ola de calor el 21 y 22 de diciembre en centro y sur",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.noticiasrcn.com/colombia/ideam-reporta-records-de-temperatura-en-siete-departamentos-1092141",
+     "platform": "Prensa",
+     "author": "Noticias RCN",
+     "date": null,
+     "description": "Ideam reporta récords de temperatura en siete departamentos",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "final-liga-betplay-santa-fe-bucaramanga",
+   "title": "Final de la Liga BetPlay: Santa Fe vs. Bucaramanga",
+   "topic": "deportes",
+   "description": "Búsquedas de prensa mencionan una final entre Santa Fe y Bucaramanga en la coronación navideña. No pude confirmar fecha ni marcador en una página abierta.",
+   "why_now": "Cierre del año deportivo.",
+   "brand_angle": "Contenido de reunión familiar y fútbol en casa; verificar fecha antes de usarlo.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "segura",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Solo mención en resultados de búsqueda",
+    "source": "Prensa citada en búsquedas web del día; sin publicaciones de redes vistas hoy (sin signals.json)"
+   },
+   "examples": [
+    {
+     "url": "https://www.publimetro.co/noticias/2026/12/18/por-si-se-lo-perdio-esto-es-de-lo-que-se-esta-hablando-este-18-de-diciembre/",
+     "platform": "Prensa",
+     "author": "Publimetro",
+     "date": "2026-12-18",
+     "description": "Resumen de lo que se habló el 18 de diciembre",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "combustibles-y-salario-minimo",
+   "title": "Combustibles congelados y debate del salario mínimo",
+   "topic": "economía",
+   "description": "Resultados de búsqueda indican precios de gasolina y ACPM congelados en diciembre y debate abierto sobre el salario mínimo.",
+   "why_now": "Cierre de año y negociación del salario.",
+   "brand_angle": "Tema económico sensible; no usar en contenido de marca.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "precaución",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Solo mención en resultados de búsqueda",
+    "source": "Prensa citada en búsquedas web del día; sin publicaciones de redes vistas hoy (sin signals.json)"
+   },
+   "examples": [
+    {
+     "url": "https://www.publimetro.co/noticias/2026/12/18/por-si-se-lo-perdio-esto-es-de-lo-que-se-esta-hablando-este-18-de-diciembre/",
+     "platform": "Prensa",
+     "author": "Publimetro",
+     "date": "2026-12-18",
+     "description": "Resumen de lo que se habló el 18 de diciembre",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-2026",
+   "title": "Decoración navideña de última hora",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "Casas decoradas en TikTok e Instagram; la casa de Los Juanchos en Medellín suma 1.229 likes y un video llega a 11.100 vistas.",
+   "why_now": "Quedan pocos días antes del 24.",
+   "opportunity": "Montajes rápidos con árbol, luces y adornos.",
+   "strength": 3,
+   "momentum": "pico",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "hashtags": [
+    "#navidad"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 11100,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Reel con 1.229 likes; TikTok de @vonvito con 11.100 vistas",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@vonvito/video/7719254869751762196",
+     "platform": "TikTok",
+     "author": "@vonvito",
+     "date": "2026-12-14",
+     "description": "Casa decorada para Navidad en Bogotá",
+     "engagement": "11.100 vistas · 802 likes",
+     "reach": 11100,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhB-FVRt4xL/",
+     "platform": "Instagram",
+     "author": "@medellinflorece",
+     "date": "2026-12-16",
+     "description": "Casa de Los Juanchos, la más iluminada de Medellín",
+     "engagement": "1.229 likes · 37 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhLY9rkhzYI/",
+     "platform": "Instagram",
+     "author": "@tlr.col",
+     "date": "2026-12-19",
+     "description": "Artículo sobre la obsesión navideña en Colombia",
+     "engagement": "123 likes · 6 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/TiendaIQGDecoracion/videos/qui%C3%A9n-dijo-que-en-casa-solo-podemos-tener-un-%C3%A1rbol-de-navidad-comenta-%C3%A1rbol-y-de/29663267886627344/",
+     "platform": "Facebook",
+     "author": "Tienda IQG Decoración",
+     "date": null,
+     "description": "¿Quién dijo que solo se puede tener un árbol de Navidad?",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "remodelar-apartamento-vis",
+   "title": "Remodelar apartamento: costos y crédito",
+   "subcategory": "remodelación",
+   "conversation_type": "experiencia de compra",
+   "description": "Empresas y asesores muestran costos (proyecto mínimo de $20 millones) y créditos de remodelación para obra gris.",
+   "why_now": "Buscan terminar o renovar vivienda antes de fin de año.",
+   "opportunity": "Guía de costos por espacio con productos Homecenter.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hashtags": [
+    "#remodelacion"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 5,
+    "potential_reach": 6493,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "TikTok de @superpropietarios.co con 5.773 vistas, el más alto de la muestra",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@superpropietarios.co/video/7720694964547521799",
+     "platform": "TikTok",
+     "author": "@superpropietarios.co",
+     "date": "2026-12-18",
+     "description": "Crédito de remodelación para apartamentos en obra gris",
+     "engagement": "5.773 vistas · 177 likes · 66 compartidos",
+     "reach": 5773,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@betelconstruccionesln/video/7719663438280215829",
+     "platform": "TikTok",
+     "author": "@betelconstruccionesln",
+     "date": "2026-12-15",
+     "description": "Remodelación del apartamento de un jugador de la Selección",
+     "engagement": "536 vistas · 22 likes",
+     "reach": 536,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@livii_acabados/video/7720397283308719366",
+     "platform": "TikTok",
+     "author": "@livii_acabados",
+     "date": "2026-12-17",
+     "description": "Cuánto cuesta remodelar un apartamento: proyecto mínimo de $20 millones",
+     "engagement": "184 vistas",
+     "reach": 184,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhBICNAnGwd/",
+     "platform": "Instagram",
+     "author": "@imperconstruccionesgt",
+     "date": "2026-12-16",
+     "description": "Transformación de apartamento en Bogotá",
+     "engagement": "0 likes",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/Dg-ZJkWka0O/",
+     "platform": "Instagram",
+     "author": "@observatorio_estudio",
+     "date": "2026-12-15",
+     "description": "Reforma de apartamento en Medellín",
+     "engagement": "21 likes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "homecenter-conversacion-marca",
+   "title": "Conversación de marca Homecenter",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "experiencia de compra",
+   "description": "Publicaciones de Homecenter y de terceros sobre colección Boho y puntos de venta.",
+   "why_now": "Vitrina navideña y colecciones de mesa.",
+   "opportunity": "Aprovechar la colección Boho para mesa de Navidad.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Facebook",
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "133 likes en Instagram; Facebook sin cifras",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/nueva-colecci%C3%B3n-boho-para-llenar-tu-mesa-de-calidez-color-y-textura-platos-tazas/1628054052696107/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Nueva colección Boho de vajillas y accesorios",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/Dg8Ywf4RTO7/",
+     "platform": "Instagram",
+     "author": "@tomasvidaesencial",
+     "date": "2026-12-14",
+     "description": "Puntos de venta: Homecenter La 80, Cedritos, Cali Sur y Barranquilla Norte",
+     "engagement": "133 likes · 1 comentario",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "herramientas-recomendadas-ferreterias",
+   "title": "Herramientas recomendadas por ferreterías",
+   "subcategory": "herramientas",
+   "conversation_type": "recomendación",
+   "description": "Ferreterías locales recomiendan una pulidora inalámbrica INGCO 20V y venden al por mayor.",
+   "why_now": "Compras de regalos y proyectos de fin de año.",
+   "opportunity": "Comparativos de herramientas inalámbricas.",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "Facebook",
+    "TikTok"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 1018,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "TikTok con 1.018 vistas",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/FerreteriaEliteStaFedeAntioquia/posts/hay-herramientas-que-uno-ve-y-dice-esta-s%C3%AD-vale-la-pena-hoy-como-recomendaci%C3%B3n-d/1854263393275564/",
+     "platform": "Facebook",
+     "author": "Ferretería Elite",
+     "date": null,
+     "description": "Recomendación de pulidora inalámbrica INGCO 20V",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.tiktok.com/@protoolpowersas/video/7719954218479668500",
+     "platform": "TikTok",
+     "author": "@protoolpowersas",
+     "date": "2026-12-16",
+     "description": "Despacho al por mayor de herramientas, pedido de más de $30 millones",
+     "engagement": "1.018 vistas · 21 likes",
+     "reach": 1018,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "closets-organizacion-apartamentos",
+   "title": "Organización de clóset en apartamentos pequeños",
+   "subcategory": "muebles",
+   "conversation_type": "idea",
+   "description": "Un Instagram sobre clósets en apartamentos pequeños aún sin interacción.",
+   "why_now": "Orden del hogar antes de fin de año.",
+   "opportunity": "Contenido de organizadores y clósets modulares.",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Publicación sin interacciones visibles",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/p/Dg74vpHhZwP/",
+     "platform": "Instagram",
+     "author": "@importacionesaym",
+     "date": "2026-12-14",
+     "description": "Organizador de clóset para apartamentos pequeños",
+     "engagement": "0 likes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "freidora-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "viral",
+   "why_trending": "Dos TikTok sobre la Kalley de 9 litros a cerca de $180.000 suman 54.200 vistas; también hay freidoras de vidrio de 4 y 6 litros.",
+   "strength": 4,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Precios publicados ($179.900 y $180.000) y comentarios de promoción en TikTok"
+   },
+   "price_range": "$179.900 a $180.000 (9 L, Kalley)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Menú navideño en freidora de aire.",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 54375,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "36.400 vistas en el video principal",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@kalleyhogar/video/7720276700466007348",
+     "platform": "TikTok",
+     "author": "@kalleyhogar",
+     "date": "2026-12-17",
+     "description": "Air Fryer digital de 9 litros a $179.900 para Navidad",
+     "engagement": "36.400 vistas · 813 likes · 319 compartidos",
+     "reach": 36400,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@dayakgc/video/7720061127513754900",
+     "platform": "TikTok",
+     "author": "@dayakgc",
+     "date": "2026-12-17",
+     "description": "Unboxing de freidora Kalley 9 litros por $180.000",
+     "engagement": "17.800 vistas · 419 likes · 182 compartidos",
+     "reach": 17800,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/Dg_PQucNycK/",
+     "platform": "Instagram",
+     "author": "@margilsas",
+     "date": "2026-12-15",
+     "description": "Freidoras de vidrio Kalley de 4 y 6 litros llegan a Margil",
+     "engagement": "175 likes · 24 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "neveras-no-frost",
+   "name": "Neveras no frost (nuevas y usadas)",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Neveras usadas y nuevas en TikTok: un video llega a 40.800 vistas; oferta de nevera vertical para negocio.",
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Anuncios con precio de venta; el calor refuerza la necesidad"
+   },
+   "price_range": "Vertical de negocio $4.300.000",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cómo elegir nevera para el calor.",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 4,
+    "potential_reach": 47068,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "40.800 vistas en un TikTok",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@lyn.morgan23/video/7719589413701029128",
+     "platform": "TikTok",
+     "author": "@lyn.morgan23",
+     "date": "2026-12-15",
+     "description": "Nevera usada en Medellín, funcional",
+     "engagement": "40.800 vistas · 603 likes · 116 compartidos",
+     "reach": 40800,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@carlap442/video/7719587616072486152",
+     "platform": "TikTok",
+     "author": "@carlap442",
+     "date": "2026-12-15",
+     "description": "Otra nevera no frost usada con garantía",
+     "engagement": "4.236 vistas · 91 likes · 21 compartidos",
+     "reach": 4236,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@carlap442/video/7719954194496687368",
+     "platform": "TikTok",
+     "author": "@carlap442",
+     "date": "2026-12-16",
+     "description": "Nevera no frost usada en Medellín",
+     "engagement": "2.032 vistas · 32 likes",
+     "reach": 2032,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhBJbAjKPn7/",
+     "platform": "Instagram",
+     "author": "@atlantisrefrigeracion",
+     "date": "2026-12-16",
+     "description": "Nevera vertical para negocio de $4.500.000 a $4.300.000",
+     "engagement": "1 like · 1 comentario",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/kalleyhogar/posts/impulsa-tu-negocio-con-la-nueva-nevera-vertical-tipo-vitrina-de-kalley-cuenta-co/1746969577467439/",
+     "platform": "Facebook",
+     "author": "Kalley",
+     "date": null,
+     "description": "Nevera vertical Kalley 630L Inverter No Frost en oferta",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "arbol-y-luces-navidad",
+   "name": "Árboles y luces de Navidad",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Casas decoradas en TikTok e Instagram.",
+   "strength": 3,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Quedan días de compra navideña"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Antes y después de sala navideña.",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 11100,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "11.100 vistas en un TikTok",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@vonvito/video/7719254869751762196",
+     "platform": "TikTok",
+     "author": "@vonvito",
+     "date": "2026-12-14",
+     "description": "Casa decorada para Navidad en Bogotá",
+     "engagement": "11.100 vistas · 802 likes",
+     "reach": 11100,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhB-FVRt4xL/",
+     "platform": "Instagram",
+     "author": "@medellinflorece",
+     "date": "2026-12-16",
+     "description": "Casa de Los Juanchos, la más iluminada de Medellín",
+     "engagement": "1.229 likes · 37 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/TiendaIQGDecoracion/videos/qui%C3%A9n-dijo-que-en-casa-solo-podemos-tener-un-%C3%A1rbol-de-navidad-comenta-%C3%A1rbol-y-de/29663267886627344/",
+     "platform": "Facebook",
+     "author": "Tienda IQG Decoración",
+     "date": null,
+     "description": "¿Quién dijo que solo se puede tener un árbol de Navidad?",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "lavadoras-precio-comparativo",
+   "name": "Lavadoras 13 a 20 kg",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Puntonet compara Kalley 18 kg, Whirlpool 20 kg y Challenger 13 kg.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Precio comparativo publicado"
+   },
+   "price_range": "$1.199.900 a $1.749.900",
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Comparativo de lavadoras por tamaño de hogar.",
+   "platforms": [
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Publicación sin cifras",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/puntonetinsuperablesas/videos/lavadoras-desde-1199900/2584261315397695/",
+     "platform": "Facebook",
+     "author": "Puntonet",
+     "date": null,
+     "description": "Lavadoras desde $1.199.900: Kalley 18 kg, Whirlpool 20 kg, Challenger 13 kg",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "pulidora-inalambrica-20v",
+   "name": "Pulidora inalámbrica 20V",
+   "subcategory": "herramientas",
+   "signal": "recomendado",
+   "why_trending": "Ferretería Élite la recomienda como herramienta que vale la pena.",
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Recomendación de ferretería"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Reseña corta de la herramienta.",
+   "platforms": [
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin cifras visibles",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/FerreteriaEliteStaFedeAntioquia/posts/hay-herramientas-que-uno-ve-y-dice-esta-s%C3%AD-vale-la-pena-hoy-como-recomendaci%C3%B3n-d/1854263393275564/",
+     "platform": "Facebook",
+     "author": "Ferretería Elite",
+     "date": null,
+     "description": "Recomendación de pulidora inalámbrica INGCO 20V",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "freidora-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "viral",
+   "why_trending": "Dos TikTok sobre la Kalley de 9 litros a cerca de $180.000 suman 54.200 vistas; también hay freidoras de vidrio de 4 y 6 litros.",
+   "strength": 4,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Precios publicados ($179.900 y $180.000) y comentarios de promoción en TikTok"
+   },
+   "price_range": "$179.900 a $180.000 (9 L, Kalley)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Menú navideño en freidora de aire.",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 54375,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "36.400 vistas en el video principal",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@kalleyhogar/video/7720276700466007348",
+     "platform": "TikTok",
+     "author": "@kalleyhogar",
+     "date": "2026-12-17",
+     "description": "Air Fryer digital de 9 litros a $179.900 para Navidad",
+     "engagement": "36.400 vistas · 813 likes · 319 compartidos",
+     "reach": 36400,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@dayakgc/video/7720061127513754900",
+     "platform": "TikTok",
+     "author": "@dayakgc",
+     "date": "2026-12-17",
+     "description": "Unboxing de freidora Kalley 9 litros por $180.000",
+     "engagement": "17.800 vistas · 419 likes · 182 compartidos",
+     "reach": 17800,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/Dg_PQucNycK/",
+     "platform": "Instagram",
+     "author": "@margilsas",
+     "date": "2026-12-15",
+     "description": "Freidoras de vidrio Kalley de 4 y 6 litros llegan a Margil",
+     "engagement": "175 likes · 24 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ],
+   "drivers": [
+    "Promociones de Navidad",
+    "Precio cercano a $180.000"
+   ]
+  },
+  {
+   "id": "neveras-no-frost",
+   "name": "Neveras no frost (nuevas y usadas)",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Neveras usadas y nuevas en TikTok: un video llega a 40.800 vistas; oferta de nevera vertical para negocio.",
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Anuncios con precio de venta; el calor refuerza la necesidad"
+   },
+   "price_range": "Vertical de negocio $4.300.000",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cómo elegir nevera para el calor.",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 4,
+    "potential_reach": 47068,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "40.800 vistas en un TikTok",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@lyn.morgan23/video/7719589413701029128",
+     "platform": "TikTok",
+     "author": "@lyn.morgan23",
+     "date": "2026-12-15",
+     "description": "Nevera usada en Medellín, funcional",
+     "engagement": "40.800 vistas · 603 likes · 116 compartidos",
+     "reach": 40800,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@carlap442/video/7719587616072486152",
+     "platform": "TikTok",
+     "author": "@carlap442",
+     "date": "2026-12-15",
+     "description": "Otra nevera no frost usada con garantía",
+     "engagement": "4.236 vistas · 91 likes · 21 compartidos",
+     "reach": 4236,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@carlap442/video/7719954194496687368",
+     "platform": "TikTok",
+     "author": "@carlap442",
+     "date": "2026-12-16",
+     "description": "Nevera no frost usada en Medellín",
+     "engagement": "2.032 vistas · 32 likes",
+     "reach": 2032,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhBJbAjKPn7/",
+     "platform": "Instagram",
+     "author": "@atlantisrefrigeracion",
+     "date": "2026-12-16",
+     "description": "Nevera vertical para negocio de $4.500.000 a $4.300.000",
+     "engagement": "1 like · 1 comentario",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/kalleyhogar/posts/impulsa-tu-negocio-con-la-nueva-nevera-vertical-tipo-vitrina-de-kalley-cuenta-co/1746969577467439/",
+     "platform": "Facebook",
+     "author": "Kalley",
+     "date": null,
+     "description": "Nevera vertical Kalley 630L Inverter No Frost en oferta",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ],
+   "drivers": [
+    "Calor récord",
+    "Ofertas de fin de año"
+   ]
+  },
+  {
+   "id": "lavadoras-precio-comparativo",
+   "name": "Lavadoras 13 a 20 kg",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Puntonet compara Kalley 18 kg, Whirlpool 20 kg y Challenger 13 kg.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Precio comparativo publicado"
+   },
+   "price_range": "$1.199.900 a $1.749.900",
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Comparativo de lavadoras por tamaño de hogar.",
+   "platforms": [
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Publicación sin cifras",
+    "source": "Publicaciones de data/raw/2026-12-21/chrome.json (muestra de 8 búsquedas fijas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/puntonetinsuperablesas/videos/lavadoras-desde-1199900/2584261315397695/",
+     "platform": "Facebook",
+     "author": "Puntonet",
+     "date": null,
+     "description": "Lavadoras desde $1.199.900: Kalley 18 kg, Whirlpool 20 kg, Challenger 13 kg",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ],
+   "drivers": [
+    "Comparativos de precio por capacidad"
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Casa lista para el 24 en 60 segundos",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Tu casa a las 3 p. m. y a las 6",
+   "description": "Montaje rápido de sala con árbol y luces.",
+   "products_to_feature": [
+    "Árboles y luces de Navidad"
+   ],
+   "timing": "Hoy y mañana",
+   "why": "Pocos días antes del 24.",
+   "trend_ids": [
+    "decoracion-navidena-2026",
+    "navidad-novenas-2026"
+   ],
+   "product_ids": [
+    "arbol-y-luces-navidad"
+   ],
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Corte sorpresa de sala vacía a decorada",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   }
+  },
+  {
+   "title": "Menú navideño en freidora de aire",
+   "priority": "alta",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hook": "Cena de Navidad sin horno",
+   "description": "Tres recetas con freidora de 9 litros.",
+   "products_to_feature": [
+    "Freidoras de aire"
+   ],
+   "timing": "Hoy a Nochebuena",
+   "why": "Videos de freidora Kalley suman más de 50.000 vistas.",
+   "trend_ids": [
+    "navidad-novenas-2026"
+   ],
+   "product_ids": [
+    "freidora-de-aire"
+   ],
+   "visual_hook": {
+    "category": "Food",
+    "idea": "Corte rápido de plato terminado",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   }
+  },
+  {
+   "title": "Cómo elegir nevera para el calor",
+   "priority": "media",
+   "format": "carrusel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "Tu nevera ante 38 °C",
+   "description": "Guía de capacidad, no frost y consumo.",
+   "products_to_feature": [
+    "Neveras no frost"
+   ],
+   "timing": "Esta semana",
+   "why": "Récords de calor y alta demanda de neveras.",
+   "trend_ids": [
+    "ola-de-calor-colombia",
+    "el-nino-calor-hasta-marzo"
+   ],
+   "product_ids": [
+    "neveras-no-frost"
+   ]
+  },
+  {
+   "title": "Colección Boho para la mesa navideña",
+   "priority": "media",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "Mesa de Navidad en 30 segundos",
+   "description": "Montaje de mesa con la colección Boho.",
+   "products_to_feature": [
+    "Vajillas Boho"
+   ],
+   "timing": "Hasta el 23",
+   "why": "Homecenter ya la publicó en Facebook.",
+   "trend_ids": [
+    "homecenter-conversacion-marca"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "¿Cuánto cuesta remodelar tu apartamento?",
+   "priority": "media",
+   "format": "blog/SEO",
+   "channels": [
+    "Instagram",
+    "blog/SEO"
+   ],
+   "hook": "Remodelar desde cero: cuánto cuesta",
+   "description": "Guía de costos por espacio.",
+   "products_to_feature": [
+    "Pulidora inalámbrica 20V"
+   ],
+   "timing": "Primera semana de enero",
+   "why": "Interés en costos y créditos de remodelación.",
+   "trend_ids": [
+    "remodelar-apartamento-vis"
+   ],
+   "product_ids": [
+    "pulidora-inalambrica-20v"
+   ]
+  }
+ ],
+ "methodology": "Fuentes: data/raw/2026-12-21/chrome.json (publicaciones de TikTok, Instagram y Facebook de 8 búsquedas fijas) y WebSearch de prensa. No existe signals.json de hoy: faltan Google Trends, X, YouTube y Mercado Libre, así que no hay volumen de búsqueda. Las métricas son una muestra pequeña y no representan toda la conversación. Instagram y Facebook casi no dan vistas. No se vieron publicaciones sobre la final de la Liga ni sobre combustibles o salario mínimo: se basan en un resumen de búsqueda."
+}
