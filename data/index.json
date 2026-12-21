@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-21",
+   "headline": "Calor récord y última semana de compras navideñas: neveras, freidoras de aire y decoración son la oportunidad para Homecenter.",
+   "counts": {
+    "national_trends": 5,
+    "homecenter_trends": 5,
+    "products": 5,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-20",
    "headline": "Navidad domina el hogar: decoración de última hora y freidoras de aire para las visitas, mientras la política y el fútbol copan lo nacional.",
    "counts": {
