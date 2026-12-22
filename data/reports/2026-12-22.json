@@ -1,0 +1,1121 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T10:10:00-05:00",
+  "headline": "Calor viral y casas iluminadas: Navidad, remodelación y asados son el ángulo del día para Homecenter.",
+  "summary": [
+    "El calor en Bogotá lidera la muestra: un video llega a 633.500 vistas en TikTok.",
+    "Las casas iluminadas y decoradas dominan la conversación navideña (159.100 vistas).",
+    "Los costos reales de remodelar apartamentos pequeños mueven TikTok (121.200 vistas).",
+    "Homecenter ya empuja asados y pintura recargable; hay espacio para sumar contenido de producto.",
+    "Hoy no hubo señales de Google Trends, X, YouTube ni Mercado Libre: las intenciones de compra son tentativas."
+  ],
+  "national_trends": [
+    {
+      "id": "ola-de-calor-colombia",
+      "title": "Calor en Bogotá y varias regiones",
+      "topic": "clima",
+      "description": "Videos de TikTok sobre el calor inusual en Bogotá ('Bogotá ya no parece la nevera') dominan la muestra de hoy; el de @andreewazowski suma 633.500 vistas y el de Revista Semana 105.000.",
+      "why_now": "Siguen las altas temperaturas de diciembre; los creadores bromean con 'devuelvan la Bogotá fría'.",
+      "brand_angle": "Ventiladores, aires acondicionados, neveras y plantas resistentes al calor; ahorro de energía. Tono de humor, sin explotar el malestar.",
+      "homecenter_fit": "alto",
+      "brand_safety": "segura",
+      "strength": 4,
+      "momentum": "pico",
+      "platforms": [
+        "TikTok"
+      ],
+      "hashtags": [
+        "#bogota",
+        "#calor"
+      ],
+      "metrics": {
+        "mentions": 4,
+        "authors": 4,
+        "potential_reach": 745868,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Video más fuerte: 633.500 vistas y 84.100 likes (@andreewazowski)",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@andreewazowski/video/7720272919737158930",
+          "platform": "TikTok",
+          "author": "@andreewazowski",
+          "date": "2026-12-17",
+          "description": "Creador que huye del calor de la costa y lo encuentra igual en Bogotá",
+          "engagement": "633.500 vistas · 84.100 likes · 1.097 comentarios · 22.700 compartidos",
+          "reach": 633500,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@revistasemana/video/7720710412022369556",
+          "platform": "TikTok",
+          "author": "@revistasemana",
+          "date": "2026-12-18",
+          "description": "Noticia: Bogotá ya no parece la nevera y el calor golpea varias regiones",
+          "engagement": "105.000 vistas · 5.260 likes · 117 comentarios · 268 compartidos",
+          "reach": 105000,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@daniel_actor/video/7720689088868732178",
+          "platform": "TikTok",
+          "author": "@daniel_actor",
+          "date": "2026-12-18",
+          "description": "Video sobre el calor de Bogotá",
+          "engagement": "2.256 vistas · 363 likes · 17 comentarios · 7 compartidos",
+          "reach": 2256,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@jiorked/video/7720346457316052244",
+          "platform": "TikTok",
+          "author": "@jiorked",
+          "date": "2026-12-17",
+          "description": "Video humorístico sobre la nevera y el calor en Bogotá",
+          "engagement": "5.112 vistas · 361 likes · 43 comentarios · 70 compartidos",
+          "reach": 5112,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "navidad-casas-iluminadas",
+      "title": "Casas decoradas e iluminadas para Navidad",
+      "topic": "estilo de vida",
+      "description": "Publicaciones de casas y barrios llenos de luces: 'el mejor lugar decorado en Colombia' (Mosquera) con 159.100 vistas y la 'Casa de Los Juanchos' en Medellín con 1.246 likes.",
+      "why_now": "Semana previa a Nochebuena: la gente muestra su decoración y busca ideas de última hora.",
+      "brand_angle": "Luces LED, árboles, guirnaldas y exteriores; concurso 'la casa más iluminada' con clientes.",
+      "homecenter_fit": "alto",
+      "brand_safety": "segura",
+      "strength": 3,
+      "momentum": "pico",
+      "platforms": [
+        "TikTok",
+        "Instagram"
+      ],
+      "hashtags": [
+        "#navidad"
+      ],
+      "metrics": {
+        "mentions": 3,
+        "authors": 3,
+        "potential_reach": 159100,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Video de @millervisita: 159.100 vistas, 3.296 likes y 979 compartidos",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@millervisita/video/7720997871859911937",
+          "platform": "TikTok",
+          "author": "@millervisita",
+          "date": "2026-12-19",
+          "description": "Lugar decorado para Navidad en Mosquera",
+          "engagement": "159.100 vistas · 3.296 likes · 48 comentarios · 979 compartidos",
+          "reach": 159100,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhB-FVRt4xL/",
+          "platform": "Instagram",
+          "author": "@medellinflorece",
+          "date": "2026-12-16",
+          "description": "La casa más iluminada de Medellín, tres pisos de luces",
+          "engagement": "1.246 likes · 37 comentarios",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhBu4BfPv9o/",
+          "platform": "Instagram",
+          "author": "@viajandosinbarreras",
+          "date": "2026-12-16",
+          "description": "Casa lista para Navidad en Barranquilla; sin cifras visibles",
+          "engagement": "sin cifras visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "asados-navidad-ano-nuevo",
+      "title": "Chispa parrillera: asados del 25 y el 1",
+      "topic": "comercio",
+      "description": "Homecenter Colombia publica en Facebook su campaña 'chispa parrillera' para los asados de Navidad y Año Nuevo, con asadores a carbón o gas, y activación presencial en Medellín (Homecenter Industriales).",
+      "why_now": "La publicación es de hace unas 22 horas según Google; cuenta regresiva a las cenas del 24, 25 y 31.",
+      "brand_angle": "Propia de la marca: reforzar con recetas, kits de parrilla y comparativo carbón vs. gas.",
+      "homecenter_fit": "alto",
+      "brand_safety": "segura",
+      "strength": 2,
+      "momentum": "subiendo",
+      "platforms": [
+        "Facebook"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 2,
+        "authors": 1,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Facebook no mostró cifras de interacción",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación); Solo 2 publicaciones de la propia marca; sin cifras"
+      },
+      "examples": [
+        {
+          "url": "https://www.facebook.com/homecentercolombia/posts/en-navidad-y-a%C3%B1o-nuevo-tambi%C3%A9n-se-enciende-la-chispa-parrillera-que-no-te-falte-/1635428225292023/",
+          "platform": "Facebook",
+          "author": "Homecenter",
+          "date": null,
+          "description": "Campaña de asadores para Navidad y Año Nuevo",
+          "engagement": "sin cifras visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.facebook.com/homecentercolombia/posts/medell%C3%ADn-prep%C3%A1rate-para-encender-la-chispa-parrillera-este-s%C3%A1bado-y-domingo-lleg/1632499752251537/",
+          "platform": "Facebook",
+          "author": "Homecenter",
+          "date": null,
+          "description": "Activación 'chispa parrillera' en Homecenter Industriales, Medellín",
+          "engagement": "sin cifras visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "compras-navidenas-electrodomesticos",
+      "title": "Compras navideñas de última hora",
+      "topic": "comercio",
+      "description": "Portafolio reporta consumidores dispuestos a gastar en Navidad y a los electrodomésticos entre las categorías con mejor comportamiento; no hallé cifras de ventas de diciembre de 2026.",
+      "why_now": "Última semana antes de Nochebuena; los colombianos compran a último momento.",
+      "brand_angle": "Ofertas y entrega rápida en electrodomésticos, decoración y parrillas.",
+      "homecenter_fit": "alto",
+      "brand_safety": "segura",
+      "strength": 2,
+      "momentum": "subiendo",
+      "platforms": [
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas sobre este tema",
+        "source": "Resultado de búsqueda web (Portafolio)"
+      },
+      "examples": [
+        {
+          "url": "https://www.portafolio.co/negocios/comercio/el-comercio-se-juega-sus-ultimas-cartas-en-navidad-los-consumidores-se-muestran-dispuestos-a-gastar-508614",
+          "platform": "Prensa",
+          "author": "Portafolio",
+          "date": null,
+          "description": "El comercio se juega sus últimas cartas en Navidad; consumidores dispuestos a gastar",
+          "engagement": "sin cifras de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "politica-gobierno-de-la-espriella",
+      "title": "Agenda política: recortes y visita de Rubio",
+      "topic": "política",
+      "description": "Los resultados de búsqueda mencionan un anuncio de recorte burocrático de 24 billones de pesos del presidente De la Espriella y una próxima visita de Marco Rubio. No se vieron publicaciones de redes; datos sin verificar en la fuente primaria.",
+      "why_now": "Titulares recientes (no confirmados como de hoy) en medios colombianos.",
+      "brand_angle": "No participar: tema político, sin ángulo para Homecenter.",
+      "homecenter_fit": "ninguno",
+      "brand_safety": "evitar",
+      "strength": 1,
+      "momentum": "estable",
+      "platforms": [
+        "Prensa"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": null,
+        "authors": null,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin publicaciones de redes vistas",
+        "source": "Resumen de búsqueda web; portada de Infobae Colombia"
+      },
+      "examples": [
+        {
+          "url": "https://www.infobae.com/america/colombia/",
+          "platform": "Prensa",
+          "author": "Infobae Colombia",
+          "date": null,
+          "description": "Portada de noticias de Colombia",
+          "engagement": "sin cifras de redes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "homecenter_trends": [
+    {
+      "id": "remodelar-apartamento-vis",
+      "title": "Remodelación de apartamentos pequeños y costos reales",
+      "subcategory": "remodelación",
+      "conversation_type": "proyecto",
+      "description": "Videos de TikTok de constructores y arquitectas: cotización real para cambiar el piso de un apartamento de 50 m² en Bogotá (32.000 vistas), remodelación de un apto de 54 m² (40.400) y un video con 121.200 vistas.",
+      "why_now": "Fin de año: la gente planea obras para el nuevo año y busca precios reales.",
+      "opportunity": "Serie 'cuánto cuesta' con lista de materiales y precios de Homecenter, y cotizador.",
+      "strength": 3,
+      "momentum": "subiendo",
+      "platforms": [
+        "TikTok",
+        "Instagram"
+      ],
+      "hashtags": [
+        "#remodelacion"
+      ],
+      "metrics": {
+        "mentions": 5,
+        "authors": 5,
+        "potential_reach": 194155,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Video de @zyan.construciones: 121.200 vistas y 14.500 likes",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@zyan.construciones/video/7721041516424170758",
+          "platform": "TikTok",
+          "author": "@zyan.construciones",
+          "date": "2026-12-19",
+          "description": "Remodelación de apartamento",
+          "engagement": "121.200 vistas · 14.500 likes · 10 comentarios · 61 compartidos",
+          "reach": 121200,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@waneingenieria/video/7720402212215590164",
+          "platform": "TikTok",
+          "author": "@waneingenieria",
+          "date": "2026-12-17",
+          "description": "Cotización real de cambio de piso en apto de 50 m² en Bogotá",
+          "engagement": "32.000 vistas · 534 likes · 46 comentarios · 196 compartidos",
+          "reach": 32000,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@natutectura/video/7719667460311371016",
+          "platform": "TikTok",
+          "author": "@natutectura",
+          "date": "2026-12-15",
+          "description": "Apartamento de 54 m² con diseño atemporal",
+          "engagement": "40.400 vistas · 874 likes · 50 comentarios · 218 compartidos",
+          "reach": 40400,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhGNyBJx8KJ/",
+          "platform": "Instagram",
+          "author": "@decoemmanuel_construccioness",
+          "date": "2026-12-18",
+          "description": "Proyecto transformado en obra blanca",
+          "engagement": "127 likes · 7 comentarios",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "decoracion-navidena-2026",
+      "title": "Decoración navideña en casa",
+      "subcategory": "decoración",
+      "conversation_type": "idea",
+      "description": "Ideas y recorridos de casas decoradas: ver la tendencia nacional de casas iluminadas; el foco de Homecenter son luces, árboles y ambientación.",
+      "why_now": "Última semana antes de Navidad.",
+      "opportunity": "Guías de última hora y 'hazlo tú mismo' con luces y adornos.",
+      "strength": 3,
+      "momentum": "pico",
+      "platforms": [
+        "TikTok",
+        "Instagram"
+      ],
+      "hashtags": [
+        "#navidad"
+      ],
+      "metrics": {
+        "mentions": 3,
+        "authors": 3,
+        "potential_reach": 159100,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "159.100 vistas en el video más visto",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@millervisita/video/7720997871859911937",
+          "platform": "TikTok",
+          "author": "@millervisita",
+          "date": "2026-12-19",
+          "description": "Lugar decorado en Mosquera",
+          "engagement": "159.100 vistas · 3.296 likes · 48 comentarios · 979 compartidos",
+          "reach": 159100,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhB-FVRt4xL/",
+          "platform": "Instagram",
+          "author": "@medellinflorece",
+          "date": "2026-12-16",
+          "description": "Casa de Los Juanchos, Medellín",
+          "engagement": "1.246 likes · 37 comentarios",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhBu4BfPv9o/",
+          "platform": "Instagram",
+          "author": "@viajandosinbarreras",
+          "date": "2026-12-16",
+          "description": "Casa lista para Navidad en Barranquilla",
+          "engagement": "sin cifras visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "homecenter-conversacion-marca",
+      "title": "Homecenter como marca: Re-karga de pintura y tiendas",
+      "subcategory": "mejoramiento del hogar",
+      "conversation_type": "experiencia de compra",
+      "description": "Publicaciones sobre Homecenter: estación Re-karga de pintura KÖLOR (199 likes), nota sobre sus casi 9.000 colaboradores (126 likes) y mensaje de aniversario en Facebook.",
+      "why_now": "Contenido patrocinado y notas de marca de la última semana.",
+      "opportunity": "Ampliar la historia de sostenibilidad de la pintura con demostración en tienda.",
+      "strength": 2,
+      "momentum": "estable",
+      "platforms": [
+        "Instagram",
+        "Facebook"
+      ],
+      "hashtags": [],
+      "metrics": {
+        "mentions": 3,
+        "authors": 3,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Interacción baja: 199 likes el máximo visible",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.instagram.com/reel/DhDfFuvzTZ7/",
+          "platform": "Instagram",
+          "author": "@radiounobogota",
+          "date": "2026-12-17",
+          "description": "Contenido patrocinado: estación Re-karga de pintura KÖLOR",
+          "engagement": "199 likes · 7 comentarios",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.instagram.com/p/DhGKX3UJJ9B/",
+          "platform": "Instagram",
+          "author": "@copu___",
+          "date": "2026-12-18",
+          "description": "Nota sobre los colaboradores de Homecenter",
+          "engagement": "126 likes · 2 comentarios",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.facebook.com/homecentercolombia/posts/una-llave-una-puerta-que-se-abre-y-un-mundo-de-posibilidades-por-construir-en-qu/1632198015615044/",
+          "platform": "Facebook",
+          "author": "Homecenter",
+          "date": null,
+          "description": "Mensaje de Homecenter sobre un sueño hecho realidad",
+          "engagement": "sin cifras visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "herramientas-recomendadas-ferreterias",
+      "title": "Debate de marcas de herramientas y tips de ferretería",
+      "subcategory": "herramientas",
+      "conversation_type": "recomendación",
+      "description": "Ferreterías preguntan por la marca favorita de herramientas (3.614 y 820 vistas), un tutorial de herramientas para melamina (3.238) y 5 recomendaciones de Ranger Tools para arreglos de fin de año.",
+      "why_now": "Aumentan las reparaciones y adecuaciones domésticas de fin de año según la nota de @qhubobogota.",
+      "opportunity": "Contenido de 'qué herramienta comprar' con comparativos y encuestas de marca.",
+      "strength": 1,
+      "momentum": "estable",
+      "platforms": [
+        "TikTok",
+        "Instagram"
+      ],
+      "hashtags": [
+        "#herramientas"
+      ],
+      "metrics": {
+        "mentions": 4,
+        "authors": 4,
+        "potential_reach": 7672,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Alcance pequeño: el mayor es 3.614 vistas",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@ferrovariedadesmauro/video/7720672929477971220",
+          "platform": "TikTok",
+          "author": "@ferrovariedadesmauro",
+          "date": "2026-12-18",
+          "description": "Debate de diez marcas de herramientas eléctricas",
+          "engagement": "3.614 vistas · 73 likes · 10 comentarios · 2 compartidos",
+          "reach": 3614,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@elmandelasherramientas/video/7721876442404916488",
+          "platform": "TikTok",
+          "author": "@elmandelasherramientas",
+          "date": "2026-12-21",
+          "description": "Pregunta por la marca favorita en el Gran Salón Ferretero",
+          "engagement": "820 vistas · 36 likes · 1 comentarios",
+          "reach": 820,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@ceo.johngri77/video/7720796034514898196",
+          "platform": "TikTok",
+          "author": "@ceo.johngri77",
+          "date": "2026-12-18",
+          "description": "Tres herramientas de apoyo para principiantes en melamina",
+          "engagement": "3.238 vistas · 147 likes · 2 comentarios · 4 compartidos",
+          "reach": 3238,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhO9AkTBIKl/",
+          "platform": "Instagram",
+          "author": "@qhubobogota",
+          "date": "2026-12-21",
+          "description": "Recomendaciones de Ranger Tools para mejoras del hogar",
+          "engagement": "12 likes",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "trucos-hogar-aromas",
+      "title": "Trucos de hogar y olor en casa",
+      "subcategory": "DIY",
+      "conversation_type": "tutorial",
+      "description": "Un reel de truco para que la casa huela rico suma 1.298 likes; es la única señal de 'hack hogar' de la muestra.",
+      "why_now": "Limpieza previa a visitas de Navidad.",
+      "opportunity": "Mini-tutoriales de limpieza con productos de Homecenter.",
+      "strength": 1,
+      "momentum": "estable",
+      "platforms": [
+        "Instagram"
+      ],
+      "hashtags": [
+        "#trucosdelhogar"
+      ],
+      "metrics": {
+        "mentions": 1,
+        "authors": 1,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "1.298 likes, sin vistas visibles",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.instagram.com/reel/DhJhkwazwOb/",
+          "platform": "Instagram",
+          "author": "@descubriendoamanu",
+          "date": "2026-12-19",
+          "description": "Truco para que la casa huela rico",
+          "engagement": "1.298 likes · 26 comentarios",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "arbol-y-luces-navidad",
+      "name": "Luces y adornos navideños",
+      "subcategory": "decoración",
+      "signal": "estacional",
+      "why_trending": "Las casas decoradas con luces concentran las publicaciones más vistas de decoración de hoy.",
+      "strength": 3,
+      "momentum": "pico",
+      "purchase_intent": {
+        "level": "alta",
+        "evidence": "Última semana antes de Navidad; sin dato de Mercado Libre hoy."
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Reel de armado rápido de iluminación exterior.",
+      "platforms": [
+        "TikTok",
+        "Instagram"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": 159100,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "159.100 vistas en el más fuerte",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@millervisita/video/7720997871859911937",
+          "platform": "TikTok",
+          "author": "@millervisita",
+          "date": "2026-12-19",
+          "description": "El mejor lugar decorado en Colombia 🇨🇴🔥  #bogota  #colombia #mosquera  #navidad",
+          "engagement": "159.100 vistas · 3.296 likes · 48 comentarios · 979 compartidos",
+          "reach": 159100,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhB-FVRt4xL/",
+          "platform": "Instagram",
+          "author": "@medellinflorece",
+          "date": "2026-12-16",
+          "description": "Esta es la casa más iluminada de Medellín 🎄✨ Se llama la Casa de Los Juanchos, queda en el barrio Santa Lucía y son tres pisos llenos de luc",
+          "engagement": "1.246 likes · 37 comentarios",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "asador-parrilla-carbon-gas",
+      "name": "Asadores a carbón o gas",
+      "subcategory": "ferretería",
+      "signal": "estacional",
+      "why_trending": "Homecenter promueve asadores para los asados del 25 y el 1.",
+      "strength": 2,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Campaña activa de la marca en Facebook; sin cifras de búsqueda."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Comparativo carbón vs gas con recetas.",
+      "platforms": [
+        "Facebook"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 1,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "Sin cifras de interacción",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.facebook.com/homecentercolombia/posts/en-navidad-y-a%C3%B1o-nuevo-tambi%C3%A9n-se-enciende-la-chispa-parrillera-que-no-te-falte-/1635428225292023/",
+          "platform": "Facebook",
+          "author": "Homecenter",
+          "date": null,
+          "description": "En Navidad y Año Nuevo también se enciende la chispa parrillera! Que no te falte nada para esos asados del 25 y el 1: elige tu asador a carb",
+          "engagement": "sin cifras visibles",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.facebook.com/homecentercolombia/posts/medell%C3%ADn-prep%C3%A1rate-para-encender-la-chispa-parrillera-este-s%C3%A1bado-y-domingo-lleg/1632499752251537/",
+          "platform": "Facebook",
+          "author": "Homecenter",
+          "date": null,
+          "description": "Medellín, prepárate para encender la chispa parrillera! Este sábado y domingo llegamos a Homecenter Industriales con todo para vivir unos ..",
+          "engagement": "sin cifras visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "ventiladores-calor",
+      "name": "Ventiladores y refrigeración para el calor",
+      "subcategory": "electrodomésticos",
+      "signal": "estacional",
+      "why_trending": "El calor aparece en videos de 633.500 y 105.000 vistas; no se vio un producto específico en la muestra.",
+      "strength": 2,
+      "momentum": "pico",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Inferida del calor; sin búsquedas de precio hoy."
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Tips para refrescar la casa sin gastar mucha energía.",
+      "platforms": [
+        "TikTok"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": 738500,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "633.500 vistas en el más fuerte",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@andreewazowski/video/7720272919737158930",
+          "platform": "TikTok",
+          "author": "@andreewazowski",
+          "date": "2026-12-17",
+          "description": "Devuelvan la Bogotá fria 😭 Huyendo del calor de la costa y aqui está igual jajaja #bogota #parati",
+          "engagement": "633.500 vistas · 84.100 likes · 1.097 comentarios · 22.700 compartidos",
+          "reach": 633500,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@revistasemana/video/7720710412022369556",
+          "platform": "TikTok",
+          "author": "@revistasemana",
+          "date": "2026-12-18",
+          "description": "Bogotá ya no parece la nevera y el calor golpea a varias regiones de Colombia. #Noticias #NoticiasTikTok #Colombia",
+          "engagement": "105.000 vistas · 5.260 likes · 117 comentarios · 268 compartidos",
+          "reach": 105000,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "pintura-recargable-kolor",
+      "name": "Pintura recargable KÖLOR",
+      "subcategory": "mejoramiento del hogar",
+      "signal": "recomendado",
+      "why_trending": "Contenido patrocinado de la estación Re-karga: lleva solo lo que necesitas y reutiliza el envase.",
+      "strength": 1,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "baja",
+        "evidence": "Un reel con 199 likes; sin señales de búsqueda."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Demo en tienda de la recarga y el ahorro.",
+      "platforms": [
+        "Instagram"
+      ],
+      "metrics": {
+        "mentions": 1,
+        "authors": 1,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "199 likes y 7 comentarios",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.instagram.com/reel/DhDfFuvzTZ7/",
+          "platform": "Instagram",
+          "author": "@radiounobogota",
+          "date": "2026-12-17",
+          "description": "Contenido patrocinado Homecenter 🎨♻️ ¡Pintar, ahorrar y cuidar el planeta ahora es posible! 🌎💚 Con la nueva estación de Re-karga de pintura ",
+          "engagement": "199 likes · 7 comentarios",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "herramientas-melamina-muebles",
+      "name": "Herramientas para muebles en melamina",
+      "subcategory": "herramientas",
+      "signal": "recomendado",
+      "why_trending": "Video con las tres herramientas de apoyo para principiantes en melamina.",
+      "strength": 1,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Tutorial con 3.238 vistas; sin precios ni datos de compra."
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Tutorial de primer mueble en melamina.",
+      "platforms": [
+        "TikTok"
+      ],
+      "metrics": {
+        "mentions": 1,
+        "authors": 1,
+        "potential_reach": 3238,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "3.238 vistas, 147 likes",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@ceo.johngri77/video/7720796034514898196",
+          "platform": "TikTok",
+          "author": "@ceo.johngri77",
+          "date": "2026-12-18",
+          "description": "Las tres herramientas de apoyo que todo principiante en melamina necesita! #melamina #herramientas #mueblesdemelamina #carpinteria ##tips",
+          "engagement": "3.238 vistas · 147 likes · 2 comentarios · 4 compartidos",
+          "reach": 3238,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "herramientas-ranger-tips",
+      "name": "Herramientas para reparaciones de fin de año",
+      "subcategory": "herramientas",
+      "signal": "en crecimiento",
+      "why_trending": "Nota sobre el aumento de reparaciones domésticas de fin de año con 5 recomendaciones.",
+      "strength": 1,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Solo una nota; sin cifras."
+      },
+      "price_range": null,
+      "homecenter_availability": "alternativa similar",
+      "content_idea": "Checklist de herramientas básicas.",
+      "platforms": [
+        "Instagram",
+        "TikTok"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": 3614,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "12 likes y 3.614 vistas",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.instagram.com/p/DhO9AkTBIKl/",
+          "platform": "Instagram",
+          "author": "@qhubobogota",
+          "date": "2026-12-21",
+          "description": "#SáqueleProvecho Ante el aumento de reparaciones y adecuaciones domésticas propias de fin de año, la firma colombiana Ranger Tools reunió ci",
+          "engagement": "12 likes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.tiktok.com/@ferrovariedadesmauro/video/7720672929477971220",
+          "platform": "TikTok",
+          "author": "@ferrovariedadesmauro",
+          "date": "2026-12-18",
+          "description": "🏆 Diez marcas, diferentes características y una difícil decisión. En Ferretería y Variedades Mauro queremos saber cuál es tu número uno. ¡Qu",
+          "engagement": "3.614 vistas · 73 likes · 10 comentarios · 2 compartidos",
+          "reach": 3614,
+          "reach_basis": "vistas"
+        }
+      ]
+    }
+  ],
+  "white_goods": [
+    {
+      "id": "freidora-de-aire",
+      "name": "Freidora de aire",
+      "subcategory": "electrodomésticos",
+      "signal": "en crecimiento",
+      "why_trending": "Un video de TikTok ofrece una Air Fryer digital de 9 litros por $179.900 para Navidad (40.300 vistas, 360 compartidos).",
+      "drivers": [
+        "Precio de oferta navideña",
+        "Recetas para Navidad"
+      ],
+      "strength": 3,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Oferta con precio visible; sin datos de Mercado Libre hoy (no hay signals.json)."
+      },
+      "price_range": "$179.900 (oferta vista en TikTok, 9 litros)",
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Recetas navideñas en freidora con modelos de Homecenter.",
+      "platforms": [
+        "TikTok"
+      ],
+      "metrics": {
+        "mentions": 1,
+        "authors": 1,
+        "potential_reach": 40300,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "40.300 vistas, 909 likes",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@kalleyhogar/video/7720276700466007348",
+          "platform": "TikTok",
+          "author": "@kalleyhogar",
+          "date": "2026-12-17",
+          "description": "¿Una Air Fryer digital de 9 litros por solo $179.900? ¡Sí, leíste bien! 😱🔥 Esta Navidad, sorprende a todos con tus recetas favoritas y disfr",
+          "engagement": "40.300 vistas · 909 likes · 128 comentarios · 360 compartidos",
+          "reach": 40300,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "neveras-no-frost",
+      "name": "Neveras",
+      "subcategory": "electrodomésticos",
+      "signal": "estacional",
+      "why_trending": "El calor lleva la palabra 'nevera' a videos virales; hay oferta de neveras usadas en Medellín (42.000 vistas) y un video de nevera dañada (5.112).",
+      "drivers": [
+        "Calor intenso",
+        "Fallas y reposición"
+      ],
+      "strength": 3,
+      "momentum": "subiendo",
+      "purchase_intent": {
+        "level": "media",
+        "evidence": "Búsqueda 'nevera' mezcla chistes de clima y ventas; sin 'precio' ni Mercado Libre hoy."
+      },
+      "price_range": null,
+      "homecenter_availability": "lo vende",
+      "content_idea": "Cómo elegir nevera para el calor: capacidad, consumo y mantenimiento.",
+      "platforms": [
+        "TikTok"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": 47112,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "42.000 vistas en la oferta de nevera",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@lyn.morgan23/video/7719589413701029128",
+          "platform": "TikTok",
+          "author": "@lyn.morgan23",
+          "date": "2026-12-15",
+          "description": "Nevera color original en medellín Colombia, totalmente funcional  #medellincolombia #neveras #NeverasMedellin #ElectrodomesticosMedellin #vi",
+          "engagement": "42.000 vistas · 615 likes · 39 comentarios · 120 compartidos",
+          "reach": 42000,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@jiorked/video/7720346457316052244",
+          "platform": "TikTok",
+          "author": "@jiorked",
+          "date": "2026-12-17",
+          "description": "Que pasó con la nevera... Se dañó o que HPs!!!! 🥵🥵🥵 #TikTokerDe43 #fyp #Bogota #LoQueCallamosLosPanzones #🇨🇴",
+          "engagement": "5.112 vistas · 361 likes · 43 comentarios · 70 compartidos",
+          "reach": 5112,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "lavadoras-haceb",
+      "name": "Lavadoras",
+      "subcategory": "electrodomésticos",
+      "signal": "recomendado",
+      "why_trending": "Haceb publica su campaña de lavadoras en Instagram (41 likes) y Facebook.",
+      "drivers": [
+        "Campaña de marca de fin de año"
+      ],
+      "strength": 1,
+      "momentum": "estable",
+      "purchase_intent": {
+        "level": "baja",
+        "evidence": "Solo contenido de marca con poca interacción."
+      },
+      "price_range": null,
+      "homecenter_availability": "verificar disponibilidad",
+      "content_idea": "Guía de elección de lavadora por tamaño de hogar.",
+      "platforms": [
+        "Instagram",
+        "Facebook"
+      ],
+      "metrics": {
+        "mentions": 2,
+        "authors": 2,
+        "potential_reach": null,
+        "basis": "muestra",
+        "search_volume": null,
+        "visible_engagement": "41 likes en Instagram; Facebook sin cifras",
+        "source": "Publicaciones de chrome.json del 22-12-2026 (muestra pequeña, no el total de la conversación)"
+      },
+      "examples": [
+        {
+          "url": "https://www.instagram.com/reel/DhGmRuSHouk/",
+          "platform": "Instagram",
+          "author": "@haceb_",
+          "date": "2026-12-18",
+          "description": "Menos tiempo lavando, más tiempo disfrutando. 💚 Conoce las lavadoras Haceb y encuentra la que hace match con tu hogar. #Haceb💚 #LavadorasHac",
+          "engagement": "41 likes",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.facebook.com/Hacebcontigo/videos/menos-tiempo-lavando-m%C3%A1s-tiempo-disfrutando-conoce-las-lavadoras-haceb-y-encuent/3458995434307681/",
+          "platform": "Facebook",
+          "author": "Haceb",
+          "date": null,
+          "description": "Menos tiempo lavando, más tiempo disfrutando. Conoce las ... (Google: hace 3 días)",
+          "engagement": "sin cifras visibles",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Cuánto cuesta remodelar un apartamento de 50 m²",
+      "priority": "alta",
+      "format": "TikTok",
+      "channels": [
+        "TikTok",
+        "Instagram"
+      ],
+      "hook": "¿Cuánto cuesta cambiar el piso de tu apartamento? Cotización real.",
+      "description": "Serie corta con presupuesto de materiales y comparación de precios en tienda.",
+      "products_to_feature": [
+        "Pisos",
+        "Pintura"
+      ],
+      "timing": "Esta semana, para planear obras de enero",
+      "why": "Los videos de costos reales de remodelación lideran la muestra (121.200 y 40.400 vistas).",
+      "trend_ids": [
+        "remodelar-apartamento-vis"
+      ],
+      "product_ids": [],
+      "visual_hook": {
+        "category": "Surprise",
+        "idea": "Intro de sorpresa con el antes y después del piso",
+        "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+      }
+    },
+    {
+      "title": "Refresca la casa del calor",
+      "priority": "alta",
+      "format": "Reel",
+      "channels": [
+        "Instagram",
+        "TikTok"
+      ],
+      "hook": "¿Devuelvan la Bogotá fría? Así refrescas tu casa.",
+      "description": "Reel humorístico con ventiladores, cortinas y neveras bien mantenidas.",
+      "products_to_feature": [
+        "Ventiladores",
+        "Neveras"
+      ],
+      "timing": "Hoy",
+      "why": "El calor mueve los videos más vistos de la muestra.",
+      "trend_ids": [
+        "ola-de-calor-colombia"
+      ],
+      "product_ids": [
+        "ventiladores-calor",
+        "neveras-no-frost"
+      ]
+    },
+    {
+      "title": "Chispa parrillera: elige tu asador",
+      "priority": "alta",
+      "format": "carrusel",
+      "channels": [
+        "Facebook",
+        "Instagram"
+      ],
+      "hook": "Que no falte nada para el asado del 25 y el 1.",
+      "description": "Comparativo carbón vs gas con kit de parrilla.",
+      "products_to_feature": [
+        "Asadores"
+      ],
+      "timing": "Hoy y mañana",
+      "why": "Campaña activa de la marca en Facebook.",
+      "trend_ids": [
+        "asados-navidad-ano-nuevo"
+      ],
+      "product_ids": [
+        "asador-parrilla-carbon-gas"
+      ]
+    },
+    {
+      "title": "Casa más iluminada de tu barrio",
+      "priority": "media",
+      "format": "UGC con creador",
+      "channels": [
+        "Instagram",
+        "TikTok"
+      ],
+      "hook": "Tres pisos de luces: ¿cómo lo hicieron?",
+      "description": "Invitar a clientes a mostrar su casa y dar tips de luces.",
+      "products_to_feature": [
+        "Luces LED"
+      ],
+      "timing": "Hasta el 24",
+      "why": "Videos de casas iluminadas llegan a 159.100 vistas.",
+      "trend_ids": [
+        "navidad-casas-iluminadas",
+        "decoracion-navidena-2026"
+      ],
+      "product_ids": [
+        "arbol-y-luces-navidad"
+      ],
+      "visual_hook": {
+        "category": "Holiday",
+        "idea": "Encendido de luces como apertura",
+        "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+      }
+    },
+    {
+      "title": "Recetas navideñas en freidora de aire",
+      "priority": "media",
+      "format": "TikTok",
+      "channels": [
+        "TikTok"
+      ],
+      "hook": "Cena navideña en 20 minutos.",
+      "description": "Receta con un modelo de freidora; verificar disponibilidad antes.",
+      "products_to_feature": [
+        "Freidora de aire"
+      ],
+      "timing": "Antes del 24",
+      "why": "Oferta de freidora de 9 litros con 40.300 vistas.",
+      "trend_ids": [
+        "compras-navidenas-electrodomesticos"
+      ],
+      "product_ids": [
+        "freidora-de-aire"
+      ]
+    }
+  ],
+  "methodology": "Fuentes: data/raw/2026-12-22/chrome.json (29 publicaciones de TikTok, Instagram y Facebook de 8 búsquedas fijas) y 3 búsquedas web con resultados parciales. No existe signals.json de hoy: faltan Google Trends, X, YouTube y Mercado Libre, así que no hay volúmenes de búsqueda. Las métricas son muestra pequeña; Instagram y Facebook casi no dan vistas. La tendencia política y la de compras navideñas se apoyan solo en prensa; no hay precios publicados salvo la oferta de freidora."
+}
