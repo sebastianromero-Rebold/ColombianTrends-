@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-22",
+   "headline": "Calor viral y casas iluminadas: Navidad, remodelación y asados son el ángulo del día para Homecenter.",
+   "counts": {
+    "national_trends": 5,
+    "homecenter_trends": 5,
+    "products": 6,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-21",
    "headline": "Calor récord y última semana de compras navideñas: neveras, freidoras de aire y decoración son la oportunidad para Homecenter.",
    "counts": {
