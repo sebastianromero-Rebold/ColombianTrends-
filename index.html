@@ -60,7 +60,7 @@ h2 .n{color:var(--accent);font-variant-numeric:tabular-nums}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--faint);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line)}
 td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
-td.num{text-align:right;font-variant-numeric:tabular-nums}th.num{text-align:right}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}th.num{text-align:right}
 .tablewrap{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow-x:auto}
 .cells{display:flex;gap:2px}.cells span{width:9px;height:16px;border-radius:2px;background:var(--panel2)}
 .cells span.s1{background:var(--s1)}.cells span.s2{background:var(--s2)}.cells span.s3{background:var(--s3)}.cells span.s4{background:var(--s4)}.cells span.s5{background:var(--s5)}
@@ -74,6 +74,21 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}th.num{text-align:righ
 .foot{color:var(--faint);font-size:12px;margin-top:40px}
 .daynav{display:flex;gap:8px;margin-left:auto}
 .daynav a{padding:4px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px}
+.chart{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:relative}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart text{fill:var(--muted);font:11px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.chart .gl{stroke:var(--line);stroke-width:1}.chart .ln{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chart .ln.rep{stroke:var(--faint)}.chart .area{fill:var(--accent);opacity:.1}
+.chart .pt{fill:var(--accent);stroke:var(--panel);stroke-width:2}.chart .pt.rep{fill:var(--panel);stroke:var(--faint)}
+.chart .cur{stroke:var(--muted);stroke-width:1;visibility:hidden}.chart .hit{fill:transparent;cursor:pointer}
+.chart .col{fill:var(--accent)}.chart .col.off{fill:var(--line)}.chart .col.rep{fill:var(--faint)}
+.tip{position:absolute;pointer-events:none;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;max-width:260px;display:none;z-index:3;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.tip b{font-size:14px}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:8px}
+.key span{display:inline-flex;align-items:center;gap:6px}.key i{width:10px;height:10px;border-radius:50%;background:var(--accent)}.key i.rep{background:none;border:2px solid var(--faint)}
+.multi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.multi .chart{padding:12px 14px}.multi .hd{display:flex;justify-content:space-between;gap:8px;font-size:13px;margin-bottom:6px}.multi .hd b{font-weight:600}
+details.data{margin-top:12px}details.data summary{cursor:pointer;color:var(--muted);font-size:13px}details.data .tablewrap{margin-top:8px;max-height:420px;overflow:auto}
 @media (max-width:720px){.two{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hbar{grid-template-columns:110px 1fr 40px}h1{font-size:22px}nav{margin-left:0}.metrics{grid-template-columns:1fr 1fr 1fr}}
 </style>
 </head>
@@ -83,6 +98,8 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}th.num{text-align:righ
   <nav id="nav">
     <a href="#/" data-r="dia">Hoy</a>
     <a href="#/ranking/7" data-r="ranking">Rankings</a>
+    <a href="#/evolucion/30" data-r="evolucion">Evolución</a>
+    <a href="#/cuentas" data-r="cuentas">Cuentas</a>
     <a href="#/archivo" data-r="archivo">Archivo</a>
   </nav>
 </div></header>
@@ -194,6 +211,18 @@ function recCard(r) {
   </div>`;
 }
 
+function accountCard(a) {
+  const rel = {alta: 'acc', media: 'warn'}[a.relevance] || '';
+  return `<div class="card">
+    <div class="row"><span class="chip ${rel}">relevancia ${esc(a.relevance)}</span><span class="chip">${esc(a.platform)}</span></div>
+    <h3><a href="#/cuentas">${esc(a.name)}</a></h3>
+    <p class="p"><b>Qué está moviendo:</b> ${esc(a.trend)}</p>
+    <p class="p"><b>Por qué importa:</b> ${esc(a.why_relevant)}</p>
+    ${a.homecenter_idea ? `<p class="p"><b>Idea para Homecenter:</b> ${esc(a.homecenter_idea)}</p>` : ''}
+    ${examples(a.examples)}
+  </div>`;
+}
+
 async function viewDay(date) {
   const idx = await getJSON('data/index.json');
   if (!idx.reports.length) return empty();
@@ -213,6 +242,7 @@ async function viewDay(date) {
     ${sec('03', 'Productos ganando relevancia', r.products, productCard)}
     ${sec('04', 'Línea blanca', r.white_goods, productCard)}
     ${sec('05', 'Recomendaciones de contenido', r.recommendations, recCard)}
+    ${sec('06', 'Cuentas en seguimiento', r.tracked_accounts, accountCard)}
     <p class="foot">${esc(r.methodology || '')}<br>Menciones, autores y alcance son de la muestra de publicaciones encontradas ese día, no del total de la conversación; n/d = sin dato. La fuerza (●) es una estimación del analista de 1 a 5.</p>`;
 }
 
@@ -301,6 +331,177 @@ async function viewRanking(days) {
     <p class="foot">Cada celda de "Actividad" es un ${days && days <= 31 ? 'día' : 'semana'}; el color indica la fuerza máxima de ese periodo.</p>`;
 }
 
+/* ---------- Evolución ---------- */
+const plain = v => v == null ? 'n/d' : v >= 1e6 ? (v / 1e6).toFixed(1).replace('.', ',').replace(',0', '') + ' M' : v >= 1e4 ? Math.round(v / 1e3) + ' mil' : Number(v).toLocaleString('es-CO');
+const METRICS = {
+  mentions: ['Menciones', 'publicaciones sobre los temas del día, en la muestra'],
+  authors: ['Autores', 'cuentas y canales en la muestra (una cuenta puede contar en varios temas)'],
+  potential_reach: ['Alcance potencial', 'suma de vistas y seguidores visibles en la muestra'],
+  new_posts: ['Publicaciones nuevas', 'ejemplos que no habían salido en ningún reporte anterior'],
+};
+let metric = 'mentions';
+
+function niceMax(v) {
+  if (v <= 4) return 4;
+  const p = 10 ** Math.floor(Math.log10(v));
+  return [1, 2, 4, 5, 10].map(k => k * p).find(k => k >= v);
+}
+
+// En periodos largos cada punto es una semana (promedio de los días medidos); si no, un día.
+function points(days, get) {
+  if (days.length <= 120) return days.map(d => ({from: d.date, to: d.date, v: get(d) ?? null, rep: !!d.repeated, day: d}));
+  const out = [];
+  for (let i = 0; i < days.length; i += 7) {
+    const w = days.slice(i, i + 7), all = w.filter(d => get(d) != null), fresh = all.filter(d => !d.repeated), use = fresh.length ? fresh : all;
+    out.push({from: w[0].date, to: w[w.length - 1].date, v: use.length ? Math.round(use.reduce((s, d) => s + get(d), 0) / use.length) : null, rep: use.length > 0 && !fresh.length, day: w[w.length - 1]});
+  }
+  return out;
+}
+const span = p => p.from === p.to ? shortDate(p.from) : `${shortDate(p.from)} – ${shortDate(p.to)}`;
+
+function lineChart(pts, w, h, canRepeat) {
+  const L = 52, R = 14, T = 12, B = 24, iw = w - L - R, ih = h - T - B;
+  const max = niceMax(Math.max(...pts.map(p => p.v || 0)));
+  const x = i => L + (pts.length < 2 ? iw / 2 : i * iw / (pts.length - 1)), y = v => T + ih - v / max * ih;
+  const grid = [0, .5, 1].map(k => `<line class="gl" x1="${L}" x2="${w - R}" y1="${y(max * k)}" y2="${y(max * k)}"/><text x="${L - 8}" y="${y(max * k) + 4}" text-anchor="end">${plain(max * k)}</text>`).join('');
+  let area = '', lines = '', run = [];
+  const flush = () => { if (run.length > 1) area += `<path class="area" d="M${x(run[0])},${y(0)}${run.map(i => `L${x(i)},${y(pts[i].v)}`).join('')}L${x(run[run.length - 1])},${y(0)}Z"/>`; run = []; };
+  pts.forEach((p, i) => {
+    if (p.v == null) return flush();
+    if (run.length) lines += `<path class="ln ${canRepeat && p.rep ? 'rep' : ''}" d="M${x(i - 1)},${y(pts[i - 1].v)}L${x(i)},${y(p.v)}"/>`;
+    run.push(i);
+  });
+  flush();
+  const dotsSvg = pts.map((p, i) => p.v == null ? '' : `<circle class="pt ${canRepeat && p.rep ? 'rep' : ''}" cx="${x(i)}" cy="${y(p.v)}" r="${pts.length > 45 ? 4 : 5}"/>`).join('');
+  const every = Math.max(1, Math.ceil(pts.length / Math.max(2, Math.floor(iw / 80))));
+  const ticks = pts.map((p, i) => (pts.length - 1 - i) % every ? '' : `<text x="${x(i)}" y="${h - 4}" text-anchor="${i === pts.length - 1 && i ? 'end' : 'middle'}">${shortDate(p.from)}</text>`).join('');
+  const bw = pts.length < 2 ? iw : iw / (pts.length - 1);
+  const hits = pts.map((p, i) => `<rect class="hit" data-i="${i}" x="${x(i) - bw / 2}" y="${T}" width="${bw}" height="${ih}"/>`).join('');
+  return `<svg viewBox="0 0 ${w} ${h}" height="${h}" role="img">${grid}${area}${lines}<line class="cur" y1="${T}" y2="${T + ih}"/>${dotsSvg}${ticks}${hits}</svg>`;
+}
+
+function colChart(pts, w, h, canRepeat) {
+  const B = 18, ih = h - B - 4, max = Math.max(...pts.map(p => p.v || 0), 1), slot = w / pts.length, bw = Math.min(24, Math.max(1, slot - 2));
+  const bars = pts.map((p, i) => {
+    const cx = i * slot + (slot - bw) / 2, bh = p.v ? Math.max(2, p.v / max * ih) : 0, r = Math.min(4, bw / 2, bh);
+    if (!bh) return p.v === 0 ? `<rect class="col off" x="${cx}" y="${4 + ih - 1}" width="${bw}" height="1"/>` : '';
+    return `<path class="col ${canRepeat && p.rep ? 'rep' : ''}" d="M${cx},${4 + ih}v${-(bh - r)}q0,${-r} ${r},${-r}h${bw - 2 * r}q${r},0 ${r},${r}v${bh - r}z"/>`;
+  }).join('');
+  const hits = pts.map((p, i) => `<rect class="hit" data-i="${i}" x="${i * slot}" y="0" width="${slot}" height="${ih + 4}"/>`).join('');
+  return `<svg viewBox="0 0 ${w} ${h}" height="${h}" role="img"><line class="gl" x1="0" x2="${w}" y1="${4 + ih}" y2="${4 + ih}"/>${bars}<text x="0" y="${h - 3}">${shortDate(pts[0].from)}</text><text x="${w}" y="${h - 3}" text-anchor="end">${shortDate(pts[pts.length - 1].to)}</text>${hits}</svg>`;
+}
+
+function wireTip(box, pts, html, href) {
+  const tip = box.querySelector('.tip'), cur = box.querySelector('.cur'), svg = box.querySelector('svg');
+  const hide = () => { tip.style.display = 'none'; if (cur) cur.style.visibility = 'hidden'; };
+  svg.addEventListener('pointerleave', hide);
+  svg.querySelectorAll('.hit').forEach(r => {
+    const p = pts[+r.dataset.i];
+    r.addEventListener('pointerenter', () => {
+      const b = r.getBoundingClientRect(), o = box.getBoundingClientRect(), mid = b.left + b.width / 2 - o.left;
+      tip.innerHTML = html(p); tip.style.display = 'block';
+      tip.style.left = Math.max(4, Math.min(o.width - tip.offsetWidth - 4, mid + (mid > o.width / 2 ? -tip.offsetWidth - 12 : 12))) + 'px';
+      tip.style.top = '36px';
+      if (cur) { const c = +r.getAttribute('x') + +r.getAttribute('width') / 2; cur.setAttribute('x1', c); cur.setAttribute('x2', c); cur.style.visibility = 'visible'; }
+    });
+    if (href && href(p)) r.addEventListener('click', () => { location.hash = href(p); });
+  });
+}
+
+function multiples(id, days, series, label, canRepeat) {
+  const root = document.getElementById(id);
+  root.innerHTML = series.map(([name, , note]) => `<div class="chart"><div class="hd"><b>${esc(name)}</b><span class="sub">${esc(note)}</span></div><div class="plot"></div><div class="tip"></div></div>`).join('');
+  [...root.children].forEach((box, i) => {
+    const pts = points(days, series[i][1]);
+    box.querySelector('.plot').innerHTML = colChart(pts, Math.max(200, box.clientWidth - 30), 84, canRepeat);
+    wireTip(box, pts, p => `<span class="sub">${span(p)}</span><br><b>${plain(p.v)}</b> ${p.v == null ? '· sin dato' : label}${canRepeat && p.rep ? '<br><span class="sub">Repite las cifras del reporte anterior</span>' : ''}`, p => p.day.report ? `#/dia/${p.day.date}` : '');
+  });
+}
+
+async function viewEvolution(n) {
+  n = Number(n) || 0;
+  const all = (await getJSON('data/timeline.json')).days;
+  if (!all.length) return empty();
+  const days = n ? all.slice(-n) : all;
+  const rep = days.filter(d => d.report), repeated = rep.filter(d => d.repeated).length, noSample = rep.filter(d => !d.repeated && d.mentions == null).length, noReport = days.length - rep.length;
+  const fresh = rep.filter(d => !d.repeated && d.mentions != null);
+  const avg = f => fresh.length ? Math.round(fresh.reduce((s, d) => s + (d[f] || 0), 0) / fresh.length) : null;
+  const peak = fresh.reduce((a, d) => !a || d.mentions > a.mentions ? d : a, null);
+  const top = scope => {
+    const t = {}; for (const d of rep) for (const g in d[scope]) t[g] = (t[g] || 0) + d[scope][g];
+    return Object.entries(t).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([g, v]) => [g, d => d.report ? d[scope][g] || 0 : null, `${plain(v)} acumulada`]);
+  };
+  const sources = Object.keys(all[all.length - 1].sources);
+  $app.innerHTML = `
+    <h1>Evolución de la conversación</h1>
+    <p class="sub">Cómo cambian día a día las conversaciones detectadas y lo que el radar escucha. Pasa el cursor para ver el detalle; clic en un día abre su reporte.</p>
+    <div class="tools">${[[7, 'Semana'], [30, 'Mes'], [365, 'Año'], [0, 'Todo']].map(([k, v]) => `<button class="${k === n ? 'on' : ''}" onclick="location.hash='#/evolucion/${k}'">${v}</button>`).join('')}</div>
+    <div class="kpis">
+      <div class="kpi"><div class="lbl">Menciones por día medido</div><div class="v">${plain(avg('mentions'))}</div></div>
+      <div class="kpi"><div class="lbl">Alcance por día medido</div><div class="v">${plain(avg('potential_reach'))}</div></div>
+      <div class="kpi"><div class="lbl">Día con más menciones</div><div class="v">${peak ? `<a href="#/dia/${peak.date}">${shortDate(peak.date)}</a>` : 'n/d'}</div></div>
+      <div class="kpi"><div class="lbl">Días con medición nueva</div><div class="v">${fresh.length} <span class="sub" style="font-size:14px;font-weight:500">de ${days.length}</span></div></div>
+    </div>
+    <h2><span class="n">01</span> Línea de tiempo</h2>
+    <div class="tools" id="mt" style="margin-top:0">${Object.entries(METRICS).map(([k, v]) => `<button data-m="${k}">${v[0]}</button>`).join('')}</div>
+    <div class="chart" id="main"><div class="key"></div><div class="plot"></div><div class="tip"></div></div>
+    <p class="foot" style="margin-top:10px">En este periodo: ${repeated} ${repeated === 1 ? 'día repitió' : 'días repitieron'} las cifras del reporte anterior, ${noSample} sin muestra de publicaciones y ${noReport} sin reporte. Los promedios solo usan los días con medición nueva.</p>
+    <h2><span class="n">02</span> Temas de la categoría Homecenter</h2><p class="sub" style="margin-top:-8px">Fuerza sumada por día (1 a 5 por tendencia o producto); en gris, los días que repitieron el reporte anterior. Cada gráfica tiene su propia escala.</p><div class="multi" id="m-hc"></div>
+    <h2><span class="n">03</span> Temas nacionales</h2><p class="sub" style="margin-top:-8px">Fuerza sumada por día; en gris, los días repetidos. Cada gráfica tiene su propia escala.</p><div class="multi" id="m-nac"></div>
+    <h2><span class="n">04</span> Acciones de escucha: señales recogidas por fuente</h2><p class="sub" style="margin-top:-8px">Cuánto material recogió el radar en cada fuente. Un espacio vacío es un día en que esa recolección no corrió. Cada gráfica tiene su propia escala.</p><div class="multi" id="m-src"></div>
+    <details class="data"><summary>Ver los datos en tabla</summary><div class="tablewrap"><table><thead><tr><th>Día</th><th class="num">Menciones</th><th class="num">Autores</th><th class="num">Alcance</th><th class="num">Publ. nuevas</th>${sources.map(s => `<th class="num">${esc(s)}</th>`).join('')}<th>Estado</th></tr></thead><tbody>${[...days].reverse().map(d => `<tr><td>${d.report ? `<a href="#/dia/${d.date}">${shortDate(d.date)}</a>` : shortDate(d.date)}</td>${['mentions', 'authors', 'potential_reach', 'new_posts'].map(k => `<td class="num">${plain(d[k])}</td>`).join('')}${sources.map(s => `<td class="num">${plain(d.sources[s])}</td>`).join('')}<td class="sub">${!d.report ? 'sin reporte' : d.repeated ? 'cifras repetidas' : d.mentions == null ? 'sin muestra' : 'medición nueva'}</td></tr>`).join('')}</tbody></table></div></details>`;
+  const draw = () => {
+    const box = document.getElementById('main');
+    document.querySelectorAll('#mt button').forEach(b => { const on = b.dataset.m === metric; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+    const [name, desc] = METRICS[metric], canRepeat = metric !== 'new_posts';
+    const pts = points(days, d => d[metric]);
+    box.querySelector('.key').innerHTML = `<span><b style="color:var(--text)">${name}</b>${desc}</span>${canRepeat ? '<span><i></i>medición nueva</span><span><i class="rep"></i>cifras repetidas del día anterior</span>' : ''}`;
+    box.querySelector('.plot').innerHTML = lineChart(pts, Math.max(300, box.clientWidth - 34), 260, canRepeat);
+    wireTip(box, pts, p => `<span class="sub">${span(p)}</span><br>${p.v == null ? (p.day.report ? 'Sin muestra de publicaciones' : 'Sin reporte') : `<b>${plain(p.v)}</b> ${name.toLowerCase()}${canRepeat && p.rep ? '<br><span class="sub">Repite las cifras del reporte anterior</span>' : ''}`}${p.from === p.to && p.day.headline ? `<br>${esc(p.day.headline)}` : ''}`, p => p.day.report ? `#/dia/${p.day.date}` : '');
+  };
+  const drawAll = () => {
+    draw();
+    multiples('m-hc', days, top('homecenter'), 'de fuerza', true);
+    multiples('m-nac', days, top('nacional'), 'de fuerza', true);
+    multiples('m-src', days, sources.map(s => { const v = days.map(d => d.sources[s]).filter(x => x != null); return [s, d => d.sources[s], v.length ? `${v.length} de ${days.length} días` : 'sin datos']; }), 'señales');
+  };
+  document.querySelectorAll('#mt button').forEach(b => b.onclick = () => { metric = b.dataset.m; draw(); });
+  drawAll();
+  redraw = drawAll;
+}
+let redraw = null, rz;
+addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => redraw && redraw(), 150); });
+
+/* ---------- Cuentas en seguimiento ---------- */
+async function viewAccounts() {
+  const data = await getJSON('data/accounts.json');
+  const eng = p => p.likes == null && p.comments == null ? null : (p.likes || 0) + (p.comments || 0) + (p.shares || 0);
+  const days = Math.max(0, ...data.accounts.map(a => a.followers.length));
+  const all = data.accounts.flatMap(a => a.posts.map(p => ({...p, acc: a}))).sort((a, b) => (b.date || '').localeCompare(a.date || '') || (eng(b) || 0) - (eng(a) || 0));
+  $app.innerHTML = `
+    <h1>Cuentas en seguimiento</h1>
+    <p class="sub">${data.accounts.length} perfiles que marcan tendencia. El radar los revisa cada día y usa sus publicaciones recientes como señales.${data.updated ? ` Última revisión: ${longDate(data.updated)}.` : ''}</p>
+    <h2><span class="n">01</span> Perfiles</h2>
+    <div class="tablewrap"><table><thead><tr><th>Cuenta</th><th>Red</th><th>Qué aporta</th><th class="num">Seguidores</th><th class="num">Cambio</th><th class="num">Publ. vistas</th><th>Publicación más fuerte</th></tr></thead><tbody>
+    ${data.accounts.map(a => {
+      const f = a.followers, last = f.length ? f[f.length - 1] : null, d = f.length > 1 ? last[1] - f[0][1] : null;
+      const best = [...a.posts].sort((x, y) => (eng(y) || 0) - (eng(x) || 0))[0];
+      return `<tr><td><a href="${safeUrl(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a><div class="sub" style="font-size:12px">@${esc(a.handle)} · ${esc(a.country)}</div></td><td><span class="chip">${esc(a.platform)}</span></td><td>${esc(a.focus)}</td>
+        <td class="num">${last ? plain(last[1]) : 'n/d'}</td><td class="num">${d == null ? '<span class="sub">–</span>' : `${d > 0 ? '+' : d < 0 ? '−' : ''}${plain(Math.abs(d))}<div class="sub" style="font-size:12px">desde ${shortDate(f[0][0])}</div>`}</td><td class="num">${a.posts.length}</td>
+        <td>${best ? `<a href="${safeUrl(best.url)}" target="_blank" rel="noopener">${esc((best.text || 'Ver publicación').slice(0, 70))}${(best.text || '').length > 70 ? '…' : ''}</a><div class="sub" style="font-size:12px">${best.views != null ? plain(best.views) + ' vistas · ' : ''}${plain(best.likes)} likes</div>` : '<span class="sub">Sin publicaciones recientes</span>'}</td></tr>`;
+    }).join('')}</tbody></table></div>
+    ${days < 2 ? '<p class="foot" style="margin-top:10px">El cambio de seguidores aparece desde la segunda revisión.</p>' : ''}
+    <h2><span class="n">02</span> Publicaciones recientes</h2>
+    <div class="tools" id="af" style="margin-top:0"><button class="on" data-p="">Todas</button>${[...new Set(data.accounts.map(a => a.platform))].map(p => `<button data-p="${esc(p)}">${esc(p)}</button>`).join('')}</div>
+    <div class="tablewrap"><table><thead><tr><th>Fecha</th><th>Cuenta</th><th>Publicación</th><th class="num">Vistas</th><th class="num">Likes</th><th class="num">Comentarios</th></tr></thead><tbody id="ap"></tbody></table></div>
+    ${data.tools.length ? `<h2><span class="n">03</span> Herramientas de consulta</h2><div class="grid">${data.tools.map(t => `<div class="card"><div class="row"><span class="chip">${esc(t.platform)}</span></div><h3><a href="${safeUrl(t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a></h3><p class="p">${esc(t.focus)}</p><p class="p sub">${esc(t.note)}</p></div>`).join('')}</div>` : ''}
+    <p class="foot">Instagram no muestra vistas y redondea los likes por encima de 10 mil. Las cifras son las de la última vez que se vio cada publicación. “× lo normal” compara sus likes con la mediana de la cuenta, cuando hay al menos 5 publicaciones.</p>`;
+  const fill = p => { document.getElementById('ap').innerHTML = all.filter(x => !p || x.platform === p).slice(0, 60).map(x => `<tr><td style="white-space:nowrap">${x.date ? shortDate(x.date) : 'n/d'}</td><td style="white-space:nowrap">${esc(x.acc.name)}<div class="sub" style="font-size:12px">${esc(x.platform)}${x.author && x.author.slice(1).toLowerCase() !== x.acc.handle.toLowerCase() ? ` · con ${esc(x.author)}` : ''}</div></td>
+      <td><a href="${safeUrl(x.url)}" target="_blank" rel="noopener">${esc((x.text || 'Ver publicación').slice(0, 140))}${(x.text || '').length > 140 ? '…' : ''}</a>${x.vs_median >= 2 ? ` <span class="chip acc">${String(x.vs_median).replace('.', ',')}× lo normal</span>` : ''}</td><td class="num">${plain(x.views)}</td><td class="num">${plain(x.likes)}</td><td class="num">${plain(x.comments)}</td></tr>`).join('') || '<tr><td colspan="6" class="sub">Aún no hay publicaciones.</td></tr>'; };
+  document.querySelectorAll('#af button').forEach(b => b.onclick = () => { document.querySelectorAll('#af button').forEach(c => c.classList.toggle('on', c === b)); fill(b.dataset.p); });
+  fill('');
+}
+
 async function viewArchive() {
   const idx = await getJSON('data/index.json');
   if (!idx.reports.length) return empty();
@@ -316,8 +517,11 @@ async function route() {
   const [, view, arg] = (location.hash || '#/').split('/');
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.r === (view || 'dia')));
   window.scrollTo(0, 0);
+  redraw = null;
   try {
     if (view === 'ranking') await viewRanking(arg ?? 7);
+    else if (view === 'evolucion') await viewEvolution(arg ?? 30);
+    else if (view === 'cuentas') await viewAccounts();
     else if (view === 'archivo') await viewArchive();
     else await viewDay(view === 'dia' ? arg : null);
   } catch (e) {

@@ -3,7 +3,8 @@
 Corre en el computador de Sebastián a las 9:30 a. m. con Claude in Chrome (el PC está encendido desde esa hora). Su único trabajo es
 encontrar publicaciones **reales y recientes** de redes sociales en Colombia, leer su alcance
 visible y guardarlas en `data/raw/AAAA-MM-DD/chrome.json` para que el agente del radar (10:00 a. m.)
-las use como ejemplos y métricas. No analiza ni redacta el radar.
+las use como ejemplos y métricas. Después revisa las cuentas en seguimiento de `config/cuentas.json` y
+las guarda en `data/raw/AAAA-MM-DD/accounts.json`. No analiza ni redacta el radar.
 
 ## Reglas
 
@@ -84,4 +85,55 @@ las use como ejemplos y métricas. No analiza ni redacta el radar.
    git pull --rebase -q origin main && git push -q origin main
    ```
 
-Termina con una línea: cuántas publicaciones por red, cuántas con cifras y si hubo errores.
+8. **Cuentas en seguimiento** (después de subir `chrome.json`, para que un retraso aquí no lo afecte).
+   Recorre `accounts` de `config/cuentas.json`; `window_days` y `posts_per_account` dicen qué tan
+   recientes y cuántas publicaciones leer por cuenta. Navega a cada `url` y espera a que cargue.
+   - **Perfil de TikTok** (espera 6 a 8 segundos):
+     ```js
+     (() => { const u = JSON.parse(document.getElementById('__UNIVERSAL_DATA_FOR_REHYDRATION__').textContent)
+         .__DEFAULT_SCOPE__['webapp.user-detail'].userInfo;
+       return { followers: +u.stats.followerCount, posts: [...document.querySelectorAll('a[href*="/video/"],a[href*="/photo/"]')].slice(0, 12)
+         .map(a => new Date(Number(BigInt(a.href.match(/\d{15,}/)[0]) >> 32n) * 1000 - 5 * 3600e3).toISOString().slice(0, 10) + ' ' + a.href) }; })()
+     ```
+   - **Perfil de Instagram** (espera 5 segundos):
+     ```js
+     (() => { const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+       return { og: document.querySelector('meta[property="og:description"]')?.content,
+         posts: [...document.querySelectorAll('a[href*="/p/"],a[href*="/reel/"]')].slice(0, 12).map(a => { let n = 0n;
+           for (const x of a.href.match(/\/(?:p|reel)\/([^/]+)/)[1]) n = n * 64n + BigInt(A.indexOf(x));
+           return new Date(Number((n >> 23n) + 1314220021721n) - 5 * 3600e3).toISOString().slice(0, 10) + ' ' + a.href; }) }; })()
+     ```
+     Los seguidores salen de `og` (`"746K seguidores, …"` → `746000`).
+   - La fecha que devuelven los scripts sale del id de la publicación. Las primeras suelen ser
+     publicaciones **ancladas y viejas**: descarta todo lo que sea anterior a `window_days` días y
+     toma las `posts_per_account` más recientes. Si no hay ninguna, deja solo los seguidores.
+   - Abre cada una y lee sus cifras igual que en los pasos 4 y 5 (`"276K likes"` → `276000`).
+     Las colaboraciones publicadas desde la cuenta de un creador cuentan: `author` es el creador y
+     `account` es la cuenta seguida.
+   - **`tools` → Creator Search Insights**: abre la URL. Si pide iniciar sesión, no lo hagas:
+     anótalo en `errors` y sigue. Si ya hay sesión, guarda en `search_insights` hasta 15 temas
+     visibles para Colombia (`topic` y, si aparece, `popularity`).
+   - Si un perfil no existe, es privado o quedó vacío, anótalo en `errors`. No lo reemplaces por otro.
+
+   ```json
+   {
+     "date": "AAAA-MM-DD",
+     "collected_at": "AAAA-MM-DDTHH:MM:SS-05:00",
+     "accounts": [ { "id": "tiktok-converzzo", "followers": 937105 } ],
+     "posts": [
+       { "account": "tiktok-converzzo", "platform": "TikTok", "url": "https://www.tiktok.com/@converzzo/video/123",
+         "author": "@converzzo", "date": "2026-12-21", "text": "Descripción (máx. 200 caracteres)",
+         "views": 16000, "likes": 1290, "comments": 6, "shares": 119 }
+     ],
+     "search_insights": [ { "topic": "…", "popularity": null } ],
+     "errors": []
+   }
+   ```
+   `account` e `id` deben ser exactamente un `id` de `config/cuentas.json`. Súbelo:
+   ```bash
+   python -m json.tool data/raw/$D/accounts.json > /dev/null && git add data/raw/$D/accounts.json
+   git commit -m "Cuentas en seguimiento $D"
+   git pull --rebase -q origin main && git push -q origin main
+   ```
+
+Termina con una línea: cuántas cuentas revisaste, cuántas publicaciones por red, cuántas con cifras y si hubo errores.

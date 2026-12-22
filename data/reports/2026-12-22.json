@@ -1117,5 +1117,167 @@
       ]
     }
   ],
-  "methodology": "Fuentes: data/raw/2026-12-22/chrome.json (29 publicaciones de TikTok, Instagram y Facebook de 8 búsquedas fijas) y 3 búsquedas web con resultados parciales. No existe signals.json de hoy: faltan Google Trends, X, YouTube y Mercado Libre, así que no hay volúmenes de búsqueda. Las métricas son muestra pequeña; Instagram y Facebook casi no dan vistas. La tendencia política y la de compras navideñas se apoyan solo en prensa; no hay precios publicados salvo la oferta de freidora."
+  "tracked_accounts": [
+    {
+      "id": "instagram-interrapidisimo-co",
+      "name": "Inter Rapidísimo",
+      "platform": "Instagram",
+      "relevance": "alta",
+      "trend": "Su comercial de Navidad del 13 de diciembre suma cerca de 276 mil likes y 13 mil comentarios. Lo anunció antes con dos piezas de expectativa como “el último comercial de Navidad que haremos”.",
+      "why_relevant": "Es la publicación de marca colombiana con más interacción entre las cuentas seguidas: una historia emotiva con fecha y hora de estreno.",
+      "homecenter_idea": "Anunciar con días de anticipación el estreno de una pieza de cierre de año sobre las casas que se transformaron en 2026.",
+      "trend_ids": [],
+      "examples": [
+        {
+          "url": "https://www.instagram.com/interrapidisimo_co/reel/Dg6OnbtNSW1/",
+          "platform": "Instagram",
+          "author": "@interrapidisimo_co",
+          "date": "2026-12-13",
+          "description": "Comercial de Navidad: “será mejor entregar que recibir”",
+          "engagement": "276.000 likes · 13.000 comentarios",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.instagram.com/interrapidisimo_co/p/DgtWFPdJ279/",
+          "platform": "Instagram",
+          "author": "@interrapidisimo_co",
+          "date": "2026-12-08",
+          "description": "Expectativa: invitación a ver el último comercial de Navidad",
+          "engagement": "14.000 likes · 388 comentarios",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram-elmandelosdescuentos",
+      "name": "El man de los descuentos",
+      "platform": "Instagram",
+      "relevance": "alta",
+      "trend": "Su video sobre un posible IVA del 19% a compras en Amazon, Temu, Shein y Mercado Libre tiene 4.828 likes y 542 comentarios, muy por encima de sus otras dos publicaciones recientes. El cobro es lo que afirma el creador; no se verificó.",
+      "why_relevant": "El precio de comprar en plataformas del exterior está generando conversación entre compradores sensibles al descuento.",
+      "homecenter_idea": "Mostrar opciones de bajo precio con entrega y garantía local, sin mencionar el impuesto ni la ley.",
+      "trend_ids": [],
+      "examples": [
+        {
+          "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhN93cRiHAS/",
+          "platform": "Instagram",
+          "author": "@elmandelosdescuentos",
+          "date": "2026-12-21",
+          "description": "Explica el IVA que, según el creador, se cobraría a compras en plataformas",
+          "engagement": "4.828 likes · 542 comentarios",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhPQM1YRwSH/",
+          "platform": "Instagram",
+          "author": "@elmandelosdescuentos",
+          "date": "2026-12-21",
+          "description": "Prueba productos nuevos de D1 y los califica",
+          "engagement": "1.604 likes · 9 comentarios",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "tiktok-eljohanvii",
+      "name": "Johanvii",
+      "platform": "TikTok",
+      "relevance": "media",
+      "trend": "Explicar algo cotidiano con curiosidad sigue funcionando: el video sobre las cordales llegó a 1,9 M de vistas y el de la señal WOW a 669.900.",
+      "why_relevant": "Confirma el formato “te explico por qué pasa esto” para alcance masivo.",
+      "homecenter_idea": "Serie corta “¿por qué pasa esto en tu casa?”: humedad en la pared, breaker que se salta, ducha que pierde presión.",
+      "trend_ids": [],
+      "examples": [
+        {
+          "url": "https://www.tiktok.com/@eljohanvii/video/7718604562856283412",
+          "platform": "TikTok",
+          "author": "@eljohanvii",
+          "date": "2026-12-12",
+          "description": "Explica por qué le quitaron las cordales",
+          "engagement": "253.900 likes · 3.434 comentarios",
+          "reach": 1900000,
+          "reach_basis": "vistas"
+        },
+        {
+          "url": "https://www.tiktok.com/@eljohanvii/video/7719322729647803655",
+          "platform": "TikTok",
+          "author": "@eljohanvii",
+          "date": "2026-12-14",
+          "description": "Cuenta la historia de la señal espacial WOW",
+          "engagement": "127.400 likes · 3.190 comentarios",
+          "reach": 669900,
+          "reach_basis": "vistas"
+        }
+      ]
+    },
+    {
+      "id": "instagram-converzzo",
+      "name": "Converzzo",
+      "platform": "Instagram",
+      "relevance": "media",
+      "trend": "Las herramientas gratis de Edits son su contenido más fuerte del periodo (3.309 likes) y ayer publicó una guía de ganchos de storytelling para Navidad.",
+      "why_relevant": "Da recursos de edición y ganchos que el equipo puede aplicar ya.",
+      "homecenter_idea": "Reescribir “Regalos para Navidad” como historia: punto de partida, tensión y resultado en un antes y después.",
+      "trend_ids": [],
+      "examples": [
+        {
+          "url": "https://www.instagram.com/converzzo/reel/DhBFQ5VSV0Q/",
+          "platform": "Instagram",
+          "author": "@converzzo",
+          "date": "2026-12-16",
+          "description": "Herramientas gratis de Edits, como quitar el fondo",
+          "engagement": "3.309 likes · 28 comentarios",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.instagram.com/converzzo/p/DhN9KchEeLw/",
+          "platform": "Instagram",
+          "author": "@converzzo",
+          "date": "2026-12-21",
+          "description": "Cómo abrir una historia en vez de anunciar el tema",
+          "engagement": "697 likes · 6 comentarios",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    },
+    {
+      "id": "instagram-sodimacperu",
+      "name": "Sodimac Perú",
+      "platform": "Instagram",
+      "relevance": "media",
+      "trend": "Su colaboración navideña con el creador Franco Cabrera logró 193 likes y 61 comentarios, frente a 40 likes en cada una de sus dos piezas propias.",
+      "why_relevant": "Benchmark directo de la categoría: con humor y un creador, la marca genera más conversación que con consejos propios.",
+      "homecenter_idea": "Recorrido con humor de un creador colombiano por los “infaltables” que nadie recuerda antes de la cena de Navidad.",
+      "trend_ids": [],
+      "examples": [
+        {
+          "url": "https://www.instagram.com/francocabrera/reel/Dg_XYpktKaB/",
+          "platform": "Instagram",
+          "author": "@francocabrera",
+          "date": "2026-12-15",
+          "description": "Recorrido con humor por los infaltables de Navidad",
+          "engagement": "193 likes · 61 comentarios",
+          "reach": null,
+          "reach_basis": null
+        },
+        {
+          "url": "https://www.instagram.com/sodimacperu/reel/Dg-8J--o7VB/",
+          "platform": "Instagram",
+          "author": "@sodimacperu",
+          "date": "2026-12-15",
+          "description": "Errores al hacer un baño minimalista",
+          "engagement": "40 likes · 4 comentarios",
+          "reach": null,
+          "reach_basis": null
+        }
+      ]
+    }
+  ],
+  "methodology": "Fuentes: data/raw/2026-12-22/chrome.json (29 publicaciones de TikTok, Instagram y Facebook de 8 búsquedas fijas) y 3 búsquedas web con resultados parciales. No existe signals.json de hoy: faltan Google Trends, X, YouTube y Mercado Libre, así que no hay volúmenes de búsqueda. Las métricas son muestra pequeña; Instagram y Facebook casi no dan vistas. La tendencia política y la de compras navideñas se apoyan solo en prensa; no hay precios publicados salvo la oferta de freidora. Las cuentas en seguimiento se leyeron a las 11:00 a. m. y se agregaron después del envío a Slack; no cambian las métricas del día."
 }

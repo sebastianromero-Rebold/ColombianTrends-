@@ -4,6 +4,7 @@ import re
 import sys
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
 SUBCATEGORIES = {"mejoramiento del hogar", "construcción", "remodelación", "decoración", "ferretería",
                  "herramientas", "muebles", "electrodomésticos", "jardinería", "DIY"}
 MOMENTUM = {"subiendo", "pico", "estable", "bajando"}
@@ -61,6 +62,35 @@ def check_item(kind, i, item, errors, warnings, need_title="title"):
             errors.append(f"{where}.metrics.basis: debe ser 'muestra' o 'fuente publicada'")
 
 
+def check_accounts(report, ids, errors, warnings):
+    """Cuentas en seguimiento: cada enlace debe salir de lo que se recolectó ese día."""
+    day = ROOT / "data" / "raw" / str(report.get("date")) / "accounts.json"
+    items = report.get("tracked_accounts") or []
+    if not items:
+        if day.exists():
+            warnings.append("tracked_accounts: hay accounts.json de hoy y el reporte no lo usa")
+        return
+    known = {a["id"] for a in json.loads((ROOT / "config" / "cuentas.json").read_text(encoding="utf-8"))["accounts"]}
+    seen = {p.get("url") for p in json.loads(day.read_text(encoding="utf-8")).get("posts") or []} if day.exists() else set()
+    for i, a in enumerate(items):
+        where = f"tracked_accounts[{i}]"
+        if a.get("id") not in known:
+            errors.append(f"{where}: id '{a.get('id')}' no está en config/cuentas.json")
+        for k in ("name", "trend", "why_relevant"):
+            if not a.get(k):
+                errors.append(f"{where}: falta {k}")
+        if a.get("relevance") not in INTENT:
+            errors.append(f"{where}: relevance debe ser alta, media o baja")
+        for tid in a.get("trend_ids") or []:
+            if tid not in ids:
+                errors.append(f"{where}: trend_id '{tid}' no existe en el reporte")
+        if not a.get("examples"):
+            errors.append(f"{where}: necesita al menos 1 ejemplo")
+        for e in a.get("examples") or []:
+            if e.get("url") not in seen:
+                errors.append(f"{where}: {e.get('url')} no está en accounts.json de ese día")
+
+
 def validate(report, warnings=None):
     errors = []
     warnings = [] if warnings is None else warnings
@@ -88,6 +118,7 @@ def validate(report, warnings=None):
                 errors.append(f"{kind}[{i}]: subcategory inválida ({p.get('subcategory')})")
             if not p.get("purchase_intent"):
                 warnings.append(f"{kind}[{i}]: falta purchase_intent")
+    check_accounts(report, set(ids) | product_ids, errors, warnings)
     if not report.get("white_goods"):
         warnings.append("white_goods: no hay sección de línea blanca")
     for i, r in enumerate(report.get("recommendations") or []):

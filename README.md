@@ -13,20 +13,27 @@ rankings por semana, mes y año.
 5:40 a. m.  GitHub Action collect.yml: Google Trends, X, YouTube, autocompletar, Mercado Libre
             └─ data/raw/AAAA-MM-DD/signals.json
 9:30 a. m.  Tarea en Chrome del PC de Sebastián (prompts/chrome_recoleccion.md)
-            └─ data/raw/AAAA-MM-DD/chrome.json: TikTok, Instagram, Facebook
+            ├─ data/raw/AAAA-MM-DD/chrome.json: TikTok, Instagram, Facebook
+            └─ data/raw/AAAA-MM-DD/accounts.json: cuentas en seguimiento (config/cuentas.json)
 10:00 a. m. Rutina de Claude (claude.ai/code/routines)
             └─ sigue prompts/radar_diario.md: investiga en web y redes públicas,
                escribe data/reports/AAAA-MM-DD.json y lo sube a GitHub
             ↓  push
 ~10:10 a. m. GitHub Action .github/workflows/radar.yml
             ├─ valida el reporte (scripts/validate_report.py)
-            ├─ regenera data/index.json y data/history.json (scripts/build_history.py)
+            ├─ regenera index, history, timeline y accounts en data/ (scripts/build_history.py)
             └─ programa el mensaje con chat.scheduleMessage (scripts/slack_send.py)
 10:30 a. m. Slack entrega el radar al canal y por DM a las personas de config/slack.json
 ```
 
 Si el reporte llega después de las 10:30, el mensaje sale de inmediato. `data/slack_log.json`
 evita envíos duplicados del mismo día.
+
+**Evolución** (`#/evolucion`): línea de tiempo diaria de menciones, autores, alcance, temas y señales
+recogidas por fuente. Marca en gris los días que repitieron las cifras del reporte anterior.
+
+**Cuentas en seguimiento** (`#/cuentas`): para agregar o quitar un perfil, edita `config/cuentas.json`.
+Usa un `id` nuevo y no lo cambies después: el histórico se guarda por `id`.
 
 ## Qué datos son reales
 

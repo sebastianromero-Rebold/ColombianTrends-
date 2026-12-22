@@ -1,0 +1,108 @@
+{
+ "window_days": 14,
+ "posts_per_account": 3,
+ "accounts": [
+  {
+   "id": "instagram-instagram",
+   "name": "Instagram",
+   "platform": "Instagram",
+   "handle": "instagram",
+   "url": "https://www.instagram.com/instagram/",
+   "country": "Global",
+   "focus": "Formatos y funciones que impulsa la propia plataforma"
+  },
+  {
+   "id": "instagram-tapoutside",
+   "name": "TAP Academy (Alex)",
+   "platform": "Instagram",
+   "handle": "tapoutside",
+   "url": "https://www.instagram.com/tapoutside/",
+   "country": "Global",
+   "focus": "Ideas de contenido e historias para marcas"
+  },
+  {
+   "id": "instagram-elmandelosdescuentos",
+   "name": "El man de los descuentos",
+   "platform": "Instagram",
+   "handle": "elmandelosdescuentos",
+   "url": "https://www.instagram.com/elmandelosdescuentos/",
+   "country": "Colombia",
+   "focus": "Ofertas, precios y retail en Colombia"
+  },
+  {
+   "id": "tiktok-converzzo",
+   "name": "Converzzo",
+   "platform": "TikTok",
+   "handle": "converzzo",
+   "url": "https://www.tiktok.com/@converzzo",
+   "country": "Global",
+   "focus": "Edición, hooks y herramientas para creadores"
+  },
+  {
+   "id": "instagram-converzzo",
+   "name": "Converzzo",
+   "platform": "Instagram",
+   "handle": "converzzo",
+   "url": "https://www.instagram.com/converzzo/",
+   "country": "Global",
+   "focus": "Edición, hooks y herramientas para creadores"
+  },
+  {
+   "id": "tiktok-andersonch7",
+   "name": "Anderson",
+   "platform": "TikTok",
+   "handle": "andersonch7",
+   "url": "https://www.tiktok.com/@andersonch7",
+   "country": "Global",
+   "focus": "Crecimiento y monetización en TikTok"
+  },
+  {
+   "id": "tiktok-eljohanvii",
+   "name": "Johanvii",
+   "platform": "TikTok",
+   "handle": "eljohanvii",
+   "url": "https://www.tiktok.com/@eljohanvii",
+   "country": "Global",
+   "focus": "Curiosidades y explicaciones de alto alcance",
+   "note": "Llegó como 'Johanvii'; @johanvii es un usuario vacío, la cuenta activa es @eljohanvii"
+  },
+  {
+   "id": "instagram-sodimacperu",
+   "name": "Sodimac Perú",
+   "platform": "Instagram",
+   "handle": "sodimacperu",
+   "url": "https://www.instagram.com/sodimacperu/",
+   "country": "Perú",
+   "focus": "Referente de la categoría: qué publica la misma marca en Perú"
+  },
+  {
+   "id": "instagram-mercadolibre-co",
+   "name": "Mercado Libre Colombia",
+   "platform": "Instagram",
+   "handle": "mercadolibre.co",
+   "url": "https://www.instagram.com/mercadolibre.co/",
+   "country": "Colombia",
+   "focus": "Promociones y colaboraciones con creadores"
+  },
+  {
+   "id": "instagram-interrapidisimo-co",
+   "name": "Inter Rapidísimo",
+   "platform": "Instagram",
+   "handle": "interrapidisimo_co",
+   "url": "https://www.instagram.com/interrapidisimo_co/",
+   "country": "Colombia",
+   "focus": "Campañas de marca con conversación masiva",
+   "note": "Llegó como 'interrapidisimo'; la cuenta oficial, enlazada en su web, es @interrapidisimo_co"
+  }
+ ],
+ "tools": [
+  {
+   "id": "tiktok-creator-search-insights",
+   "name": "Creator Search Insights",
+   "platform": "TikTok",
+   "url": "https://www.tiktok.com/csi",
+   "focus": "Temas que la gente busca en TikTok y tienen poco contenido",
+   "note": "Exige sesión de TikTok en Chrome; sin sesión se omite y se anota en errors"
+  }
+ ]
+}

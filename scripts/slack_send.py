@@ -181,6 +181,15 @@ def build_blocks(r, dashboard_url, with_table=True):
             lines.append(f"_Por qué ahora:_ {esc(cut(rec['why'], 220))}")
         blocks.append(section("\n".join(lines)))
 
+    accounts = (r.get("tracked_accounts") or [])[:5]
+    if accounts:  # un solo bloque: Slack admite máximo 50 por mensaje
+        lines = ["*👀  6. Cuentas en seguimiento*"]
+        for a in accounts:
+            link = f"  ·  {links(a['examples'][:2])}" if a.get("examples") else ""
+            lines.append(f"*{esc(a['name'])}* ({esc(a.get('platform'))}){link}\n{esc(cut(a['trend'], 200))}"
+                         + (f"\n_Idea:_ {esc(cut(a['homecenter_idea'], 180))}" if a.get("homecenter_idea") else ""))
+        blocks += [{"type": "divider"}, section("\n\n".join(lines))]
+
     if table:
         blocks += [{"type": "divider"}, section("*📎  Cuadro de ejemplos*"), table]
     blocks.append({"type": "context", "elements": [{"type": "mrkdwn", "text":

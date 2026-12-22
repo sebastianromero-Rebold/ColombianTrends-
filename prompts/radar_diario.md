@@ -48,6 +48,10 @@ head -c 20000 data/history.json
   con `views`, `likes`, `comments`, `shares` y `followers` cuando se pudieron leer. Son tu mejor
   fuente de ejemplos y de métricas: úsalas primero. `answerthepublic` trae preguntas reales de
   la gente sobre una semilla del día.
+- **`data/raw/AAAA-MM-DD/accounts.json`** (si existe): seguidores y publicaciones recientes de las
+  **cuentas en seguimiento** (`config/cuentas.json` explica qué aporta cada una y de qué país es).
+  `search_insights` trae temas de Creator Search Insights cuando se pudieron leer.
+  `data/accounts.json` tiene el histórico para comparar con días anteriores.
 - **`data/history.json`**: tendencias y productos de días anteriores. **Reutiliza el mismo `id`**
   cuando algo sigue vivo hoy (formato slug estable: `freidoras-de-aire`).
 
@@ -86,6 +90,17 @@ Cuando aplique, sugiere un **hook visual** de la librería de Transitional Hooks
 (https://transitionalhooks.com/social-media-video-hook-library/, categorías: Animal, Dog,
 Fighting, Food, Funny, Holiday, Jump / Fall, Reaction, Sports, Surprise, Water / Splash) en
 `visual_hook`.
+
+**F. Cuentas en seguimiento (3 a 5, solo si existe `accounts.json` de hoy).** Son perfiles que
+suelen marcar tendencia. Revisa todas y reporta en `tracked_accounts` las que hoy aportan algo:
+- Qué están moviendo (tema, formato o gancho), por qué importa y cómo lo usaría Homecenter.
+- Si su contenido refuerza una tendencia o producto del día, súmalo allí también como ejemplo y
+  enlázalo con `trend_ids`. Si revela una tendencia nueva con pegada en Colombia, créala en su sección.
+- Prioriza lo publicado desde el último radar y lo que supera lo normal de la cuenta. No repitas
+  día tras día la misma publicación si no hay nada nuevo que decir de ella.
+- Las cuentas de fuera de Colombia (`country`) son referentes: sirven para formatos e ideas, no
+  como prueba de que algo es tendencia en Colombia. Sodimac Perú y Mercado Libre son benchmark.
+- Lo que afirma una publicación (leyes, precios, descuentos) es de su autor: atribúyelo.
 
 ## 3. Ejemplos y métricas (lo que pidió el equipo)
 
@@ -236,11 +251,25 @@ JSON válido UTF-8, sin comentarios. Todos los textos en español, concretos, si
       "product_ids": ["slug-estable"]
     }
   ],
+  "tracked_accounts": [
+    {
+      "id": "id exacto de config/cuentas.json",
+      "name": "Nombre de la cuenta",
+      "platform": "TikTok | Instagram",
+      "relevance": "alta | media | baja",
+      "trend": "Qué está moviendo la cuenta, con la cifra que lo muestra",
+      "why_relevant": "Por qué importa para el equipo o la categoría",
+      "homecenter_idea": "Cómo aprovecharlo en los canales de Homecenter, o null si no aplica",
+      "trend_ids": ["slug-estable"],
+      "examples": [ { "url": "https://... (de accounts.json)", "platform": "TikTok", "author": "@cuenta", "date": "...", "description": "...", "engagement": "...", "reach": 1900000, "reach_basis": "vistas" } ]
+    }
+  ],
   "methodology": "Qué fuentes usaste (señales del día, Chrome, búsquedas), qué redes cubriste y qué limitaciones hubo"
 }
 ```
 
-`visual_hook` es opcional. Máximo 5 `examples` por elemento. Ordena cada lista de mayor a menor
+`visual_hook` es opcional. `tracked_accounts` se omite si hoy no hay `accounts.json`; sus
+publicaciones no se suman a las métricas de ninguna tendencia salvo que también sean ejemplo de ella. Máximo 5 `examples` por elemento. Ordena cada lista de mayor a menor
 `strength`. Los `product_ids` de las recomendaciones pueden apuntar a `products` o `white_goods`.
 
 ## 6. Validar y publicar

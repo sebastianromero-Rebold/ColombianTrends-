@@ -1,0 +1,579 @@
+{
+ "updated": "2026-12-22",
+ "accounts": [
+  {
+   "id": "instagram-instagram",
+   "name": "Instagram",
+   "platform": "Instagram",
+   "handle": "instagram",
+   "url": "https://www.instagram.com/instagram/",
+   "country": "Global",
+   "focus": "Formatos y funciones que impulsa la propia plataforma",
+   "followers": [
+    [
+     "2026-12-22",
+     684000000
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/instagram/reel/DhN-daVB9AG/",
+     "author": "@instagram",
+     "date": "2026-12-21",
+     "text": "the floor is lava: extreme edition 🛹 Video by @eugeneeaters",
+     "views": null,
+     "likes": 176000,
+     "comments": 5034,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/instagram/reel/DhGk5h5NZun/",
+     "author": "@instagram",
+     "date": "2026-12-18",
+     "text": "worth the wait ❄️ #InTheMoment Video by @courtlong10",
+     "views": null,
+     "likes": 351000,
+     "comments": 7380,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/instagram/reel/DhGO54zOslY/",
+     "author": "@instagram",
+     "date": "2026-12-18",
+     "text": "alright, alright, alright… let’s hear what @officiallymcconaughey’s kids think about his movies 🎬",
+     "views": null,
+     "likes": 195000,
+     "comments": 4255,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-tapoutside",
+   "name": "TAP Academy (Alex)",
+   "platform": "Instagram",
+   "handle": "tapoutside",
+   "url": "https://www.instagram.com/tapoutside/",
+   "country": "Global",
+   "focus": "Ideas de contenido e historias para marcas",
+   "followers": [
+    [
+     "2026-12-22",
+     111000
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/tapoutside/reel/DhIkDnYMihC/",
+     "author": "@tapoutside",
+     "date": "2026-12-19",
+     "text": "Idea de historia para generar interacción ✨📸 díganme si quieren más ideas fáciles 💬",
+     "views": null,
+     "likes": 231,
+     "comments": 1,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/tapoutside/reel/DhA810-sL0e/",
+     "author": "@tapoutside",
+     "date": "2026-12-16",
+     "text": "CAPÍTULO 1: Ideas de lanzamientos para marcas de servicios ✨ déjame tu negocio en comentarios para darte más ideas en el próximo capítulo 💬",
+     "views": null,
+     "likes": 114,
+     "comments": 10,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/tapoutside/p/Dg8tvGBFpe3/",
+     "author": "@tapoutside",
+     "date": "2026-12-14",
+     "text": "IDEAS DE HISTORIAS 🎄🎁 Estas ideas las hice con plantillas que ya tenemos en Creator Club",
+     "views": null,
+     "likes": 673,
+     "comments": 11,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-elmandelosdescuentos",
+   "name": "El man de los descuentos",
+   "platform": "Instagram",
+   "handle": "elmandelosdescuentos",
+   "url": "https://www.instagram.com/elmandelosdescuentos/",
+   "country": "Colombia",
+   "focus": "Ofertas, precios y retail en Colombia",
+   "followers": [
+    [
+     "2026-12-22",
+     709000
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhPQM1YRwSH/",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-21",
+     "text": "¡Líchigos me fui de chismoso al D1 a probar más productos nuevos! 🤩🛒 Esta vez encontré condimentos, pimienta con molino, crema de Milo y hasta un nuevo cereal achocolatado.",
+     "views": null,
+     "likes": 1604,
+     "comments": 9,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhN93cRiHAS/",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-21",
+     "text": "¡Líchigos se nos metieron con las compritas! 😭 Con la Ley de Rescate Económico en Colombia ahora cobrarían IVA del 19% a las compras que hacemos en plataformas como Amazon, Temu, Shein y hasta Mercado Libre",
+     "views": null,
+     "likes": 4828,
+     "comments": 542,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhG1zJIgLw5/",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-18",
+     "text": "¿Descuentos en TODA la tienda? El nuevo @Farmatodocol de Terreros llegó con descuentazos de hasta el 25% en toda la tienda",
+     "views": null,
+     "likes": 599,
+     "comments": 4,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  },
+  {
+   "id": "tiktok-converzzo",
+   "name": "Converzzo",
+   "platform": "TikTok",
+   "handle": "converzzo",
+   "url": "https://www.tiktok.com/@converzzo",
+   "country": "Global",
+   "focus": "Edición, hooks y herramientas para creadores",
+   "followers": [
+    [
+     "2026-12-22",
+     937105
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@converzzo/video/7721902510981516565",
+     "author": "@converzzo",
+     "date": "2026-12-21",
+     "text": "Sonidos que utilizaba en CapCut y ahora los tengo en Edits 🤩. #capcut #edits #sonidos #creaciondecontenido #tiktoktips",
+     "views": 16000,
+     "likes": 1290,
+     "comments": 6,
+     "shares": 119,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@converzzo/video/7720696479651728660",
+     "author": "@converzzo",
+     "date": "2026-12-18",
+     "text": "NUNCA HABÍA VISTO TANTAS ACTUALIZACIONES 🤯 Tan importantes como en estos 15 días de diciembre. Las IAs se volvieron locas 🤖 mira lo que pueden hacer",
+     "views": 7360,
+     "likes": 371,
+     "comments": 5,
+     "shares": 29,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@converzzo/video/7720042900184108340",
+     "author": "@converzzo",
+     "date": "2026-12-16",
+     "text": "ME GUSTA EDITS… Seguramente a ti también te va a gustar con estas herramientas gratis",
+     "views": 21500,
+     "likes": 1812,
+     "comments": 23,
+     "shares": 179,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-converzzo",
+   "name": "Converzzo",
+   "platform": "Instagram",
+   "handle": "converzzo",
+   "url": "https://www.instagram.com/converzzo/",
+   "country": "Global",
+   "focus": "Edición, hooks y herramientas para creadores",
+   "followers": [
+    [
+     "2026-12-22",
+     746000
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/converzzo/p/DhN9KchEeLw/",
+     "author": "@converzzo",
+     "date": "2026-12-21",
+     "text": "La diferencia entre que te ignoren y que se queden no es el tema. Es cómo empiezas a contarlo. 👀 En cambio, un buen hook de storytelling abre una historia: punto de partida + tensión",
+     "views": null,
+     "likes": 697,
+     "comments": 6,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/converzzo/reel/DhGQYi8xKnB/",
+     "author": "@converzzo",
+     "date": "2026-12-18",
+     "text": "NUNCA HABÍA VISTO TANTAS ACTUALIZACIONES 🤯 Tan importantes como en estos 15 días de diciembre. Meta con Muse ahora tiene el mejor modelo para crear videos",
+     "views": null,
+     "likes": 978,
+     "comments": 21,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/converzzo/reel/DhBFQ5VSV0Q/",
+     "author": "@converzzo",
+     "date": "2026-12-16",
+     "text": "ME GUSTA EDITS… Seguramente a ti también te va a gustar con estas herramientas gratis: con ella puedes remover el fondo en segundos",
+     "views": null,
+     "likes": 3309,
+     "comments": 28,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  },
+  {
+   "id": "tiktok-andersonch7",
+   "name": "Anderson",
+   "platform": "TikTok",
+   "handle": "andersonch7",
+   "url": "https://www.tiktok.com/@andersonch7",
+   "country": "Global",
+   "focus": "Crecimiento y monetización en TikTok",
+   "followers": [
+    [
+     "2026-12-22",
+     965300
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@andersonch7/video/7717727254398110994",
+     "author": "@andersonch7",
+     "date": "2026-12-10",
+     "text": "Cambia tu banner de TikTok en menos de 20 segundos y haz que tu perfil se vea mucho más pro apenas entren a mirarlo. #bannertiktok #perfiltiktok",
+     "views": 3187,
+     "likes": 313,
+     "comments": 12,
+     "shares": 7,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  },
+  {
+   "id": "tiktok-eljohanvii",
+   "name": "Johanvii",
+   "platform": "TikTok",
+   "handle": "eljohanvii",
+   "url": "https://www.tiktok.com/@eljohanvii",
+   "country": "Global",
+   "focus": "Curiosidades y explicaciones de alto alcance",
+   "note": "Llegó como 'Johanvii'; @johanvii es un usuario vacío, la cuenta activa es @eljohanvii",
+   "followers": [
+    [
+     "2026-12-22",
+     2700000
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@eljohanvii/video/7720482316593810708",
+     "author": "@eljohanvii",
+     "date": "2026-12-17",
+     "text": "Así puedes jugar con tus fotografías de fondo #blockblastlite #johanvii #aprendeentiktok #foto",
+     "views": 86500,
+     "likes": 10700,
+     "comments": 294,
+     "shares": 73,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@eljohanvii/video/7719322729647803655",
+     "author": "@eljohanvii",
+     "date": "2026-12-14",
+     "text": "La misteriosa señal del espacio WOW! #WOW #johanvii #aprendeentiktok #misterio",
+     "views": 669900,
+     "likes": 127400,
+     "comments": 3190,
+     "shares": 4965,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@eljohanvii/video/7718604562856283412",
+     "author": "@eljohanvii",
+     "date": "2026-12-12",
+     "text": "Me quitaron las cordales (explicación) #cordales #johanvii #aprendeentiktok",
+     "views": 1900000,
+     "likes": 253900,
+     "comments": 3434,
+     "shares": 4390,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-sodimacperu",
+   "name": "Sodimac Perú",
+   "platform": "Instagram",
+   "handle": "sodimacperu",
+   "url": "https://www.instagram.com/sodimacperu/",
+   "country": "Perú",
+   "focus": "Referente de la categoría: qué publica la misma marca en Perú",
+   "followers": [
+    [
+     "2026-12-22",
+     284000
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/francocabrera/reel/Dg_XYpktKaB/",
+     "author": "@francocabrera",
+     "date": "2026-12-15",
+     "text": "Todos preocupados por el arbolito y la cena navideña, pero ¿quién piensa en los verdaderos detalles de la Navidad? 😂🎄 Me di una vuelta por @Sodimac y encontré algunos infaltables",
+     "views": null,
+     "likes": 193,
+     "comments": 61,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/sodimacperu/reel/Dg-8J--o7VB/",
+     "author": "@sodimacperu",
+     "date": "2026-12-15",
+     "text": "¿Quieres un baño minimalista? Evita estos errores y descubre cómo aprovechar mejor tu espacio con Sodimac. #RevivamosLaCasa",
+     "views": null,
+     "likes": 40,
+     "comments": 4,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/sodimacperu/p/Dg8pmFvheQj/",
+     "author": "@sodimacperu",
+     "date": "2026-12-14",
+     "text": "Tu casa siempre puede tener algo nuevo que sorprenderte. ✨ Descubre 5 ideas para darle otro look a tus espacios. #Sodimac #NavidadComoLaImaginas",
+     "views": null,
+     "likes": 40,
+     "comments": 1,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-mercadolibre-co",
+   "name": "Mercado Libre Colombia",
+   "platform": "Instagram",
+   "handle": "mercadolibre.co",
+   "url": "https://www.instagram.com/mercadolibre.co/",
+   "country": "Colombia",
+   "focus": "Promociones y colaboraciones con creadores",
+   "followers": [
+    [
+     "2026-12-22",
+     634000
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/mercadolibre.co/reel/Dg73TylRDLf/",
+     "author": "@mercadolibre.co",
+     "date": "2026-12-14",
+     "text": "Ese regalo de navidad lo consigues en Mercado Libre 💛 Sin filas, sin trancón y CON DESCUENTOS!! Hasta 55%OFF en la tienda y un descuento adicional con el cupón REGALOSTOP 🎁",
+     "views": null,
+     "likes": 354,
+     "comments": 37,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/mayamhez/reel/Dg72B17BAj9/",
+     "author": "@mayamhez",
+     "date": "2026-12-14",
+     "text": "🚨 ¡QUE LA PRIMA TE ALCANCE PARA TODOS LOS REGALOS! 🎁💸 Esta Navidad, haz que tu dinero rinda mucho más con Mercado Libre.",
+     "views": null,
+     "likes": 78,
+     "comments": 31,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/amadamendozaa/reel/Dg7mZNJJ3zb/",
+     "author": "@amadamendozaa",
+     "date": "2026-12-14",
+     "text": "¿Y si esta Navidad la magia estuviera en encontrar justo eso que estabas buscando? 🎁✨ usa el codigo AGUINALDO 💛",
+     "views": null,
+     "likes": 172,
+     "comments": 21,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-interrapidisimo-co",
+   "name": "Inter Rapidísimo",
+   "platform": "Instagram",
+   "handle": "interrapidisimo_co",
+   "url": "https://www.instagram.com/interrapidisimo_co/",
+   "country": "Colombia",
+   "focus": "Campañas de marca con conversación masiva",
+   "note": "Llegó como 'interrapidisimo'; la cuenta oficial, enlazada en su web, es @interrapidisimo_co",
+   "followers": [
+    [
+     "2026-12-22",
+     286000
+    ]
+   ],
+   "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/interrapidisimo_co/reel/Dg6OnbtNSW1/",
+     "author": "@interrapidisimo_co",
+     "date": "2026-12-13",
+     "text": "En navidad y siempre será mejor entregar que recibir. Felices fiestas.",
+     "views": null,
+     "likes": 276000,
+     "comments": 13000,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/interrapidisimo_co/reel/DgybcIitbg-/",
+     "author": "@interrapidisimo_co",
+     "date": "2026-12-10",
+     "text": "Este 13 de diciembre a las 8pm será nuestra última entrega de Navidad.",
+     "views": null,
+     "likes": 6712,
+     "comments": 188,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/interrapidisimo_co/p/DgtWFPdJ279/",
+     "author": "@interrapidisimo_co",
+     "date": "2026-12-08",
+     "text": "Este 13 de diciembre, a las 8:00 p. m. Los invitamos a ver el último comercial de Navidad que haremos. Gracias.",
+     "views": null,
+     "likes": 14000,
+     "comments": 388,
+     "shares": null,
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22",
+     "vs_median": null
+    }
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "tiktok-creator-search-insights",
+   "name": "Creator Search Insights",
+   "platform": "TikTok",
+   "url": "https://www.tiktok.com/csi",
+   "focus": "Temas que la gente busca en TikTok y tienen poco contenido",
+   "note": "Exige sesión de TikTok en Chrome; sin sesión se omite y se anota en errors"
+  }
+ ]
+}
