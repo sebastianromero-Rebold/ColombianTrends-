@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-23",
+   "headline": "Sin señales nuevas hoy: el calor, las casas iluminadas y los asados de fin de año siguen siendo el ángulo útil para Homecenter.",
+   "counts": {
+    "national_trends": 5,
+    "homecenter_trends": 5,
+    "products": 5,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-22",
    "headline": "Calor viral y casas iluminadas: Navidad, remodelación y asados son el ángulo del día para Homecenter.",
    "counts": {
