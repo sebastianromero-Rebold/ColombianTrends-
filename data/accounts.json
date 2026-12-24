@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "accounts": [
   {
    "id": "instagram-instagram",
@@ -13,22 +13,72 @@
     [
      "2026-12-22",
      684000000
+    ],
+    [
+     "2026-12-23",
+     684000000
+    ],
+    [
+     "2026-12-24",
+     684000000
     ]
    ],
    "posts": [
     {
      "platform": "Instagram",
+     "url": "https://www.instagram.com/instagram/reel/DhTF1cXBg-z/",
+     "author": "@instagram",
+     "date": "2026-12-23",
+     "text": "Well, hello buddy 🥞 @old.time.hawkey has always loved cooking outdoors. Now, he’s putting a breakfast spin on a Christmas classic with gingerbread pancakes in the woods.",
+     "views": null,
+     "likes": 319000,
+     "comments": 4546,
+     "shares": null,
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24",
+     "vs_median": 1.2
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/instagram/reel/DhQ29Qit7Zu/",
+     "author": "@instagram",
+     "date": "2026-12-22",
+     "text": "@jeffcyrcus makes the Cyr wheel look easy 🌀 #InTheMoment Video by @jeffcyrcus Music by Seba Tellechea",
+     "views": null,
+     "likes": 326000,
+     "comments": 4857,
+     "shares": null,
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-24",
+     "vs_median": 1.3
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/instagram/reel/DhQj9plu5-B/",
+     "author": "@instagram",
+     "date": "2026-12-22",
+     "text": "The aura is immaculate ✨ @moiseb4yoi’s ideas often start with a feeling. Whether it’s from a song, a film or a runway, if something speaks to him in the moment, he builds with it right then.",
+     "views": null,
+     "likes": 120000,
+     "comments": 3510,
+     "shares": null,
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-24",
+     "vs_median": 0.5
+    },
+    {
+     "platform": "Instagram",
      "url": "https://www.instagram.com/instagram/reel/DhN-daVB9AG/",
      "author": "@instagram",
      "date": "2026-12-21",
-     "text": "the floor is lava: extreme edition 🛹 Video by @eugeneeaters",
+     "text": "the floor is lava: extreme edition 🛹 Video by @eugeneeaters Music by The Romantics",
      "views": null,
-     "likes": 176000,
-     "comments": 5034,
+     "likes": 201000,
+     "comments": 5740,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
-     "vs_median": null
+     "last_seen": "2026-12-23",
+     "vs_median": 0.8
     },
     {
      "platform": "Instagram",
@@ -42,7 +92,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": null
+     "vs_median": 1.4
     },
     {
      "platform": "Instagram",
@@ -56,7 +106,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": null
+     "vs_median": 0.8
     }
    ]
   },
@@ -72,9 +122,45 @@
     [
      "2026-12-22",
      111000
+    ],
+    [
+     "2026-12-23",
+     111000
+    ],
+    [
+     "2026-12-24",
+     111000
     ]
    ],
    "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/tapoutside/p/DhTUPz3lg6N/",
+     "author": "@tapoutside",
+     "date": "2026-12-23",
+     "text": "5 ideas de regalos que todos VAN A AMAR (diferentes presupuestos) ✨✨✨",
+     "views": null,
+     "likes": 70,
+     "comments": 6,
+     "shares": null,
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24",
+     "vs_median": 0.5
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/tapoutside/reel/DhRLO3YstoI/",
+     "author": "@tapoutside",
+     "date": "2026-12-22",
+     "text": "Capítulo 2: intros cool para tus videos ✨💻 déjame saber que quieres ver para el tercer capítulo 💬",
+     "views": null,
+     "likes": 148,
+     "comments": 11,
+     "shares": null,
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-24",
+     "vs_median": 1.0
+    },
     {
      "platform": "Instagram",
      "url": "https://www.instagram.com/tapoutside/reel/DhIkDnYMihC/",
@@ -82,12 +168,12 @@
      "date": "2026-12-19",
      "text": "Idea de historia para generar interacción ✨📸 díganme si quieren más ideas fáciles 💬",
      "views": null,
-     "likes": 231,
+     "likes": 234,
      "comments": 1,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
-     "vs_median": null
+     "last_seen": "2026-12-24",
+     "vs_median": 1.6
     },
     {
      "platform": "Instagram",
@@ -96,12 +182,12 @@
      "date": "2026-12-16",
      "text": "CAPÍTULO 1: Ideas de lanzamientos para marcas de servicios ✨ déjame tu negocio en comentarios para darte más ideas en el próximo capítulo 💬",
      "views": null,
-     "likes": 114,
-     "comments": 10,
+     "likes": 121,
+     "comments": 11,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
-     "vs_median": null
+     "last_seen": "2026-12-23",
+     "vs_median": 0.8
     },
     {
      "platform": "Instagram",
@@ -115,7 +201,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": null
+     "vs_median": 4.5
     }
    ]
   },
@@ -131,9 +217,45 @@
     [
      "2026-12-22",
      709000
+    ],
+    [
+     "2026-12-23",
+     709000
+    ],
+    [
+     "2026-12-24",
+     709000
     ]
    ],
    "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhTw2tJg73P/",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-23",
+     "text": "¡NOS JODIERON LÍCHIGOS! 😭 Desde ya Amazon empezó a cobrar el IVA en las compras que enviamos a Colombia y no es como pensábamos que iba a ser 🥲",
+     "views": null,
+     "likes": 8830,
+     "comments": 748,
+     "shares": null,
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24",
+     "vs_median": 3.8
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/elmandelosdescuentos/p/DhQlLijoz_3/",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-22",
+     "text": "¡Líchigos todavía están a tiempo de conseguir sus regalitos de Navidad! 🎁 🎄Me puse a buscar descuentazos en Mercado Libre y encontré varias ofertas que llegan entre hoy y mañana",
+     "views": null,
+     "likes": 920,
+     "comments": 51,
+     "shares": null,
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-24",
+     "vs_median": 0.4
+    },
     {
      "platform": "Instagram",
      "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhPQM1YRwSH/",
@@ -141,26 +263,26 @@
      "date": "2026-12-21",
      "text": "¡Líchigos me fui de chismoso al D1 a probar más productos nuevos! 🤩🛒 Esta vez encontré condimentos, pimienta con molino, crema de Milo y hasta un nuevo cereal achocolatado.",
      "views": null,
-     "likes": 1604,
-     "comments": 9,
+     "likes": 2319,
+     "comments": 17,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
-     "vs_median": null
+     "last_seen": "2026-12-24",
+     "vs_median": 1.0
     },
     {
      "platform": "Instagram",
      "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhN93cRiHAS/",
      "author": "@elmandelosdescuentos",
      "date": "2026-12-21",
-     "text": "¡Líchigos se nos metieron con las compritas! 😭 Con la Ley de Rescate Económico en Colombia ahora cobrarían IVA del 19% a las compras que hacemos en plataformas como Amazon, Temu, Shein y hasta Mercado Libre",
+     "text": "¡Líchigos se nos metieron con las compritas! 😭 Les tengo una noticia que no les van a gustar mucho 🥲 Con la Ley de Rescate Económico en Colombia ahora cobrarían IVA del 19% a las compras que hacemos e",
      "views": null,
-     "likes": 4828,
-     "comments": 542,
+     "likes": 5112,
+     "comments": 575,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
-     "vs_median": null
+     "last_seen": "2026-12-23",
+     "vs_median": 2.2
     },
     {
      "platform": "Instagram",
@@ -174,7 +296,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": null
+     "vs_median": 0.3
     }
    ]
   },
@@ -190,6 +312,14 @@
     [
      "2026-12-22",
      937105
+    ],
+    [
+     "2026-12-23",
+     937100
+    ],
+    [
+     "2026-12-24",
+     937100
     ]
    ],
    "posts": [
@@ -199,12 +329,12 @@
      "author": "@converzzo",
      "date": "2026-12-21",
      "text": "Sonidos que utilizaba en CapCut y ahora los tengo en Edits 🤩. #capcut #edits #sonidos #creaciondecontenido #tiktoktips",
-     "views": 16000,
-     "likes": 1290,
-     "comments": 6,
-     "shares": 119,
+     "views": 26800,
+     "likes": 2226,
+     "comments": 13,
+     "shares": 205,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     },
     {
@@ -212,13 +342,13 @@
      "url": "https://www.tiktok.com/@converzzo/video/7720696479651728660",
      "author": "@converzzo",
      "date": "2026-12-18",
-     "text": "NUNCA HABÍA VISTO TANTAS ACTUALIZACIONES 🤯 Tan importantes como en estos 15 días de diciembre. Las IAs se volvieron locas 🤖 mira lo que pueden hacer",
-     "views": 7360,
-     "likes": 371,
+     "text": "NUNCA HABÍA VISTO TANTAS ACTUALIZACIONES 🤯 Tan importantes como en estos 15 días de diciembre 🗓️🤖. Las IAs se volvieron locas 🤖 mira lo que pueden hacer:",
+     "views": 8973,
+     "likes": 466,
      "comments": 5,
-     "shares": 29,
+     "shares": 43,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     },
     {
@@ -226,13 +356,13 @@
      "url": "https://www.tiktok.com/@converzzo/video/7720042900184108340",
      "author": "@converzzo",
      "date": "2026-12-16",
-     "text": "ME GUSTA EDITS… Seguramente a ti también te va a gustar con estas herramientas gratis",
-     "views": 21500,
-     "likes": 1812,
-     "comments": 23,
-     "shares": 179,
+     "text": "ME GUSTA EDITS… Seguramente a ti también te va a gustar con estas herramientas gratis 😮‍💨👌🏼. La primera muchos programas de edición la tienen perooooo no gratis y con ella puedes remover el fondo",
+     "views": 24700,
+     "likes": 2080,
+     "comments": 25,
+     "shares": 206,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     }
    ]
@@ -249,21 +379,43 @@
     [
      "2026-12-22",
      746000
+    ],
+    [
+     "2026-12-23",
+     746000
+    ],
+    [
+     "2026-12-24",
+     746000
     ]
    ],
    "posts": [
     {
      "platform": "Instagram",
+     "url": "https://www.instagram.com/converzzo/reel/DhTGvXWS94K/",
+     "author": "@converzzo",
+     "date": "2026-12-23",
+     "text": "Sonidos que utilizaba en CapCut y ahora los tengo en Edits 🎶 Para transiciones, efectos dramáticos, momentos divertidos y más puedes buscar y guardar estos sonidos en Edits",
+     "views": null,
+     "likes": 1588,
+     "comments": 23,
+     "shares": null,
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24",
+     "vs_median": null
+    },
+    {
+     "platform": "Instagram",
      "url": "https://www.instagram.com/converzzo/p/DhN9KchEeLw/",
      "author": "@converzzo",
      "date": "2026-12-21",
-     "text": "La diferencia entre que te ignoren y que se queden no es el tema. Es cómo empiezas a contarlo. 👀 En cambio, un buen hook de storytelling abre una historia: punto de partida + tensión",
+     "text": "La diferencia entre que te ignoren y que se queden no es el tema. Es cómo empiezas a contarlo. 👀",
      "views": null,
-     "likes": 697,
-     "comments": 6,
+     "likes": 825,
+     "comments": 12,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     },
     {
@@ -271,13 +423,13 @@
      "url": "https://www.instagram.com/converzzo/reel/DhGQYi8xKnB/",
      "author": "@converzzo",
      "date": "2026-12-18",
-     "text": "NUNCA HABÍA VISTO TANTAS ACTUALIZACIONES 🤯 Tan importantes como en estos 15 días de diciembre. Meta con Muse ahora tiene el mejor modelo para crear videos",
+     "text": "NUNCA HABÍA VISTO TANTAS ACTUALIZACIONES 🤯 Tan importantes como en estos 15 días de diciembre 🗓️🤖. Las IAs se volvieron locas 🤖 mira lo que pueden hacer:",
      "views": null,
-     "likes": 978,
+     "likes": 1024,
      "comments": 21,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     },
     {
@@ -285,13 +437,13 @@
      "url": "https://www.instagram.com/converzzo/reel/DhBFQ5VSV0Q/",
      "author": "@converzzo",
      "date": "2026-12-16",
-     "text": "ME GUSTA EDITS… Seguramente a ti también te va a gustar con estas herramientas gratis: con ella puedes remover el fondo en segundos",
+     "text": "ME GUSTA EDITS… Seguramente a ti también te va a gustar con estas herramientas gratis 😮‍💨👌🏼. La primera muchos programas de edición la tienen perooooo no gratis y con ella puedes remover el fondo en s",
      "views": null,
-     "likes": 3309,
-     "comments": 28,
+     "likes": 3391,
+     "comments": 29,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-23",
      "vs_median": null
     }
    ]
@@ -308,6 +460,14 @@
     [
      "2026-12-22",
      965300
+    ],
+    [
+     "2026-12-23",
+     965300
+    ],
+    [
+     "2026-12-24",
+     965400
     ]
    ],
    "posts": [
@@ -316,13 +476,13 @@
      "url": "https://www.tiktok.com/@andersonch7/video/7717727254398110994",
      "author": "@andersonch7",
      "date": "2026-12-10",
-     "text": "Cambia tu banner de TikTok en menos de 20 segundos y haz que tu perfil se vea mucho más pro apenas entren a mirarlo. #bannertiktok #perfiltiktok",
-     "views": 3187,
-     "likes": 313,
-     "comments": 12,
-     "shares": 7,
+     "text": "Cambia tu banner de TikTok en menos de 20 segundos y haz que tu perfil se vea mucho más pro apenas entren a mirarlo. #bannertiktok #portadatiktok #perfiltiktok #tutorialtiktok #like",
+     "views": 3265,
+     "likes": 315,
+     "comments": 13,
+     "shares": 9,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     }
    ]
@@ -340,6 +500,14 @@
     [
      "2026-12-22",
      2700000
+    ],
+    [
+     "2026-12-23",
+     2700000
+    ],
+    [
+     "2026-12-24",
+     2700000
     ]
    ],
    "posts": [
@@ -349,12 +517,12 @@
      "author": "@eljohanvii",
      "date": "2026-12-17",
      "text": "Así puedes jugar con tus fotografías de fondo #blockblastlite #johanvii #aprendeentiktok #foto",
-     "views": 86500,
-     "likes": 10700,
-     "comments": 294,
-     "shares": 73,
+     "views": 731500,
+     "likes": 24500,
+     "comments": 447,
+     "shares": 182,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     },
     {
@@ -363,12 +531,12 @@
      "author": "@eljohanvii",
      "date": "2026-12-14",
      "text": "La misteriosa señal del espacio WOW! #WOW #johanvii #aprendeentiktok #misterio",
-     "views": 669900,
-     "likes": 127400,
-     "comments": 3190,
-     "shares": 4965,
+     "views": 720000,
+     "likes": 136100,
+     "comments": 3528,
+     "shares": 5287,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     },
     {
@@ -377,12 +545,12 @@
      "author": "@eljohanvii",
      "date": "2026-12-12",
      "text": "Me quitaron las cordales (explicación) #cordales #johanvii #aprendeentiktok",
-     "views": 1900000,
-     "likes": 253900,
-     "comments": 3434,
-     "shares": 4390,
+     "views": 2000000,
+     "likes": 263800,
+     "comments": 3528,
+     "shares": 4602,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     }
    ]
@@ -399,22 +567,58 @@
     [
      "2026-12-22",
      284000
+    ],
+    [
+     "2026-12-23",
+     284000
+    ],
+    [
+     "2026-12-24",
+     284000
     ]
    ],
    "posts": [
     {
      "platform": "Instagram",
+     "url": "https://www.instagram.com/sodimacperu/reel/DhTv_fHxFwq/",
+     "author": "@sodimacperu",
+     "date": "2026-12-23",
+     "text": "Porque estar en casa significa estar con quienes más queremos ❤️  ¡Les deseamos una Feliz Navidad! 🎄✨ #NavidadComoLaImaginas",
+     "views": null,
+     "likes": 32,
+     "comments": 0,
+     "shares": null,
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24",
+     "vs_median": 0.8
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/sodimacperu/reel/DhQzT6JRtSd/",
+     "author": "@sodimacperu",
+     "date": "2026-12-22",
+     "text": "Que la limpieza no te quite tiempo para disfrutar la Navidad.🫧 Encuentra en Sodimac todo para dejar tu casa impecable y compartir más momentos especiales. 🎄 #NavidadComoLaImaginas",
+     "views": null,
+     "likes": 15,
+     "comments": 0,
+     "shares": null,
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-24",
+     "vs_median": 0.4
+    },
+    {
+     "platform": "Instagram",
      "url": "https://www.instagram.com/francocabrera/reel/Dg_XYpktKaB/",
      "author": "@francocabrera",
      "date": "2026-12-15",
-     "text": "Todos preocupados por el arbolito y la cena navideña, pero ¿quién piensa en los verdaderos detalles de la Navidad? 😂🎄 Me di una vuelta por @Sodimac y encontré algunos infaltables",
+     "text": "Todos preocupados por el arbolito y la cena navideña, pero ¿quién piensa en los verdaderos detalles de la Navidad? 😂🎄",
      "views": null,
-     "likes": 193,
-     "comments": 61,
+     "likes": 200,
+     "comments": 64,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
-     "vs_median": null
+     "last_seen": "2026-12-24",
+     "vs_median": 5.0
     },
     {
      "platform": "Instagram",
@@ -428,7 +632,21 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": null
+     "vs_median": 1.0
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/daniella.rosas/reel/Dg_WPNPgK_e/",
+     "author": "@daniella.rosas",
+     "date": "2026-12-15",
+     "text": "Esto recién empieza 🔥🏄🏽‍♀️ Y qué feliz estoy de contarles que soy parte del Team Sodimac. Para mí, el deporte es una forma de conectar conmigo misma, recargar energía y sentirme bien. Y esa sensación ",
+     "views": null,
+     "likes": 153,
+     "comments": 22,
+     "shares": null,
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-23",
+     "vs_median": 3.8
     },
     {
      "platform": "Instagram",
@@ -442,7 +660,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": null
+     "vs_median": 1.0
     }
    ]
   },
@@ -458,36 +676,58 @@
     [
      "2026-12-22",
      634000
+    ],
+    [
+     "2026-12-23",
+     634000
+    ],
+    [
+     "2026-12-24",
+     634000
     ]
    ],
    "posts": [
     {
      "platform": "Instagram",
+     "url": "https://www.instagram.com/neidergarcia_/reel/DhTItP_Bmon/",
+     "author": "@neidergarcia_",
+     "date": "2026-12-23",
+     "text": "Con @mercadolibre.co ni filas largas, ni pedidos demorados.",
+     "views": null,
+     "likes": 4864,
+     "comments": 34,
+     "shares": null,
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24",
+     "vs_median": 18.6
+    },
+    {
+     "platform": "Instagram",
      "url": "https://www.instagram.com/mercadolibre.co/reel/Dg73TylRDLf/",
      "author": "@mercadolibre.co",
      "date": "2026-12-14",
-     "text": "Ese regalo de navidad lo consigues en Mercado Libre 💛 Sin filas, sin trancón y CON DESCUENTOS!! Hasta 55%OFF en la tienda y un descuento adicional con el cupón REGALOSTOP 🎁",
+     "text": "Ese regalo de navidad lo consigues en Mercado Libre 💛 Sin, filas, sin trancón y CON DESCUENTOS!! 🛒 Hasta 55%OFF en la tienda y un descuento adicional con el cupón REGALOSTOP 🎁",
      "views": null,
-     "likes": 354,
-     "comments": 37,
+     "likes": 356,
+     "comments": 38,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
-     "vs_median": null
+     "last_seen": "2026-12-24",
+     "vs_median": 1.4
     },
     {
      "platform": "Instagram",
      "url": "https://www.instagram.com/mayamhez/reel/Dg72B17BAj9/",
      "author": "@mayamhez",
      "date": "2026-12-14",
-     "text": "🚨 ¡QUE LA PRIMA TE ALCANCE PARA TODOS LOS REGALOS! 🎁💸 Esta Navidad, haz que tu dinero rinda mucho más con Mercado Libre.",
+     "text": "🚨 ¡QUE LA PRIMA TE ALCANCE PARA TODOS LOS REGALOS! 🎁💸 Esta Navidad, haz que tu dinero rinda mucho más con Mercado Libre. 💛 🏷️ Hasta un 55% de descuento.",
      "views": null,
      "likes": 78,
-     "comments": 31,
+     "comments": 34,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
-     "vs_median": null
+     "last_seen": "2026-12-24",
+     "vs_median": 0.3
     },
     {
      "platform": "Instagram",
@@ -501,7 +741,21 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": null
+     "vs_median": 0.7
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/jackemaldonado_/reel/Dg7oE3YRLrx/",
+     "author": "@jackemaldonado_",
+     "date": "2026-12-14",
+     "text": "Cerré el mejor negocio del año 🤝😂 Con un apretón de manos, apareció el descuento y compré los regalitos de diciembre. Tu parte del trato es más fácil: usa el cupón AGUINALDO en @mercadolibre.co y llév",
+     "views": null,
+     "likes": 262,
+     "comments": 43,
+     "shares": null,
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-23",
+     "vs_median": 1.0
     }
    ]
   },
@@ -518,6 +772,14 @@
     [
      "2026-12-22",
      286000
+    ],
+    [
+     "2026-12-23",
+     290000
+    ],
+    [
+     "2026-12-24",
+     291000
     ]
    ],
    "posts": [
@@ -528,11 +790,11 @@
      "date": "2026-12-13",
      "text": "En navidad y siempre será mejor entregar que recibir. Felices fiestas.",
      "views": null,
-     "likes": 276000,
-     "comments": 13000,
+     "likes": 294000,
+     "comments": 14000,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     },
     {
@@ -542,11 +804,11 @@
      "date": "2026-12-10",
      "text": "Este 13 de diciembre a las 8pm será nuestra última entrega de Navidad.",
      "views": null,
-     "likes": 6712,
-     "comments": 188,
+     "likes": 7411,
+     "comments": 225,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-24",
      "vs_median": null
     },
     {

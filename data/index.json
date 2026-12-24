@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-24",
+   "headline": "Nochebuena: casas decoradas, regalos de última hora y el IVA a compras en plataformas marcan la conversación; Homecenter ya tiene un video navideño de 2,4 M de vistas.",
+   "counts": {
+    "national_trends": 5,
+    "homecenter_trends": 6,
+    "products": 6,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-23",
    "headline": "Sin señales nuevas hoy: el calor, las casas iluminadas y los asados de fin de año siguen siendo el ángulo útil para Homecenter.",
    "counts": {
