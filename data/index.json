@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-25",
+   "headline": "Navidad en viernes y doble puente largo: la conversación se mueve a descanso, decoración y compras de fin de año; radar parcial sin señales de redes hoy.",
+   "counts": {
+    "national_trends": 3,
+    "homecenter_trends": 3,
+    "products": 3,
+    "white_goods": 2,
+    "recommendations": 3
+   }
+  },
+  {
    "date": "2026-12-24",
    "headline": "Nochebuena: casas decoradas, regalos de última hora y el IVA a compras en plataformas marcan la conversación; Homecenter ya tiene un video navideño de 2,4 M de vistas.",
    "counts": {
