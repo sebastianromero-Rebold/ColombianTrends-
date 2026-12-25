@@ -1,0 +1,544 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T10:10:00-05:00",
+ "headline": "Navidad en viernes y doble puente largo: la conversación se mueve a descanso, decoración y compras de fin de año; radar parcial sin señales de redes hoy.",
+ "summary": [
+  "Hoy no existen señales del día (signals, chrome, accounts): este radar es parcial y se basa solo en búsquedas web; no hay métricas de redes.",
+  "Navidad y Año Nuevo caen en viernes: fines de semana largos del 25 al 27 de dic y del 1 al 3 de ene, según Calendario de Colombia.",
+  "La prensa reporta que Midea espera ventas de diciembre cerca de 25% sobre noviembre y que el sector de electrodomésticos crece 10-12% (atribuido al directivo).",
+  "Homecenter mantiene su categoría de Decoración de Navidad activa; las campañas de electrodomésticos halladas terminaron el 2 de dic.",
+  "Recomendación: contenido de fin de semana largo (hogar, cocina, orden) y cierre de decoración navideña; verificar tendencias en redes cuando regresen las señales."
+ ],
+ "national_trends": [
+  {
+   "id": "navidad-fin-de-semana-largo",
+   "title": "Navidad en viernes y dos puentes largos",
+   "topic": "cultura",
+   "description": "El 25 de diciembre cae viernes y el 1 de enero también: Colombia tendrá fines de semana largos del 25 al 27 de dic y del 1 al 3 de ene.",
+   "why_now": "Es el día de Navidad y arranca el primer puente.",
+   "brand_angle": "Contenido de descanso en casa, reuniones y pequeños arreglos para el puente.",
+   "homecenter_fit": "medio",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "pico",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.calendariodecolombia.com/colombia/navidad-y-ano-nuevo-caen-en-viernes-asi-quedan-los-fines-de-semana-largos-de-fin-de-ano-en-colombia-nxkfx8",
+     "platform": "Prensa",
+     "author": "Calendario de Colombia",
+     "date": null,
+     "description": "Explica cómo quedan los fines de semana largos de fin de año",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "reforma-laboral-pago-festivo",
+   "title": "Cuánto pagan por trabajar el 25 de diciembre",
+   "topic": "economía",
+   "description": "Medios explican los criterios de pago por trabajar el festivo tras la reforma laboral.",
+   "why_now": "Es festivo hoy.",
+   "brand_angle": "Tema laboral: solo seguirlo, sin intervenir como marca.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "precaución",
+   "strength": 2,
+   "momentum": "pico",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.cronista.com/colombia/actualidad-co/cuanto-le-deben-pagar-si-trabaja-el-25-de-diciembre-con-la-reforma-laboral",
+     "platform": "Prensa",
+     "author": "El Cronista Colombia",
+     "date": null,
+     "description": "Nota sobre el pago del festivo trabajado",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "electrodomesticos-ventas-diciembre",
+   "title": "Electrodomésticos: expectativa de ventas de diciembre",
+   "topic": "comercio",
+   "description": "Según Portafolio, el gerente de Midea Colombia espera ventas de diciembre cerca de 25% sobre noviembre, con un Black Friday menos dinámico que el año anterior.",
+   "why_now": "Cierre de año y temporada de regalos.",
+   "brand_angle": "Impulsar electrodomésticos de cocina y refrigeración con enfoque de uso en casa.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Cifras atribuidas a Midea en prensa",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.portafolio.co/negocios/comercio/en-2027-midea-planea-en-colombia-crecer-mas-del-50-y-traer-su-marca-premium-teka-de-electrodomesticos-508278",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "Midea proyecta crecimiento y ventas de diciembre",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-2026",
+   "title": "Decoración navideña de última hora",
+   "subcategory": "decoración",
+   "conversation_type": "producto",
+   "description": "La categoría de Decoración de Navidad sigue activa en Homecenter; El Tiempo cubrió comparativos de precios de decoración y árboles por un tiktoker.",
+   "why_now": "Navidad hoy; después viene guardar y reutilizar.",
+   "opportunity": "Pasar de comprar a organizar y guardar decoración, y a decorar para Año Nuevo.",
+   "strength": 2,
+   "momentum": "pico",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas de redes vistas",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat4200036/Decoracion-de-Navidad",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría Decoración de Navidad",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.eltiempo.com/cultura/gente/buscando-decoracion-para-navidad-ofertas-desde-10-000-en-el-d1-828035",
+     "platform": "Prensa",
+     "author": "El Tiempo",
+     "date": null,
+     "description": "Decoración navideña desde $10.000 en D1",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.eltiempo.com/cultura/gente/donde-es-mas-barato-comprar-un-arbolito-de-navidad-tiktoker-hizo-la-comparacion-828028",
+     "platform": "Prensa",
+     "author": "El Tiempo",
+     "date": null,
+     "description": "Tiktoker compara dónde es más barato un arbolito",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "minibares-refrigeracion-hogar",
+   "title": "Minibares y refrigeración de hogar",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "producto",
+   "description": "Portafolio reportó que el Mundial impulsó el mercado de minibares.",
+   "why_now": "Reuniones de fin de año.",
+   "opportunity": "Mostrar espacios de bebidas y minibares para el puente.",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Nota de prensa; sin métricas de redes",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.portafolio.co/negocios/empresas/el-mercado-de-minibares-otro-ganador-que-dejo-el-mundial-en-colombia-498866",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "El mercado de minibares tras el Mundial",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "pequenos-electrodomesticos-cocina",
+   "title": "Pequeños electrodomésticos de cocina",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "producto",
+   "description": "Noticias RCN reportó un 12% de crecimiento en la categoría de licuadoras; Homecenter tiene una categoría de pequeños electrodomésticos de cocinas 2026.",
+   "why_now": "Cenas y recalentados del puente.",
+   "opportunity": "Contenido de cocina con productos de bajo precio.",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Cifra de prensa (12% de crecimiento en licuadoras)",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.noticiasrcn.com/economia/categoria-de-licuadoras-registra-12-de-crecimiento-en-colombia-1076363",
+     "platform": "Prensa",
+     "author": "Noticias RCN",
+     "date": null,
+     "description": "Licuadoras crecen 12%",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "arbol-y-luces-navidad",
+   "name": "Árboles y luces de Navidad",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Temporada: Homecenter muestra su categoría y la prensa compara precios.",
+   "strength": 2,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Categoría activa en Homecenter y notas de comparación de precios en El Tiempo; sin datos de búsqueda hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Cómo guardar luces y árboles para el próximo año.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas de redes",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat4200036/Decoracion-de-Navidad",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría de decoración navideña",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.eltiempo.com/cultura/gente/donde-es-mas-barato-comprar-un-arbolito-de-navidad-tiktoker-hizo-la-comparacion-828028",
+     "platform": "Prensa",
+     "author": "El Tiempo",
+     "date": null,
+     "description": "Comparativo de precios de arbolito",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "licuadoras",
+   "name": "Licuadoras",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Noticias RCN reporta 12% de crecimiento de la categoría.",
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Crecimiento de ventas de la categoría según prensa."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Recetas rápidas de coctel o salsas para el puente.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Cifra de prensa",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.noticiasrcn.com/economia/categoria-de-licuadoras-registra-12-de-crecimiento-en-colombia-1076363",
+     "platform": "Prensa",
+     "author": "Noticias RCN",
+     "date": null,
+     "description": "Licuadoras crecen 12%",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "minibares",
+   "name": "Minibares",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Portafolio los presenta como uno de los ganadores del Mundial.",
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Prensa reporta crecimiento del mercado; sin búsquedas de hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Rincón de bar en casa para fiestas.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Nota de prensa",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.portafolio.co/negocios/empresas/el-mercado-de-minibares-otro-ganador-que-dejo-el-mundial-en-colombia-498866",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "Mercado de minibares",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "freidora-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Homecenter mantiene una categoría específica; hoy no hay señales de redes para medir su momento.",
+   "drivers": [
+    "Cocina rápida en reuniones",
+    "Regalos de temporada"
+   ],
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Categoría activa en Homecenter; sin datos de búsqueda hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Recalentado crocante del día después.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas de redes",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat10220024/freidoras-de-aire-y-air-fryer/?cid=cat10220023ftg",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría de freidoras de aire",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "neveras-no-frost",
+   "name": "Refrigeración de hogar",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Electrolux atribuyó parte de su crecimiento de 38% en el primer semestre a refrigeración (según un resultado de búsqueda de Portafolio).",
+   "drivers": [
+    "Mundial",
+    "Crecimiento del sector 10-12%"
+   ],
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Cifras de prensa; sin búsquedas hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Cómo organizar la nevera después de las cenas.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Cifra de prensa",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.portafolio.co/negocios/comercio/en-2027-midea-planea-en-colombia-crecer-mas-del-50-y-traer-su-marca-premium-teka-de-electrodomesticos-508278",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "Sector de electrodomésticos",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Puente largo en casa",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "3 arreglos para hacer en tu puente de 3 días",
+   "description": "Reel con tres mini proyectos rápidos para el fin de semana largo.",
+   "products_to_feature": [
+    "Herramientas básicas"
+   ],
+   "timing": "Hoy y mañana",
+   "why": "Fin de semana largo del 25 al 27 de dic.",
+   "trend_ids": [
+    "navidad-fin-de-semana-largo"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "Guardar la decoración navideña",
+   "priority": "media",
+   "format": "TikTok",
+   "channels": [
+    "TikTok"
+   ],
+   "hook": "Cómo guardar tus luces sin enredos",
+   "description": "Tutorial de organización de decoración navideña.",
+   "products_to_feature": [
+    "Árboles y luces de Navidad"
+   ],
+   "timing": "Entre el 26 de dic y el 6 de ene",
+   "why": "Cierra la temporada navideña.",
+   "trend_ids": [
+    "decoracion-navidena-2026"
+   ],
+   "product_ids": [
+    "arbol-y-luces-navidad"
+   ]
+  },
+  {
+   "title": "Cocina del puente",
+   "priority": "media",
+   "format": "Reel",
+   "channels": [
+    "Instagram"
+   ],
+   "hook": "Recalentado crocante en freidora de aire",
+   "description": "Ideas de cocina con freidora y licuadora.",
+   "products_to_feature": [
+    "Freidoras de aire",
+    "Licuadoras"
+   ],
+   "timing": "26 de dic",
+   "why": "Cenas navideñas y puente largo.",
+   "trend_ids": [
+    "electrodomesticos-ventas-diciembre"
+   ],
+   "product_ids": [
+    "freidora-de-aire",
+    "licuadoras"
+   ]
+  }
+ ],
+ "methodology": "No existió data/raw/2026-12-25 (ni signals, chrome ni accounts), por eso no hay Google Trends, X, YouTube, Mercado Libre ni publicaciones de redes; el radar es parcial. Se hicieron 4 búsquedas web (tendencias de Navidad, ofertas de Homecenter, TikTok de decoración, ventas de electrodomésticos); la búsqueda con site:tiktok.com no devolvió publicaciones. Los ejemplos son prensa y páginas oficiales, no redes. Mentions, authors y reach van en null porque no se vio ninguna publicación. Las cifras de Midea, Electrolux y licuadoras son de prensa, atribuidas a sus fuentes y sin verificar fecha exacta."
+}
