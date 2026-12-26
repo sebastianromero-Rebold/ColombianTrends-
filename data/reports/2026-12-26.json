@@ -1,0 +1,651 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T10:05:00-05:00",
+ "headline": "Radar parcial: sin señales de redes hoy; tras Navidad la oportunidad está en decoración de Año Nuevo, electrodomésticos de cocina y movilidad/clima de fin de año.",
+ "summary": [
+  "No existen archivos de señales de hoy (ni signals.json ni chrome.json): el radar se basa solo en búsqueda web y no incluye métricas de redes.",
+  "La prensa recoge hoy noticias de cultura (muerte del pintor David Manzur, el 24 de diciembre), fútbol (Once Caldas campeón de la Copa BetPlay) y movilidad navideña (Plan Éxodo); no hay evidencia de que sean ángulo para Homecenter.",
+  "Decoración de Año Nuevo 2027: un medio mexicano plantea dejar el dorado por champagne rosado y vajilla blanca; es una señal regional, no confirmada para Colombia.",
+  "Electrodomésticos: El Cronista Colombia afirma que la freidora de aire pierde popularidad y que las máquinas de hielo ganan atención por el calor; es una afirmación de prensa sin verificar.",
+  "Las promociones de Black Friday de Homecenter terminaron el 2 de diciembre; no encontré una campaña de diciembre confirmada."
+ ],
+ "national_trends": [
+  {
+   "id": "movilidad-navidena-plan-exodo",
+   "title": "Plan Éxodo y movilidad de fin de año",
+   "topic": "otro",
+   "description": "Según La FM, el Gobierno activó el Plan Éxodo por la alta movilidad navideña y El Tiempo reportó congestión en Bogotá antes de las fiestas.",
+   "why_now": "Viajes de fin de año y regreso después del puente.",
+   "brand_angle": "Tema de servicio; para Homecenter solo sirve como contexto de casa vacía o tips de seguridad del hogar al viajar, sin recomendación fuerte.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "precaución",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.lafm.com.co/noticias/diciembre",
+     "platform": "Prensa",
+     "author": "La FM",
+     "date": null,
+     "description": "Cobertura de diciembre en La FM, incluido el Plan Éxodo",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "el-nino-calor-diciembre",
+   "title": "El Niño y calor extremo en diciembre",
+   "topic": "clima",
+   "description": "La FM menciona alertas por El Niño y un municipio que llegó a 41,2 grados en diciembre.",
+   "why_now": "Calor de temporada de vacaciones y consumo de energía.",
+   "brand_angle": "Conecta con ventiladores, aires acondicionados y ahorro de energía; ángulo útil para la categoría.",
+   "homecenter_fit": "medio",
+   "brand_safety": "segura",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.lafm.com.co/noticias/diciembre",
+     "platform": "Prensa",
+     "author": "La FM",
+     "date": null,
+     "description": "Cobertura climática de diciembre",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "once-caldas-copa-betplay",
+   "title": "Once Caldas campeón de la Copa BetPlay",
+   "topic": "deportes",
+   "description": "Según La FM, Once Caldas ganó por primera vez la Copa BetPlay al vencer al América en penales; la final de la Liga entre Santa Fe y Bucaramanga también aparece destacada.",
+   "why_now": "Fútbol de fin de año.",
+   "brand_angle": "Oportunista para reunión en casa y TV, pero sin evidencia de conversación de marca; riesgo bajo.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "segura",
+   "strength": 2,
+   "momentum": "pico",
+   "platforms": [
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.lafm.com.co/noticias/diciembre",
+     "platform": "Prensa",
+     "author": "La FM",
+     "date": null,
+     "description": "Resultados deportivos de diciembre",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "muerte-david-manzur",
+   "title": "Muere el pintor David Manzur",
+   "topic": "cultura",
+   "description": "La FM reporta que el pintor murió el 24 de diciembre en Barichara, Santander.",
+   "why_now": "Noticia de la víspera de Navidad.",
+   "brand_angle": "Duelo: no usar para campañas.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 2,
+   "momentum": "bajando",
+   "platforms": [
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.lafm.com.co/noticias/diciembre",
+     "platform": "Prensa",
+     "author": "La FM",
+     "date": null,
+     "description": "Noticia del fallecimiento",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-ano-nuevo-2027",
+   "title": "Decoración de Año Nuevo 2027: champagne rosado y vajilla blanca",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "TV Azteca propone dejar el dorado brillante y usar champagne rosado con vajilla blanca o marfil para la cena de 2027. Ámbito habla de que el minimalismo pierde terreno en 2027.",
+   "why_now": "Faltan cinco días para la cena de Año Nuevo.",
+   "opportunity": "Guía rápida de mesa y ambientes para el 31, con productos de decoración y menaje del catálogo, aclarando que la fuente es mexicana.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.tvazteca.com/aztecauno/estilo-de-vida/adios-al-dorado-brillante-en-la-cena-de-ano-nuevo-la-nueva-tendencia-elegante-y-sofisticada-para-recibir-el-2027/",
+     "platform": "Prensa",
+     "author": "TV Azteca",
+     "date": null,
+     "description": "Tendencia de cena de Año Nuevo 2027 (México)",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.ambito.com/lifestyle/chau-al-minimalismo-las-tendencias-decoracion-que-prometen-dominar-los-hogares-2027-n6305329/amp",
+     "platform": "Prensa",
+     "author": "Ámbito",
+     "date": null,
+     "description": "Tendencias de decoración 2027 (Argentina)",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "freidora-de-aire-vs-nuevos-electrodomesticos",
+   "title": "¿Fin del auge de la freidora de aire?",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "recomendación",
+   "description": "El Cronista Colombia publica que la freidora de aire pierde popularidad y que un electrodoméstico más barato arrasa en ventas; Homecenter mantiene una categoría activa con guías por capacidad.",
+   "why_now": "Compras posteriores a Navidad y regalos.",
+   "opportunity": "Contenido de 'cómo elegir capacidad' para quien recibió una freidora o quiere una nueva.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Afirmación de prensa sin cifra visible",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.cronista.com/colombia/tiempo-libre/no-es-la-freidora-de-aire-este-nuevo-electrodomestico-es-mas-barato-y-esta-arrasando-en-ventas",
+     "platform": "Prensa",
+     "author": "El Cronista",
+     "date": null,
+     "description": "Nuevo electrodoméstico que arrasa en ventas",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.cronista.com/colombia/actualidad-co/adios-a-la-freidora-de-aire-este-es-el-nuevo-electrodomestico-que-llama-la-atencion-de-los-usuarios-y-es-la-nueva-moda-para-el-hogar",
+     "platform": "Prensa",
+     "author": "El Cronista",
+     "date": null,
+     "description": "Adiós a la freidora de aire",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat10408/Freidoras-de-Aire-y-Air-Fryer",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría de freidoras de aire",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "enfriamiento-y-calor-hogar",
+   "title": "Soluciones para el calor en casa",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "producto",
+   "description": "El Cronista menciona las máquinas de hielo como solución para climas cálidos; coincide con las alertas de El Niño en la prensa.",
+   "why_now": "Vacaciones de fin de año con calor.",
+   "opportunity": "Selección de ventiladores, aires y accesorios de refrigeración para el puente de Año Nuevo.",
+   "strength": 1,
+   "momentum": "subiendo",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.cronista.com/colombia/actualidad-co/adios-a-la-freidora-de-aire-este-es-el-nuevo-electrodomestico-que-llama-la-atencion-de-los-usuarios-y-es-la-nueva-moda-para-el-hogar",
+     "platform": "Prensa",
+     "author": "El Cronista",
+     "date": null,
+     "description": "Máquinas de hielo en climas cálidos",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.lafm.com.co/noticias/diciembre",
+     "platform": "Prensa",
+     "author": "La FM",
+     "date": null,
+     "description": "Alertas de calor y El Niño",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "promociones-posnavidad-homecenter",
+   "title": "Promociones: Black Friday terminó el 2 de diciembre",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "experiencia de compra",
+   "description": "La página de Black Days de Homecenter indica que sus ofertas corrían hasta el 2 de diciembre; no encontré una campaña confirmada para el cierre de año.",
+   "why_now": "El comprador busca ofertas tras Navidad.",
+   "opportunity": "Verificar internamente si hay campaña de fin de año antes de comunicar descuentos.",
+   "strength": 1,
+   "momentum": "bajando",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/landing/black-days/",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Landing de Black Days",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/content/electro-fest-homecenter/",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Electro Fest Homecenter",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "freidoras-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "Homecenter las ofrece con guía por capacidad (2–3 L, 3–5 L y 5–8 L); la prensa discute si su auge baja.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Categoría activa en Homecenter; sin datos de búsquedas hoy (no hay autocompletar ni Mercado Libre)."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Guía visual: qué capacidad elegir según el hogar.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.homecenter.com.co/homecenter-co/category/cat10408/Freidoras-de-Aire-y-Air-Fryer",
+     "platform": "Web",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Categoría de freidoras de aire",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.cronista.com/colombia/tiempo-libre/no-es-la-freidora-de-aire-este-nuevo-electrodomestico-es-mas-barato-y-esta-arrasando-en-ventas",
+     "platform": "Prensa",
+     "author": "El Cronista",
+     "date": null,
+     "description": "Cambio de preferencias",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "vajilla-blanca-champagne",
+   "name": "Vajilla blanca o marfil y decoración champagne rosado",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "TV Azteca (México) recomienda vajilla blanca o marfil con detalles champagne rosado para la cena de Año Nuevo 2027.",
+   "strength": 1,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "baja",
+    "evidence": "Solo una nota de prensa mexicana; sin búsquedas ni ventas en Colombia."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Mesa de Año Nuevo con piezas del catálogo.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.tvazteca.com/aztecauno/estilo-de-vida/adios-al-dorado-brillante-en-la-cena-de-ano-nuevo-la-nueva-tendencia-elegante-y-sofisticada-para-recibir-el-2027/",
+     "platform": "Prensa",
+     "author": "TV Azteca",
+     "date": null,
+     "description": "Tendencia de cena 2027 (México)",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "maquinas-de-hielo",
+   "name": "Máquinas de hielo",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "El Cronista Colombia las presenta como solución práctica para climas cálidos (afirmación de prensa).",
+   "strength": 1,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "baja",
+    "evidence": "Solo una nota de prensa; sin búsquedas ni ventas verificadas."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Verificar disponibilidad antes de producir contenido.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.cronista.com/colombia/actualidad-co/adios-a-la-freidora-de-aire-este-es-el-nuevo-electrodomestico-que-llama-la-atencion-de-los-usuarios-y-es-la-nueva-moda-para-el-hogar",
+     "platform": "Prensa",
+     "author": "El Cronista",
+     "date": null,
+     "description": "Máquinas de hielo para el calor",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "neveras-mabe",
+   "name": "Neveras para hogares de distintos tamaños",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Mercado Libre Colombia publica guía de compra de neveras Mabe (precio, eficiencia, tamaños).",
+   "drivers": [
+    "Eficiencia energética",
+    "Tamaño del hogar",
+    "Calor de temporada"
+   ],
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Guía de compra en Mercado Libre Colombia; sin datos de búsquedas de hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Comparativo por tamaño de hogar y consumo.",
+   "platforms": [
+    "Web"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas visibles",
+    "source": "Solo búsqueda web (prensa y páginas oficiales); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://www.mercadolibre.com.co/blog/electrodomesticos/25",
+     "platform": "Web",
+     "author": "Mercado Libre",
+     "date": null,
+     "description": "Guía de electrodomésticos",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.mercadolibre.com.co/c/electrodomesticos",
+     "platform": "Web",
+     "author": "Mercado Libre",
+     "date": null,
+     "description": "Categoría de electrodomésticos",
+     "engagement": "Sin métricas visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Mesa de Año Nuevo en 3 pasos",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "¿Y si este año cambias el dorado por champagne rosado?",
+   "description": "Video corto de tres looks de mesa con productos del catálogo; aclarar que la tendencia viene de medios latinoamericanos.",
+   "products_to_feature": [
+    "Menaje",
+    "Decoración"
+   ],
+   "timing": "Hoy o mañana, antes del 31",
+   "why": "Tendencia de decoración 2027 y cena de fin de año.",
+   "trend_ids": [
+    "decoracion-ano-nuevo-2027"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "Freidora de aire: qué capacidad elegir",
+   "priority": "media",
+   "format": "carrusel",
+   "channels": [
+    "Instagram"
+   ],
+   "hook": "Recibiste una freidora: ¿de qué tamaño la necesitas?",
+   "description": "Carrusel con las capacidades 2–3, 3–5 y 5–8 litros según el hogar.",
+   "products_to_feature": [
+    "Freidoras de aire"
+   ],
+   "timing": "Esta semana",
+   "why": "Compras y regalos posnavideños; la guía existe en Homecenter.",
+   "trend_ids": [
+    "freidora-de-aire-vs-nuevos-electrodomesticos"
+   ],
+   "product_ids": [
+    "freidoras-de-aire"
+   ]
+  },
+  {
+   "title": "Casa fresca para el puente",
+   "priority": "media",
+   "format": "historia",
+   "channels": [
+    "Instagram"
+   ],
+   "hook": "Calor de fin de año: cómo refrescar tu casa",
+   "description": "Tips de ventilación y ahorro con ventiladores y aires.",
+   "products_to_feature": [
+    "Ventiladores",
+    "Aires acondicionados"
+   ],
+   "timing": "Esta semana",
+   "why": "Alertas de calor y El Niño en la prensa.",
+   "trend_ids": [
+    "el-nino-calor-diciembre",
+    "enfriamiento-y-calor-hogar"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "Revisión de campaña de cierre de año",
+   "priority": "baja",
+   "format": "pauta",
+   "channels": [
+    "Web"
+   ],
+   "hook": "Interno: confirmar ofertas vigentes",
+   "description": "Validar con el equipo comercial si hay promoción de fin de año antes de comunicar descuentos.",
+   "products_to_feature": [],
+   "timing": "Hoy",
+   "why": "Las ofertas de Black Friday terminaron el 2 de diciembre.",
+   "trend_ids": [
+    "promociones-posnavidad-homecenter"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "Guía de compra de nevera por tamaño de hogar",
+   "priority": "baja",
+   "format": "blog/SEO",
+   "channels": [
+    "Web"
+   ],
+   "hook": "Cómo elegir nevera según tu familia",
+   "description": "Artículo comparativo por tamaño y consumo.",
+   "products_to_feature": [
+    "Neveras"
+   ],
+   "timing": "Próximas semanas",
+   "why": "Contenido de compra siempre vigente; sin señal fuerte hoy.",
+   "trend_ids": [
+    "el-nino-calor-diciembre"
+   ],
+   "product_ids": [
+    "neveras-mabe"
+   ]
+  }
+ ],
+ "methodology": "No existió data/raw/2026-12-26 (ni signals.json, chrome.json ni accounts.json): no hay Google Trends, X, YouTube, Mercado Libre ni publicaciones de redes. Solo se hicieron 4 búsquedas web (tendencias del día, Homecenter, TikTok con site:, decoración de Año Nuevo); la de site:tiktok.com no devolvió publicaciones. Todos los ejemplos son prensa o páginas oficiales, ninguno de redes sociales. Mentions, authors y reach van en null. Hay menos elementos de los que pide el prompt por falta de evidencia. Las afirmaciones de El Cronista, TV Azteca y Ámbito son de esos medios y no se verificaron."
+}
