@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-27",
+   "headline": "Radar parcial: sin señales de redes hoy; la oportunidad para Homecenter es la cena de Año Nuevo (decoración y menaje) y la freidora de aire como regalo recién estrenado.",
+   "counts": {
+    "national_trends": 3,
+    "homecenter_trends": 3,
+    "products": 3,
+    "white_goods": 1,
+    "recommendations": 4
+   }
+  },
+  {
    "date": "2026-12-26",
    "headline": "Radar parcial: sin señales de redes hoy; tras Navidad la oportunidad está en decoración de Año Nuevo, electrodomésticos de cocina y movilidad/clima de fin de año.",
    "counts": {
