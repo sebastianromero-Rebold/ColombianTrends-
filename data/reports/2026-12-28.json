@@ -1,0 +1,1315 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T10:10:00-05:00",
+ "headline": "IVA a compras internacionales y calor por El Niño dominan; Homecenter puede pivotar de Navidad a Año Nuevo con liquidación de pisos",
+ "summary": [
+  "El IVA a Amazon, Temu y Shein es el tema de consumo más fuerte de hoy; un reel de @elmandelosdescuentos suma 13 mil likes (Instagram).",
+  "Las casas decoradas de Navidad son lo más visto en redes: un TikTok llega a 300.400 vistas; la temporada empieza a pasar a Año Nuevo.",
+  "El calor de El Niño sostiene la demanda de ventiladores y aires según prensa, con ángulo de ahorro de energía.",
+  "Homecenter publicó un comunicado sobre hornos de aire Kalorik MAXX: manejarlo con transparencia y no como promoción.",
+  "Día de datos limitado: sin signals.json y con pocas métricas de vistas en Instagram y Facebook."
+ ],
+ "national_trends": [
+  {
+   "id": "iva-compras-internacionales",
+   "title": "IVA a compras en Amazon, Temu y Shein",
+   "topic": "economía",
+   "description": "La prensa colombiana reporta que el Congreso aprobó la conciliación de la Ley de Rescate Económico, que gravaría con IVA del 19 % las compras internacionales de bajo monto desde enero de 2027, y que ya hay usuarios que denuncian cargos de IVA en Amazon. La medida estaba pendiente de sanción presidencial según los medios.",
+   "why_now": "Cuenta regresiva al 1 de enero y reportes de cobros anticipados en la última semana; el creador @elmandelosdescuentos lo explicó en un reel con 13 mil likes.",
+   "brand_angle": "Argumento de compra local: comparar el precio final con IVA contra una compra nacional con garantía y entrega rápida. Evitar tono político o de crítica al Gobierno.",
+   "homecenter_fit": "medio",
+   "brand_safety": "precaución",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "Instagram",
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Reel de @elmandelosdescuentos con 13.000 likes y 968 comentarios (Instagram redondea)",
+    "source": "Una publicación de Instagram de la muestra de Chrome + prensa (Infobae, El Universal, El Heraldo)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhTw2tJg73P/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-23",
+     "description": "Reel: Amazon ya cobra IVA en compras enviadas a Colombia",
+     "engagement": "13.000 likes · 968 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://infobae.com/colombia/2026/12/25/usuarios-denuncian-cargos-por-iva-en-amazon-antes-de-que-empiece-a-regir-la-ley-de-rescate-economico",
+     "platform": "Prensa",
+     "author": "Infobae",
+     "date": "2026-12-25",
+     "description": "Usuarios denuncian cargos por IVA en Amazon antes de que rija la Ley de Rescate Económico",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.eluniversal.com.co/colombia/2026/12/23/compras-en-temu-y-shein-desde-cuando-tendran-que-pagar-iva-en-colombia/",
+     "platform": "Prensa",
+     "author": "El Universal",
+     "date": "2026-12-23",
+     "description": "Desde cuándo se pagará IVA en compras en Temu y Shein",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.elheraldo.co/colombia/2026/12/22/cuanto-costara-comprar-en-shein-y-temu-en-2027-con-el-nuevo-iva-del-19-esto-se-sabe/",
+     "platform": "Prensa",
+     "author": "El Heraldo",
+     "date": "2026-12-22",
+     "description": "Cuánto costaría comprar en Shein y Temu en 2027 con el IVA del 19 %",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "el-nino-calor-diciembre",
+   "title": "El Niño: calor récord y consumo de energía",
+   "topic": "clima",
+   "description": "La prensa reporta récords de temperatura en diciembre, demanda de energía al alza y alzas de venta de ventiladores (hasta 70 % según comercios de Medellín). Las proyecciones citadas por los medios apuntan a que el calor seguiría hasta comienzos de 2027.",
+   "why_now": "Calor de vacaciones y alerta por recibos de luz; el Ideam declaró El Niño en octubre según los medios.",
+   "brand_angle": "Enlaza con ventiladores, aire acondicionado y eficiencia energética en el hogar; ángulo útil, sin alarmismo.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas de redes; cifras de ventas son de comercios citados por prensa",
+    "source": "Solo búsqueda web (prensa); sin publicaciones de redes vistas hoy"
+   },
+   "examples": [
+    {
+     "url": "https://telemedellin.tv/calor-en-medellin-venta-ventiladores-sube-hasta-70/",
+     "platform": "Prensa",
+     "author": "Telemedellín",
+     "date": null,
+     "description": "Calor en Medellín: comercios reportan alzas de hasta 70 % en venta de ventiladores",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.elcolombiano.com/negocios/ventiladores-ventas-comercio-calor-fenomeno-de-el-nino-BC45212030",
+     "platform": "Prensa",
+     "author": "El Colombiano",
+     "date": null,
+     "description": "Ventas de ventiladores y calor por El Niño",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.valoraanalitik.com/alta-temperatura-esto-falta-para-que-se-modere-el-calor-en-colombia/",
+     "platform": "Prensa",
+     "author": "Valora Analitik",
+     "date": null,
+     "description": "Alta temperatura: cuánto falta para que se modere el calor en Colombia",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.portafolio.co/tendencias/el-fenomeno-de-el-nino-aumentara-su-recibo-de-la-luz-asi-puede-controlar-el-consumo-desde-su-hogar-499052",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "El fenómeno de El Niño aumentará su recibo de la luz: cómo controlar el consumo en el hogar",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "casas-decoradas-navidad",
+   "title": "Casas decoradas de Navidad como atracción",
+   "topic": "estilo de vida",
+   "description": "Videos y reels de casas con decoración navideña espectacular (Cali, Niquía, casa de un artista) circulan en TikTok, Instagram y Facebook; el más fuerte pasa de 300 mil vistas.",
+   "why_now": "Últimos días de temporada navideña; la gente visita y comparte casas ('villas encantadas').",
+   "brand_angle": "Inspiración de decoración y luces; puente hacia decoración de Año Nuevo y guardado de decoración.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "pico",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "hashtags": [
+    "#decoraciondenavidad",
+    "#navidad"
+   ],
+   "metrics": {
+    "mentions": 6,
+    "authors": 4,
+    "potential_reach": 320404,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "TikTok de @mirandayepes22 con 300.400 vistas y 16.800 likes; IG de @bellorecomienda con 3.272 likes",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@mirandayepes22/video/7722678150647401736",
+     "platform": "TikTok",
+     "author": "@mirandayepes22",
+     "date": "2026-12-24",
+     "description": "Casa decorada por Navidad en Cali",
+     "engagement": "16.800 likes · 154 comentarios · 259 compartidos · 295.500 seguidores",
+     "reach": 300400,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhRn0nxhpU-/",
+     "platform": "Instagram",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Casa decorada a lo grande, abierta a visitantes",
+     "engagement": "3.272 likes · 172 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/reel/4419492268194570/",
+     "platform": "Facebook",
+     "author": "RED+ Noticias",
+     "date": null,
+     "description": "Un español se sorprende con una casa decorada por Navidad en el barrio Floralia, Cali",
+     "engagement": "1,9 mil reacciones (redondeado por Facebook) · 34 comentarios · 123 compartidos",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.tiktok.com/@bellorecomienda/video/7722332659174657301",
+     "platform": "TikTok",
+     "author": "@bellorecomienda",
+     "date": "2026-12-23",
+     "description": "Recorrido por una casa con decoración navideña elegante, abierta a visitantes",
+     "engagement": "640 likes · 30 comentarios · 155 compartidos",
+     "reach": 17800,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhQ0QjIz0c7/",
+     "platform": "Instagram",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Casa con luces y atracciones tipo 'villa encantada' en Niquía",
+     "engagement": "2.121 likes · 98 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "regalos-y-ofertas-ultimo-minuto",
+   "title": "Ofertas y compras de última hora tras Navidad",
+   "topic": "comercio",
+   "description": "Creadores y marcas siguen empujando ofertas: @elmandelosdescuentos mostró descuentos de Mercado Libre, Mercado Libre promociona cupones y Homecenter lanzó liquidación de pisos y paredes para 'despedir el año'.",
+   "why_now": "Cierre de año, prima y liquidaciones antes del 31.",
+   "brand_angle": "Mensaje claro de precio ('desde $23.900 el m²') y fecha límite; benchmark con Mercado Libre.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 5,
+    "authors": 4,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Reel de @neidergarcia_ (colaboración con Mercado Libre) con 7.118 likes; @elmandelosdescuentos 1.082 likes",
+    "source": "Publicaciones de Instagram de la muestra (Chrome y cuentas en seguimiento)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/neidergarcia_/reel/DhTItP_Bmon/",
+     "platform": "Instagram",
+     "author": "@neidergarcia_",
+     "date": "2026-12-23",
+     "description": "Colaboración con Mercado Libre: sin filas ni pedidos demorados",
+     "engagement": "7.118 likes · 44 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/p/DhQlLijoz_3/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-22",
+     "description": "Ofertas de última hora de regalos en Mercado Libre que llegan entre hoy y mañana",
+     "engagement": "1.082 likes · 61 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/DhdJXo-ESfR/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-27",
+     "description": "Homecenter anuncia pisos y paredes en liquidación desde $23.900 el m²",
+     "engagement": "75 likes · 3 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/DhQP8BXgrEF/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-22",
+     "description": "Homecenter: regalos de última hora para todos los gustos",
+     "engagement": "55 likes · 8 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/mercadolibre.co/reel/Dg73TylRDLf/",
+     "platform": "Instagram",
+     "author": "@mercadolibre.co",
+     "date": "2026-12-14",
+     "description": "Regalos de Navidad con hasta 55 % off y cupón REGALOSTOP",
+     "engagement": "363 likes · 40 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-2026",
+   "title": "Decoración navideña: casas, luces e inflables",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "La decoración navideña de casas es lo más visto de la categoría hoy; aparece un inflable como compra aspiracional ('lo soñaba') y recorridos de casas llenas de luces.",
+   "why_now": "Última semana de temporada; empieza el interés por decoración de Año Nuevo.",
+   "opportunity": "Contenido de cierre de temporada ('cómo guardar la decoración') y pivote a decoración de Año Nuevo; mostrar luces e inflables disponibles.",
+   "strength": 3,
+   "momentum": "pico",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "hashtags": [
+    "#decoraciondenavidad"
+   ],
+   "metrics": {
+    "mentions": 6,
+    "authors": 4,
+    "potential_reach": 320404,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "TikTok de 300.400 vistas; IG de 3.272 likes",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@mirandayepes22/video/7722678150647401736",
+     "platform": "TikTok",
+     "author": "@mirandayepes22",
+     "date": "2026-12-24",
+     "description": "Casa decorada por Navidad en Cali",
+     "engagement": "16.800 likes · 154 comentarios · 259 compartidos · 295.500 seguidores",
+     "reach": 300400,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhRn0nxhpU-/",
+     "platform": "Instagram",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Casa decorada a lo grande, abierta a visitantes",
+     "engagement": "3.272 likes · 172 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/reel/4419492268194570/",
+     "platform": "Facebook",
+     "author": "RED+ Noticias",
+     "date": null,
+     "description": "Un español se sorprende con una casa decorada por Navidad en el barrio Floralia, Cali",
+     "engagement": "1,9 mil reacciones (redondeado por Facebook) · 34 comentarios · 123 compartidos",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.tiktok.com/@dime_karen_/video/7722184841122368788",
+     "platform": "TikTok",
+     "author": "@dime_karen_",
+     "date": "2026-12-22",
+     "description": "Primera Navidad en casa nueva con inflable navideño comprado",
+     "engagement": "144 likes · 1 comentario",
+     "reach": 2204,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhQ0QjIz0c7/",
+     "platform": "Instagram",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Casa con luces y atracciones tipo 'villa encantada' en Niquía",
+     "engagement": "2.121 likes · 98 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "remodelacion-apartamento-bajo-presupuesto",
+   "title": "Remodelar apartamentos: cuánto cuesta por m²",
+   "subcategory": "remodelación",
+   "conversation_type": "tutorial",
+   "description": "Creadores de construcción explican costos por m² (pañete de un apartamento de 43 m²) y muestran remodelaciones de apartamentos en Bogotá; Homecenter promueve pisos y paredes en liquidación.",
+   "why_now": "Quien tiene tiempo libre en vacaciones planea remodelaciones de enero; liquidación de pisos activa.",
+   "opportunity": "Calculadora o carrusel 'cuánto cuesta remodelar tu apartamento' con materiales de Homecenter.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Post de @lauraconstruye con 136 likes",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/p/DhWbR8zhJ6o/",
+     "platform": "Instagram",
+     "author": "@lauraconstruye",
+     "date": "2026-12-24",
+     "description": "Cuenta real por m² de cuánto cuesta pañetar un apartamento de 43 m²",
+     "engagement": "136 likes · 5 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/DhN4KKtBKfb/",
+     "platform": "Instagram",
+     "author": "@argconstruction558",
+     "date": "2026-12-21",
+     "description": "Transformación de un apartamento en Bogotá en un espacio de lujo",
+     "engagement": "7 likes · 1 comentario",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/DhdJXo-ESfR/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-27",
+     "description": "Homecenter anuncia pisos y paredes en liquidación desde $23.900 el m²",
+     "engagement": "75 likes · 3 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "eficiencia-energetica-hogar",
+   "title": "Ahorro de energía en casa por el calor",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "recomendación",
+   "description": "Con El Niño, la prensa recomienda controlar consumo y reporta alzas de venta de ventiladores; el tema une electrodomésticos eficientes y recibo de luz.",
+   "why_now": "Demanda de energía al alza en diciembre según medios.",
+   "opportunity": "Guía de 'ventiladores y aires eficientes' y consejos de ahorro, en formato blog/SEO y Reel.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas de redes",
+    "source": "Solo búsqueda web (prensa)"
+   },
+   "examples": [
+    {
+     "url": "https://www.portafolio.co/tendencias/el-fenomeno-de-el-nino-aumentara-su-recibo-de-la-luz-asi-puede-controlar-el-consumo-desde-su-hogar-499052",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "El fenómeno de El Niño aumentará su recibo de la luz: cómo controlar el consumo en el hogar",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://telemedellin.tv/calor-en-medellin-venta-ventiladores-sube-hasta-70/",
+     "platform": "Prensa",
+     "author": "Telemedellín",
+     "date": null,
+     "description": "Calor en Medellín: comercios reportan alzas de hasta 70 % en venta de ventiladores",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/empresas/entrevista-con-juan-pablo-barrios-gerente-general-de-midea-region-andina-sobre-la-venta-de-ventiladores-en-el-nino-4400339",
+     "platform": "Prensa",
+     "author": "La República",
+     "date": null,
+     "description": "Entrevista al gerente de Midea región andina sobre ventas de ventiladores y aires en El Niño",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "seguridad-hornos-de-aire",
+   "title": "Retiro preventivo de hornos de aire Kalorik MAXX",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "experiencia de compra",
+   "description": "Homecenter publicó en Facebook un comunicado sobre el retiro preventivo de hornos de aire Kalorik MAXX. La CPSC de EE. UU. advirtió por separado sobre quemaduras con modelos de puertas francesas; no encontré medida de la SIC.",
+   "why_now": "Comunicado reciente en el canal de Homecenter, en plena temporada de freidoras.",
+   "opportunity": "Seguimiento transparente a clientes afectados y guía de uso seguro de freidoras y hornos de aire; no usar el tema como promoción.",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "Facebook",
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Comunicado sin cifras visibles",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/comunicado-importante-compartimos-informaci%C3%B3n-relevante-para-nuestra-comunidad-r/1637891438379035/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Comunicado de Homecenter sobre el retiro preventivo de hornos de aire Kalorik MAXX",
+     "engagement": "Sin cifras leídas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.cpsc.gov/Warnings/2027/CPSC-Warns-Consumers-to-Stop-Using-Kalorik-MAXX-Air-Fryer-Ovens-with-French-Doors-Due-to-Risk-of-Serious-Burn-Injury-Hazard",
+     "platform": "Prensa",
+     "author": "CPSC (EE. UU.)",
+     "date": null,
+     "description": "Advertencia de la CPSC de EE. UU. para dejar de usar hornos-freidora Kalorik MAXX con puertas francesas por riesgo de quemaduras (no es una medida colombiana)",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "parrilla-asados-fin-de-ano",
+   "title": "Asados y parrilla del 25 y el 1",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "producto",
+   "description": "Homecenter promueve en un reel productos de parrilla para los asados de Navidad y Año Nuevo.",
+   "why_now": "Reuniones de fin de año.",
+   "opportunity": "Combos de parrilla y utensilios para el 31.",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "Facebook"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "21 reacciones",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/reel/2964974310547448",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Reel de Homecenter sobre parrilla para los asados del 25 y el 1",
+     "engagement": "21 reacciones · 4 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "herramientas-comparativos-y-hacks",
+   "title": "Herramientas y hacks del hogar",
+   "subcategory": "herramientas",
+   "conversation_type": "tutorial",
+   "description": "Contenido pequeño de herramientas (comparativo de pulidoras, humor de taller) y hacks de cocina en diciembre; poca tracción visible.",
+   "why_now": "Señal débil; vale la pena vigilar.",
+   "opportunity": "Duelos 'cuál herramienta rinde más' en Reel.",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hashtags": [
+    "#herramientas"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 1019,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "TikTok de 1.019 vistas",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@wrrherramientas/video/7721862793665809672",
+     "platform": "TikTok",
+     "author": "@wrrherramientas",
+     "date": "2026-12-21",
+     "description": "Video de humor sobre herramientas, cuenta pequeña",
+     "engagement": "29 likes · 10 comentarios · 34 compartidos · 115 seguidores",
+     "reach": 1019,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhZBvwYRbIN/",
+     "platform": "Instagram",
+     "author": "@tm.clinicadeherramientas",
+     "date": "2026-12-25",
+     "description": "Comparativo de dos pulidoras con dos discos: ¿cuál corta más rápido el borde?",
+     "engagement": "0 likes",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/DhTJka1JVQd/",
+     "platform": "Instagram",
+     "author": "@samsungcolombia",
+     "date": "2026-12-23",
+     "description": "Hacks para poner la casa en diciembre (humor de 'prestar la refractaria')",
+     "engagement": "81 likes · 1 comentario",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "ventiladores-calor",
+   "name": "Ventiladores",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "Calor de El Niño; comercios de Medellín reportan alzas de hasta 70 % en ventas y el CEO de Kalley habló de +40 % (dato de septiembre).",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Prensa económica reporta alzas de ventas de ventiladores por calor (Telemedellín, El Colombiano); sin señales de Mercado Libre hoy"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Comparativo rápido de ventilador de torre vs pedestal y consumo en kWh.",
+   "platforms": [
+    "Prensa"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas de redes",
+    "source": "Solo búsqueda web"
+   },
+   "examples": [
+    {
+     "url": "https://telemedellin.tv/calor-en-medellin-venta-ventiladores-sube-hasta-70/",
+     "platform": "Prensa",
+     "author": "Telemedellín",
+     "date": null,
+     "description": "Calor en Medellín: comercios reportan alzas de hasta 70 % en venta de ventiladores",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.elcolombiano.com/negocios/ventiladores-ventas-comercio-calor-fenomeno-de-el-nino-BC45212030",
+     "platform": "Prensa",
+     "author": "El Colombiano",
+     "date": null,
+     "description": "Ventas de ventiladores y calor por El Niño",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/empresas/entrevista-con-miguel-londono-ceo-de-kalley-sobre-las-ventas-en-medio-del-fenomeno-de-el-nino-4484720",
+     "platform": "Prensa",
+     "author": "La República",
+     "date": null,
+     "description": "CEO de Kalley sobre ventas de electrodomésticos en medio de El Niño",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "pisos-y-paredes-liquidacion",
+   "name": "Pisos y paredes en liquidación",
+   "subcategory": "remodelación",
+   "signal": "estacional",
+   "why_trending": "Homecenter anuncia opciones desde $23.900 el m² para 'despedir el año renovando'; creadores explican costos por m².",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Precio por m² publicado por Homecenter y contenido de costos por m² en Instagram; sin datos de búsqueda"
+   },
+   "price_range": "Desde $23.900 el m² (publicado por Homecenter)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Antes y después de una sala con piso en liquidación, con costo por m².",
+   "platforms": [
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "75 likes en Homecenter; 136 en @lauraconstruye",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/p/DhdJXo-ESfR/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-27",
+     "description": "Homecenter anuncia pisos y paredes en liquidación desde $23.900 el m²",
+     "engagement": "75 likes · 3 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/DhWbR8zhJ6o/",
+     "platform": "Instagram",
+     "author": "@lauraconstruye",
+     "date": "2026-12-24",
+     "description": "Cuenta real por m² de cuánto cuesta pañetar un apartamento de 43 m²",
+     "engagement": "136 likes · 5 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "inflables-y-luces-navidenas",
+   "name": "Inflables y luces navideñas",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Una creadora de 506 mil seguidores celebra su inflable navideño; casas con luces atraen visitas.",
+   "strength": 2,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "baja",
+    "evidence": "Solo interés aspiracional; temporada termina"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Rebajas de fin de temporada y 'guarda tu decoración'.",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 2,
+    "potential_reach": 2204,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Casas con 300 mil vistas; inflable en video de 2.204 vistas",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@dime_karen_/video/7722184841122368788",
+     "platform": "TikTok",
+     "author": "@dime_karen_",
+     "date": "2026-12-22",
+     "description": "Primera Navidad en casa nueva con inflable navideño comprado",
+     "engagement": "144 likes · 1 comentario",
+     "reach": 2204,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@mirandayepes22/video/7722678150647401736",
+     "platform": "TikTok",
+     "author": "@mirandayepes22",
+     "date": "2026-12-24",
+     "description": "Casa decorada por Navidad en Cali",
+     "engagement": "16.800 likes · 154 comentarios · 259 compartidos · 295.500 seguidores",
+     "reach": 300400,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhQ0QjIz0c7/",
+     "platform": "Instagram",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Casa con luces y atracciones tipo 'villa encantada' en Niquía",
+     "engagement": "2.121 likes · 98 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "asadores-y-parrillas",
+   "name": "Parrillas y utensilios para asado",
+   "subcategory": "mejoramiento del hogar",
+   "signal": "estacional",
+   "why_trending": "Homecenter promueve parrilla para los asados del 25 y el 1.",
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "baja",
+    "evidence": "Solo una publicación de marca; sin búsquedas vistas"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Kit para el asado del 31.",
+   "platforms": [
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "21 reacciones",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/reel/2964974310547448",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Reel de Homecenter sobre parrilla para los asados del 25 y el 1",
+     "engagement": "21 reacciones · 4 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "pulidoras-herramientas",
+   "name": "Pulidoras y discos",
+   "subcategory": "herramientas",
+   "signal": "en crecimiento",
+   "why_trending": "Comparativo de pulidoras en Instagram; señal muy débil.",
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "baja",
+    "evidence": "Una publicación sin interacciones"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Duelo de discos en Reel.",
+   "platforms": [
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "0 likes",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/p/DhZBvwYRbIN/",
+     "platform": "Instagram",
+     "author": "@tm.clinicadeherramientas",
+     "date": "2026-12-25",
+     "description": "Comparativo de dos pulidoras con dos discos: ¿cuál corta más rápido el borde?",
+     "engagement": "0 likes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "freidoras-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Varias tiendas las usan como gancho de precio (desde $99.900 como regalo con compra; 10 L a $185.900) y a la vez hay un retiro preventivo de hornos de aire Kalorik MAXX.",
+   "drivers": [
+    "Precio como gancho en promociones de tiendas",
+    "Preocupación de seguridad por el retiro de hornos de aire",
+    "Cocina de fin de año"
+   ],
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Precios publicados por Alkosto Nariño ($99.900) y Pide Hoy ($185.900); sin datos de Mercado Libre hoy"
+   },
+   "price_range": "$99.900 a $185.900 COP (publicados por tiendas)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Guía de uso seguro y qué cocinar el 31 con freidora de aire.",
+   "platforms": [
+    "Facebook",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Publicaciones de tiendas sin cifras de interacción",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/AlkostoNarino/posts/cocina-rico-y-saludable-en-familia-por-la-compra-de-cualquier-olla-arrocera-o-li/1661257346043317/",
+     "platform": "Facebook",
+     "author": "Alkosto Nariño",
+     "date": null,
+     "description": "Promo: por la compra de olla arrocera o licuadora Kalley, freidora de aire Kalley de 6 L por $99.900",
+     "engagement": "Sin cifras leídas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/DhbFeMmjngT/",
+     "platform": "Instagram",
+     "author": "@pidehoycolombia",
+     "date": "2026-12-26",
+     "description": "Freidora de aire digital de 10 litros a $185.900 COP",
+     "engagement": "0 likes",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/comunicado-importante-compartimos-informaci%C3%B3n-relevante-para-nuestra-comunidad-r/1637891438379035/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Comunicado de Homecenter sobre el retiro preventivo de hornos de aire Kalorik MAXX",
+     "engagement": "Sin cifras leídas",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "aire-acondicionado-y-ventilacion",
+   "name": "Aires acondicionados",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "El Niño y calor récord impulsan la demanda; Midea proyectó crecer más de 25 % en aires este año según La República.",
+   "drivers": [
+    "Calor récord de diciembre",
+    "Recibo de luz",
+    "Mudanza a apartamentos pequeños"
+   ],
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Prensa económica sobre alza de ventas; no vi búsquedas ni precios"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Guía 'BTU según tu cuarto' y consejo de consumo.",
+   "platforms": [
+    "Prensa"
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin métricas de redes",
+    "source": "Solo búsqueda web"
+   },
+   "examples": [
+    {
+     "url": "https://www.larepublica.co/empresas/entrevista-con-juan-pablo-barrios-gerente-general-de-midea-region-andina-sobre-la-venta-de-ventiladores-en-el-nino-4400339",
+     "platform": "Prensa",
+     "author": "La República",
+     "date": null,
+     "description": "Entrevista al gerente de Midea región andina sobre ventas de ventiladores y aires en El Niño",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://telemedellin.tv/calor-en-medellin-venta-ventiladores-sube-hasta-70/",
+     "platform": "Prensa",
+     "author": "Telemedellín",
+     "date": null,
+     "description": "Calor en Medellín: comercios reportan alzas de hasta 70 % en venta de ventiladores",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.portafolio.co/tendencias/el-fenomeno-de-el-nino-aumentara-su-recibo-de-la-luz-asi-puede-controlar-el-consumo-desde-su-hogar-499052",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "El fenómeno de El Niño aumentará su recibo de la luz: cómo controlar el consumo en el hogar",
+     "engagement": "Sin métricas",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "neveras",
+   "name": "Neveras",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Ofertas con crédito y ahorro de $1.000.000 (AGAVAL) y neveras industriales para negocios; interés bajo en redes.",
+   "drivers": [
+    "Crédito sin cuota inicial",
+    "Neveras para negocio en fin de año"
+   ],
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Ofertas de venta con crédito publicadas; sin datos de búsqueda"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Cómo elegir nevera: litros según personas y consumo de energía.",
+   "platforms": [
+    "Facebook",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin interacciones visibles",
+    "source": "Publicaciones de la recolección en Chrome del 28/12 (muestra, no el universo de la conversación)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/agavaltienda/posts/ahorra-1000000-y-lleva-m%C3%A1s-frescura-a-casa-estrena-esta-nevera-con-cr%C3%A9dito-agava/1522620919968541/",
+     "platform": "Facebook",
+     "author": "AGAVAL",
+     "date": null,
+     "description": "Nevera con crédito sin cuota inicial y ahorro de $1.000.000",
+     "engagement": "Sin cifras leídas",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/DhRmbrZTwZP/",
+     "platform": "Instagram",
+     "author": "@coldtecni",
+     "date": "2026-12-22",
+     "description": "Nevera industrial de 4 puertas para negocios",
+     "engagement": "0 likes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Reel: ¿Cuánto cuesta realmente comprar afuera con IVA?",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Antes de pagar IVA en Amazon, mira lo que ya tienes aquí",
+   "description": "Comparativo simple de 3 productos del hogar con precio nacional y entrega, sin entrar en política; atribuir cifras de IVA a la prensa.",
+   "products_to_feature": [
+    "Freidora de aire",
+    "Ventilador"
+   ],
+   "timing": "Hoy y mañana, antes del 1 de enero",
+   "why": "El IVA a compras internacionales es la conversación de consumo del momento.",
+   "trend_ids": [
+    "iva-compras-internacionales"
+   ],
+   "product_ids": [
+    "freidoras-de-aire",
+    "ventiladores-calor"
+   ]
+  },
+  {
+   "title": "Decoración de Año Nuevo en 30 segundos",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok",
+    "Facebook"
+   ],
+   "hook": "Tu casa ya brilló en Navidad: ahora, Año Nuevo",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Transición sorpresa del árbol a la mesa de Año Nuevo",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Transformar la decoración navideña en mesa y sala de Año Nuevo con luces y dorados.",
+   "products_to_feature": [
+    "Luces",
+    "Decoración"
+   ],
+   "timing": "Hoy o mañana",
+   "why": "Casas decoradas tuvieron 300 mil vistas y la temporada pasa a Año Nuevo.",
+   "trend_ids": [
+    "casas-decoradas-navidad",
+    "decoracion-navidena-2026"
+   ],
+   "product_ids": [
+    "inflables-y-luces-navidenas"
+   ]
+  },
+  {
+   "title": "Guía de calor sin recibo disparado",
+   "priority": "media",
+   "format": "blog/SEO",
+   "channels": [
+    "Web",
+    "Instagram"
+   ],
+   "hook": "Ventilador o aire: ¿cuál gasta menos?",
+   "description": "Carrusel y nota con consumo en kWh y tamaño según espacio.",
+   "products_to_feature": [
+    "Ventiladores",
+    "Aires acondicionados"
+   ],
+   "timing": "Esta semana",
+   "why": "El Niño y alzas de venta reportadas por prensa.",
+   "trend_ids": [
+    "el-nino-calor-diciembre",
+    "eficiencia-energetica-hogar"
+   ],
+   "product_ids": [
+    "ventiladores-calor",
+    "aire-acondicionado-y-ventilacion"
+   ]
+  },
+  {
+   "title": "Cuánto cuesta remodelar tu apartamento por m²",
+   "priority": "media",
+   "format": "carrusel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "43 m² y esta es la cuenta real",
+   "description": "Presupuesto por m² con pisos y paredes en liquidación (desde $23.900 el m²).",
+   "products_to_feature": [
+    "Pisos",
+    "Paredes"
+   ],
+   "timing": "Antes del 31 de diciembre",
+   "why": "Liquidación activa y contenido de costos por m².",
+   "trend_ids": [
+    "remodelacion-apartamento-bajo-presupuesto"
+   ],
+   "product_ids": [
+    "pisos-y-paredes-liquidacion"
+   ]
+  },
+  {
+   "title": "Freidora de aire: uso seguro y recetas del 31",
+   "priority": "media",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "Facebook"
+   ],
+   "hook": "Antes de cocinar, revisa esto en tu horno de aire",
+   "description": "Checklist de seguridad y 3 recetas rápidas; enlazar el comunicado de Homecenter.",
+   "products_to_feature": [
+    "Freidora de aire"
+   ],
+   "timing": "Esta semana",
+   "why": "Retiro preventivo de hornos de aire Kalorik MAXX en el canal de Homecenter.",
+   "trend_ids": [
+    "seguridad-hornos-de-aire"
+   ],
+   "product_ids": [
+    "freidoras-de-aire"
+   ]
+  }
+ ],
+ "tracked_accounts": [
+  {
+   "id": "instagram-elmandelosdescuentos",
+   "name": "El man de los descuentos",
+   "platform": "Instagram",
+   "relevance": "alta",
+   "trend": "Reel sobre IVA de Amazon con 13.000 likes y 968 comentarios; reels de ofertas con 1.082 y 2.579 likes. Cuenta de 709 mil seguidores.",
+   "why_relevant": "Muestra el interés por precio y por el IVA a compras internacionales en Colombia.",
+   "homecenter_idea": "Colaborar o replicar el formato de 'busco descuentos' con ofertas de Homecenter.",
+   "trend_ids": [
+    "iva-compras-internacionales",
+    "regalos-y-ofertas-ultimo-minuto"
+   ],
+   "examples": [
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhTw2tJg73P/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-23",
+     "description": "Reel: Amazon ya cobra IVA en compras enviadas a Colombia",
+     "engagement": "13.000 likes · 968 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/p/DhQlLijoz_3/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-22",
+     "description": "Ofertas de última hora de regalos en Mercado Libre que llegan entre hoy y mañana",
+     "engagement": "1.082 likes · 61 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-sodimacperu",
+   "name": "Sodimac Perú",
+   "platform": "Instagram",
+   "relevance": "media",
+   "trend": "Campaña #Sodimatch (118 likes) y reel de cocina 'mejores ideas, no más metros' (35 likes). 285 mil seguidores.",
+   "why_relevant": "Referente regional (Perú), sirve para formatos, no prueba de tendencia en Colombia.",
+   "homecenter_idea": "Formato 'hiciste match' para emparejar producto y estilo.",
+   "trend_ids": [],
+   "examples": [
+    {
+     "url": "https://www.instagram.com/sodimacperu/reel/Dhd1ne9R4lM/",
+     "platform": "Instagram",
+     "author": "@sodimacperu",
+     "date": "2026-12-27",
+     "description": "Reel: ideas para aprovechar cada rincón de la cocina",
+     "engagement": "35 likes · 2 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/sodimacperu/reel/Dhahdw5xntK/",
+     "platform": "Instagram",
+     "author": "@sodimacperu",
+     "date": "2026-12-26",
+     "description": "Campaña #Sodimatch: 'lo viste, te gustó, hiciste match'",
+     "engagement": "118 likes · 4 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-mercadolibre-co",
+   "name": "Mercado Libre Colombia",
+   "platform": "Instagram",
+   "relevance": "media",
+   "trend": "Colaboración de @neidergarcia_ con 7.118 likes y cupón REGALOSTOP con hasta 55 % off. 636 mil seguidores.",
+   "why_relevant": "Benchmark de competidor en compras de fin de año; dos de tres publicaciones son de creadores.",
+   "homecenter_idea": "Alianza con creadores para entrega rápida y sin filas.",
+   "trend_ids": [
+    "regalos-y-ofertas-ultimo-minuto"
+   ],
+   "examples": [
+    {
+     "url": "https://www.instagram.com/neidergarcia_/reel/DhTItP_Bmon/",
+     "platform": "Instagram",
+     "author": "@neidergarcia_",
+     "date": "2026-12-23",
+     "description": "Colaboración con Mercado Libre: sin filas ni pedidos demorados",
+     "engagement": "7.118 likes · 44 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/mercadolibre.co/reel/Dg73TylRDLf/",
+     "platform": "Instagram",
+     "author": "@mercadolibre.co",
+     "date": "2026-12-14",
+     "description": "Regalos de Navidad con hasta 55 % off y cupón REGALOSTOP",
+     "engagement": "363 likes · 40 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "methodology": "Fuentes: chrome.json (8 búsquedas fijas, 19 publicaciones de TikTok, Instagram y Facebook) y accounts.json del 28/12, más WebSearch (IVA a compras internacionales, El Niño, Kalorik, ofertas de Homecenter). No existió signals.json: no hay Google Trends, X, YouTube ni Mercado Libre, por lo que no hay volúmenes de búsqueda y la intención de compra se basa en precios publicados y prensa. Instagram y Facebook muestran pocas vistas; las métricas son una muestra, no el universo. Solo 4 tendencias nacionales por falta de señales verificables. La advertencia de la CPSC es de EE. UU. y no prueba una medida en Colombia; los datos de IVA son de prensa y la medida estaba pendiente de sanción."
+}
