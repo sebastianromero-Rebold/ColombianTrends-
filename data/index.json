@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-28",
+   "headline": "IVA a compras internacionales y calor por El Niño dominan; Homecenter puede pivotar de Navidad a Año Nuevo con liquidación de pisos",
+   "counts": {
+    "national_trends": 4,
+    "homecenter_trends": 6,
+    "products": 5,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-27",
    "headline": "Radar parcial: sin señales de redes hoy; la oportunidad para Homecenter es la cena de Año Nuevo (decoración y menaje) y la freidora de aire como regalo recién estrenado.",
    "counts": {
