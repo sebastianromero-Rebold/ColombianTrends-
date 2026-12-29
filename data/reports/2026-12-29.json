@@ -1,0 +1,1064 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T10:10:00-05:00",
+ "headline": "IVA a compras internacionales y El Niño marcan el cierre de año; Homecenter puede conectar liquidación de pisos con ahorro en casa",
+ "summary": [
+  "El Congreso aprobó cambios de IVA a envíos internacionales desde el 1-ene-2027 y Amazon ya muestra cobros",
+  "El Niño histórico mantiene el pedido de ahorro hasta mayo de 2027",
+  "Casas decoradas de Navidad son lo más visto de la muestra",
+  "Hay comunicado de Homecenter por retiro de hornos de aire Kalorik"
+ ],
+ "national_trends": [
+  {
+   "id": "iva-compras-internacionales",
+   "title": "IVA a compras internacionales (Amazon, Temu, Shein)",
+   "topic": "economía",
+   "description": "El Congreso aprobó el 21-dic la ley de rescate económico que, según la prensa, quita la exclusión de IVA a envíos internacionales de bajo monto desde el 1-ene-2027. Usuarios reportan que Amazon ya cobra cargos de importación en pedidos a Colombia. Las fuentes no coinciden en el umbral vigente (US$50 o US$200).",
+   "why_now": "Faltan días para el 1 de enero y la gente corre a comprar; importa cuándo llega y se nacionaliza el paquete, no cuándo se pide.",
+   "brand_angle": "Argumento para comprar local: precio final claro, garantía y entrega sin sorpresas de impuestos. Evitar prometer cifras de IVA y atribuirlas a la fuente.",
+   "homecenter_fit": "medio",
+   "brand_safety": "precaución",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "Instagram",
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de @elmandelosdescuentos con 13.000 likes y 995 comentarios; reach de vistas no visible",
+    "source": "Chrome/accounts del 29-dic (muestra) y prensa (Infobae, El País Cali, El Heraldo del 22 al 25-dic)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhTw2tJg73P/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-23",
+     "description": "Advierte que Amazon ya cobra IVA en compras enviadas a Colombia",
+     "engagement": "13.000 likes · 995 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://infobae.com/colombia/2026/12/25/usuarios-denuncian-cargos-por-iva-en-amazon-antes-de-que-empiece-a-regir-la-ley-de-rescate-economico",
+     "platform": "Prensa",
+     "author": "Infobae",
+     "date": "2026-12-25",
+     "description": "Usuarios denuncian cargos por IVA en Amazon antes de que rija la ley",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "el-nino-calor-diciembre",
+   "title": "El Niño histórico: ahorro de energía y agua",
+   "topic": "clima",
+   "description": "Minenergía reporta un ONI de +2,7 °C (sep–nov 2026), el más alto desde 1950, y pide mantener el ahorro de agua, energía y gas al menos hasta mayo de 2027. El Ideam señala diciembre y enero como los meses más críticos. El sector aplica un 'modo ahorro' desde el 3-dic.",
+   "why_now": "Diciembre-enero son los meses críticos; Minenergía pide reducir consumo entre 6 y 9 p. m. y se discute un esquema de descuentos de hasta 40 % para quienes ahorren (El Espectador).",
+   "brand_angle": "Soluciones de ahorro de agua y energía y confort térmico; Homecenter ya comunicó que suspendió el lavado de fachadas en sus 42 tiendas.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "Facebook",
+    "Prensa"
+   ],
+   "hashtags": [
+    "#ElNiño"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Publicación de Homecenter con 15 reacciones; el tema domina la prensa",
+    "source": "Chrome del 29-dic (muestra) y Minenergía, La República, Portafolio"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/hoy-el-agua-es-prioridad-en-homecenter-durante-el-fen%C3%B3meno-de-el-ni%C3%B1o-suspendimo/1637971241704388/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Suspende el lavado de fachadas en sus 42 tiendas por El Niño",
+     "engagement": "15 reacciones · 3 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.portafolio.co/energia/colombia-debera-mantener-ahorro-de-agua-energia-y-gas-hasta-mayo-de-2027-ante-la-intensidad-historica-de-el-nino-508071",
+     "platform": "Prensa",
+     "author": "Portafolio",
+     "date": null,
+     "description": "Colombia deberá mantener el ahorro de agua, energía y gas hasta mayo de 2027",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "casas-decoradas-navidad",
+   "title": "Casas decoradas por Navidad que se vuelven virales",
+   "topic": "cultura",
+   "description": "Cuentas locales recorren casas decoradas en barrios de Cali y otras ciudades; la gente las comparte y las visita. Es la conversación de Navidad más visible de la muestra.",
+   "why_now": "Última semana de diciembre: se mantienen las luces hasta Año Nuevo y Reyes.",
+   "brand_angle": "UGC de 'la casa más bonita del barrio' y guiños a luces, inflables y decoración.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "pico",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "hashtags": [
+    "#Navidad",
+    "#DecoracionNavidad"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 3,
+    "potential_reach": 43164,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos de @bellorecomienda con 22,5 mil y 18,4 mil vistas; Facebook de RED+ con 1,9 mil reacciones",
+    "source": "Publicaciones encontradas el 29-dic (suma de vistas visibles de TikTok; Instagram y Facebook sin vistas)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@bellorecomienda/video/7722174409473248532",
+     "platform": "TikTok",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Casa decorada de Navidad en el barrio Playa Rica",
+     "engagement": "801 likes · 206 compartidos",
+     "reach": 22500,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@bellorecomienda/video/7722332659174657301",
+     "platform": "TikTok",
+     "author": "@bellorecomienda",
+     "date": "2026-12-23",
+     "description": "Casa decorada de Navidad de Jorge Valderrama",
+     "engagement": "654 likes · 158 compartidos",
+     "reach": 18400,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhRn0nxhpU-/",
+     "platform": "Instagram",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Reel de la casa decorada de Jorge Valderrama",
+     "engagement": "3.341 likes · 174 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/RedMasNoticias/videos/4419492268194570/",
+     "platform": "Facebook",
+     "author": "RED+ Noticias",
+     "date": null,
+     "description": "Español se sorprende con casa decorada en Floralia, Cali",
+     "engagement": "1,9 mil reacciones · 124 compartidos",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.tiktok.com/@dime_karen_/video/7722184841122368788",
+     "platform": "TikTok",
+     "author": "@dime_karen_",
+     "date": "2026-12-22",
+     "description": "Primera Navidad en casa nueva con inflable",
+     "engagement": "146 likes",
+     "reach": 2264,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "regalos-y-ofertas-ultimo-minuto",
+   "title": "Ofertas y descuentos de fin de año",
+   "topic": "comercio",
+   "description": "Creadores de descuentos empujan ofertas de Mercado Libre con entrega rápida y alertas por el IVA de compras internacionales. Homecenter y retailers lanzan liquidaciones de fin de año.",
+   "why_now": "Cierre de año y cambio tributario del 1-ene.",
+   "brand_angle": "Liquidación de pisos y paredes y mensajes de 'compra hoy, entrega segura'.",
+   "homecenter_fit": "medio",
+   "brand_safety": "segura",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Mercado Libre colaboración con 7.494 likes; liquidación de Homecenter con 85 likes",
+    "source": "Publicaciones encontradas el 29-dic (muestra; sin vistas visibles)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/p/DhQlLijoz_3/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-22",
+     "description": "Ofertas de Mercado Libre que llegan antes de Navidad",
+     "engagement": "1.094 likes · 61 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/neidergarcia_/reel/DhTItP_Bmon/",
+     "platform": "Instagram",
+     "author": "@neidergarcia_",
+     "date": "2026-12-23",
+     "description": "Colaboración con Mercado Libre: sin filas ni demoras",
+     "engagement": "7.494 likes · 44 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhdJXo-ESfR/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-27",
+     "description": "Liquidación de pisos y paredes desde $23.900 el m²",
+     "engagement": "85 likes · 10 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "ikea-filtracion-datos",
+   "title": "IKEA confirma filtración de datos por ciberataque a un proveedor",
+   "topic": "tecnología",
+   "description": "Un medio digital difundió que IKEA confirmó filtración de datos tras un ciberataque a un proveedor tecnológico. Con una sola publicación de la muestra y sin más verificación hoy, se vigila.",
+   "why_now": "Publicado el 25-dic; podría escalar.",
+   "brand_angle": "No aprovechar; solo seguimiento por tratarse de un competidor.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "338 likes · 2 comentarios",
+    "source": "Una publicación del 29-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/p/DhYxjHEFhA2/",
+     "platform": "Instagram",
+     "author": "@cronicadigital.oficial",
+     "date": "2026-12-25",
+     "description": "Noticia: IKEA confirma filtración de datos por ciberataque a proveedor",
+     "engagement": "338 likes · 2 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-navidena-2026",
+   "title": "Decoración navideña y casas iluminadas",
+   "subcategory": "decoración",
+   "conversation_type": "idea",
+   "description": "Videos de casas decoradas y un inflable comprado para la primera Navidad en casa propia.",
+   "why_now": "Última semana de la temporada.",
+   "opportunity": "Contenido de 'qué usar para tu casa' con luces, inflables y guardado para el próximo año.",
+   "strength": 3,
+   "momentum": "pico",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "hashtags": [
+    "#DecoracionNavidad"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 3,
+    "potential_reach": 43164,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "22,5 mil vistas el video más fuerte",
+    "source": "Publicaciones encontradas el 29-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@bellorecomienda/video/7722174409473248532",
+     "platform": "TikTok",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Casa decorada de Navidad en el barrio Playa Rica",
+     "engagement": "801 likes · 206 compartidos",
+     "reach": 22500,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@bellorecomienda/video/7722332659174657301",
+     "platform": "TikTok",
+     "author": "@bellorecomienda",
+     "date": "2026-12-23",
+     "description": "Casa decorada de Navidad de Jorge Valderrama",
+     "engagement": "654 likes · 158 compartidos",
+     "reach": 18400,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhRn0nxhpU-/",
+     "platform": "Instagram",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Reel de la casa decorada de Jorge Valderrama",
+     "engagement": "3.341 likes · 174 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/RedMasNoticias/videos/4419492268194570/",
+     "platform": "Facebook",
+     "author": "RED+ Noticias",
+     "date": null,
+     "description": "Español se sorprende con casa decorada en Floralia, Cali",
+     "engagement": "1,9 mil reacciones · 124 compartidos",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.tiktok.com/@dime_karen_/video/7722184841122368788",
+     "platform": "TikTok",
+     "author": "@dime_karen_",
+     "date": "2026-12-22",
+     "description": "Primera Navidad en casa nueva con inflable",
+     "engagement": "146 likes",
+     "reach": 2264,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "remodelacion-apartamento-bajo-presupuesto",
+   "title": "Remodelación de apartamento y obra gris",
+   "subcategory": "remodelación",
+   "conversation_type": "proyecto",
+   "description": "Creadores muestran presupuestos y avances de remodelación de apartamentos en Colombia.",
+   "why_now": "Quienes tienen vacaciones aprovechan para empezar obras y Homecenter liquida pisos y paredes.",
+   "opportunity": "Serie 'presupuesto real' con materiales de Homecenter.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hashtags": [
+    "#remodelación",
+    "#DIY"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 8951,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "8.951 vistas en TikTok; los demás sin vistas",
+    "source": "Publicaciones encontradas el 29-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@pedroconstruye/video/7722187862212463880",
+     "platform": "TikTok",
+     "author": "@pedroconstruye",
+     "date": "2026-12-22",
+     "description": "Presupuesto para terminar apartamento en obra negra",
+     "engagement": "185 likes · 12 comentarios",
+     "reach": 8951,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/Dhc9Ftsq3rE/",
+     "platform": "Instagram",
+     "author": "@cookey1999",
+     "date": "2026-12-27",
+     "description": "Día 3 remodelando su apartamento en Bogotá",
+     "engagement": "83 likes · 2 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DheRbgEhLCC/",
+     "platform": "Instagram",
+     "author": "@masdisremodelaciones",
+     "date": "2026-12-21",
+     "description": "Tour de apartamento obra gris a acabados modernos",
+     "engagement": "8 likes",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhdJXo-ESfR/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-27",
+     "description": "Liquidación de pisos y paredes desde $23.900 el m²",
+     "engagement": "85 likes · 10 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "eficiencia-energetica-hogar",
+   "title": "Eficiencia de energía y agua en el hogar por El Niño",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "recomendación",
+   "description": "El ahorro obligado por El Niño abre conversación sobre consumo en el hogar.",
+   "why_now": "Ahorro pedido hasta mayo de 2027.",
+   "opportunity": "Guía de ahorro con productos eficientes.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Facebook",
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Publicación de Homecenter con 15 reacciones",
+    "source": "Chrome del 29-dic y prensa"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/hoy-el-agua-es-prioridad-en-homecenter-durante-el-fen%C3%B3meno-de-el-ni%C3%B1o-suspendimo/1637971241704388/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Suspende el lavado de fachadas en sus 42 tiendas por El Niño",
+     "engagement": "15 reacciones · 3 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/economia/el-nino-se-extenderia-hasta-2027-y-pone-en-alerta-las-reservas-de-agua-y-energia-4544170",
+     "platform": "Prensa",
+     "author": "La República",
+     "date": null,
+     "description": "El Niño se extendería hasta 2027",
+     "engagement": "—",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "seguridad-hornos-de-aire",
+   "title": "Retiro preventivo de hornos de aire Kalorik",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "experiencia de compra",
+   "description": "Homecenter publicó un comunicado sobre el retiro preventivo de hornos de aire Kalorik MAXX 10 en 1.",
+   "why_now": "Publicado el 23-dic.",
+   "opportunity": "Comunicación de servicio y seguridad; no promocionar el producto.",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "Facebook"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin cifras visibles",
+    "source": "Una publicación de Homecenter (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/comunicado-importante-compartimos-informaci%C3%B3n-relevante-para-nuestra-comunidad-r/1637891438379035/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": "2026-12-23",
+     "description": "Comunicado de retiro preventivo de hornos de aire Kalorik MAXX 10 en 1",
+     "engagement": "Sin cifras visibles en la publicación",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "herramientas-comparativos-y-hacks",
+   "title": "Herramientas y hacks del hogar",
+   "subcategory": "herramientas",
+   "conversation_type": "tutorial",
+   "description": "Videos de herramientas para demolición y hacks para la casa en diciembre.",
+   "why_now": "Obras de fin de año.",
+   "opportunity": "Demostraciones cortas de herramientas.",
+   "strength": 1,
+   "momentum": "estable",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 6635,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "6.635 vistas",
+    "source": "Publicaciones encontradas el 29-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@tecnoherramientasbga/video/7724467097081810183",
+     "platform": "TikTok",
+     "author": "@tecnoherramientasbga",
+     "date": "2026-12-28",
+     "description": "Herramienta para demolición ofrecida a un cliente",
+     "engagement": "129 likes · 4 comentarios",
+     "reach": 6635,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhTJka1JVQd/",
+     "platform": "Instagram",
+     "author": "@samsungcolombia",
+     "date": "2026-12-23",
+     "description": "Hacks para armar la casa en diciembre (humor de la refractaria prestada)",
+     "engagement": "81 likes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "pisos-y-paredes-liquidacion",
+   "name": "Pisos y paredes en liquidación",
+   "subcategory": "construcción",
+   "signal": "estacional",
+   "why_trending": "Homecenter anuncia pisos y paredes desde $23.900 el m² y un creador analizó su campaña de fin de año.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Oferta con precio publicado; sin datos de búsqueda hoy"
+   },
+   "price_range": "Desde $23.900 el m² (publicado por Homecenter)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Antes y después de un piso con costo por m².",
+   "platforms": [
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "85 y 302 likes",
+    "source": "Publicaciones del 29-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhdJXo-ESfR/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-27",
+     "description": "Liquidación de pisos y paredes desde $23.900 el m²",
+     "engagement": "85 likes · 10 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhgseFJyf_p/",
+     "platform": "Instagram",
+     "author": "@yuyo.says",
+     "date": "2026-12-28",
+     "description": "Análisis de la campaña de fin de año de Homecenter",
+     "engagement": "302 likes · 11 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "inflables-y-luces-navidenas",
+   "name": "Inflables y luces navideñas",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Una creadora compró un inflable para su primera Navidad en casa propia y las casas con luces son virales.",
+   "strength": 2,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "baja",
+    "evidence": "Fin de temporada; sin datos de búsqueda hoy"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Cómo guardar la decoración y qué comprar con descuento.",
+   "platforms": [
+    "TikTok"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 24764,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "22,5 mil vistas en la mejor publicación",
+    "source": "Publicaciones del 29-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@bellorecomienda/video/7722174409473248532",
+     "platform": "TikTok",
+     "author": "@bellorecomienda",
+     "date": "2026-12-22",
+     "description": "Casa decorada de Navidad en el barrio Playa Rica",
+     "engagement": "801 likes · 206 compartidos",
+     "reach": 22500,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@dime_karen_/video/7722184841122368788",
+     "platform": "TikTok",
+     "author": "@dime_karen_",
+     "date": "2026-12-22",
+     "description": "Primera Navidad en casa nueva con inflable",
+     "engagement": "146 likes",
+     "reach": 2264,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "herramientas-demolicion",
+   "name": "Herramientas para demolición",
+   "subcategory": "herramientas",
+   "signal": "recomendado",
+   "why_trending": "Un comercio de herramientas muestra qué lleva un cliente para demolición.",
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "baja",
+    "evidence": "Una sola publicación"
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Rotomartillo vs. demoledor.",
+   "platforms": [
+    "TikTok"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 6635,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "6.635 vistas",
+    "source": "Una publicación (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@tecnoherramientasbga/video/7724467097081810183",
+     "platform": "TikTok",
+     "author": "@tecnoherramientasbga",
+     "date": "2026-12-28",
+     "description": "Herramienta para demolición ofrecida a un cliente",
+     "engagement": "129 likes · 4 comentarios",
+     "reach": 6635,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "freidoras-de-aire",
+   "name": "Freidoras de aire y retiro de hornos de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Alkosto regala una freidora de 6 L por $99.900 con compras seleccionadas y Homecenter informa retiro preventivo de hornos de aire Kalorik.",
+   "drivers": [
+    "Promociones de fin de año",
+    "Seguridad de producto"
+   ],
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Promoción con precio visible en Alkosto Nariño"
+   },
+   "price_range": "$99.900 (promoción de Alkosto Nariño)",
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Guía de seguridad y cuidado de freidoras.",
+   "platforms": [
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "19 likes y comunicado sin cifras",
+    "source": "Publicaciones del 29-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/AlkostoNarino/posts/cocina-rico-y-saludable-en-familia-por-la-compra-de-cualquier-olla-arrocera-o-li/1661257346043317/",
+     "platform": "Facebook",
+     "author": "Alkosto Nariño",
+     "date": "2026-12-22",
+     "description": "Freidora de aire Kalley de 6 L por $99.900 con la compra de olla arrocera o licuadora",
+     "engagement": "19 likes · 1 comentario",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/comunicado-importante-compartimos-informaci%C3%B3n-relevante-para-nuestra-comunidad-r/1637891438379035/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": "2026-12-23",
+     "description": "Comunicado de retiro preventivo de hornos de aire Kalorik MAXX 10 en 1",
+     "engagement": "Sin cifras visibles en la publicación",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "neveras",
+   "name": "Neveras de 448 a 621 litros",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Homecenter promueve neveras Haceb de 448 a 621 L.",
+   "drivers": [
+    "Calor de El Niño",
+    "Compras de fin de año"
+   ],
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Contenido comercial de Homecenter; sin datos de búsqueda"
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Tamaño por familia y ahorro de energía.",
+   "platforms": [
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "61 likes",
+    "source": "Una publicación (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhTG3mCEcat/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-23",
+     "description": "Neveras Haceb de 448 a 621 litros",
+     "engagement": "61 likes · 6 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "lavadoras",
+   "name": "Lavadoras de 7 a 19 kg",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Jumbo ofrece Haceb 19 kg a $1.439.668 con tarjeta Cencosud y Induham promueve 7 kg.",
+   "drivers": [
+    "Precios con tarjeta",
+    "Tamaño del hogar"
+   ],
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Precio publicado por Jumbo"
+   },
+   "price_range": "$1.439.668 a $1.639.900 (Jumbo, 19 kg)",
+   "homecenter_availability": "alternativa similar",
+   "content_idea": "Comparativo de capacidades.",
+   "platforms": [
+    "Facebook",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "21 likes y 0 likes",
+    "source": "Publicaciones del 29-dic (muestra)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/JumboColombia/posts/lavadora-haceb-19-kg-a-1439668-tarjeta-cencosud-o-1639900-otros-medios/1265103436200975/",
+     "platform": "Facebook",
+     "author": "Tiendas Jumbo Colombia",
+     "date": "2026-12-23",
+     "description": "Lavadora Haceb 19 kg a $1.439.668 con tarjeta Cencosud o $1.639.900 otros medios",
+     "engagement": "21 likes",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DherFleun8_/",
+     "platform": "Instagram",
+     "author": "@induham",
+     "date": "2026-12-27",
+     "description": "Lavadora Induham de 7 kg",
+     "engagement": "0 likes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Ahorra con El Niño en casa",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "¿Tu casa gasta de más con este calor?",
+   "description": "Consejos de ahorro de agua y energía con productos de la tienda.",
+   "products_to_feature": [
+    "Electrodomésticos eficientes"
+   ],
+   "timing": "Esta semana",
+   "why": "El ahorro se pide hasta mayo de 2027",
+   "trend_ids": [
+    "el-nino-calor-diciembre",
+    "eficiencia-energetica-hogar"
+   ],
+   "product_ids": [
+    "neveras"
+   ]
+  },
+  {
+   "title": "Presupuesto real: tu piso por m²",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Remodela tu piso desde $23.900 el m²",
+   "description": "Cálculo por m² y antes/después con pisos en liquidación.",
+   "products_to_feature": [
+    "Pisos y paredes"
+   ],
+   "timing": "Antes de que termine la liquidación",
+   "why": "Los videos de presupuesto de remodelación están activos y Homecenter tiene precio publicado",
+   "trend_ids": [
+    "remodelacion-apartamento-bajo-presupuesto"
+   ],
+   "product_ids": [
+    "pisos-y-paredes-liquidacion"
+   ],
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Transición de piso viejo a piso nuevo",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   }
+  },
+  {
+   "title": "La casa más iluminada del barrio",
+   "priority": "media",
+   "format": "UGC con creador",
+   "channels": [
+    "Facebook",
+    "TikTok"
+   ],
+   "hook": "¿Quién tiene la casa más bonita de tu cuadra?",
+   "description": "Invitar a clientes a mostrar su decoración y guardar kit para el próximo año.",
+   "products_to_feature": [
+    "Luces",
+    "Inflables"
+   ],
+   "timing": "Hasta Reyes",
+   "why": "Las casas decoradas son lo más visto de la muestra",
+   "trend_ids": [
+    "casas-decoradas-navidad",
+    "decoracion-navidena-2026"
+   ],
+   "product_ids": [
+    "inflables-y-luces-navidenas"
+   ]
+  },
+  {
+   "title": "Compra local sin sorpresas de IVA",
+   "priority": "media",
+   "format": "carrusel",
+   "channels": [
+    "Instagram"
+   ],
+   "hook": "Antes del 1 de enero: qué cambia al comprar afuera",
+   "description": "Explicar de forma neutral y atribuyendo a la fuente por qué conviene comprar local.",
+   "products_to_feature": [
+    "Herramientas"
+   ],
+   "timing": "Antes del 1 de enero",
+   "why": "El tema del IVA tiene 13.000 likes en una cuenta de descuentos",
+   "trend_ids": [
+    "iva-compras-internacionales"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "Seguridad en tu freidora de aire",
+   "priority": "baja",
+   "format": "historia",
+   "channels": [
+    "Facebook",
+    "Instagram"
+   ],
+   "hook": "Revisa tu horno de aire",
+   "description": "Contenido de servicio sobre cómo verificar productos y comunicados de retiro.",
+   "products_to_feature": [
+    "Freidoras de aire"
+   ],
+   "timing": "Esta semana",
+   "why": "Hay un comunicado de retiro vigente",
+   "trend_ids": [
+    "seguridad-hornos-de-aire"
+   ],
+   "product_ids": [
+    "freidoras-de-aire"
+   ]
+  }
+ ],
+ "tracked_accounts": [
+  {
+   "id": "instagram-elmandelosdescuentos",
+   "name": "El man de los descuentos",
+   "platform": "Instagram",
+   "relevance": "alta",
+   "trend": "Su video sobre IVA de Amazon suma 13.000 likes y 995 comentarios",
+   "why_relevant": "Cuenta colombiana de retail con alcance en ofertas",
+   "homecenter_idea": "Aliarse para ofertas de fin de año",
+   "trend_ids": [
+    "iva-compras-internacionales"
+   ],
+   "examples": [
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhTw2tJg73P/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-23",
+     "description": "Advierte que Amazon ya cobra IVA en compras enviadas a Colombia",
+     "engagement": "13.000 likes · 995 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/p/DhQlLijoz_3/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-22",
+     "description": "Ofertas de Mercado Libre que llegan antes de Navidad",
+     "engagement": "1.094 likes · 61 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-sodimacperu",
+   "name": "Sodimac Perú",
+   "platform": "Instagram",
+   "relevance": "baja",
+   "trend": "Campaña #Sodimatch y 'tu cocina no necesita más metros cuadrados' con pocas interacciones (24 y 46 likes)",
+   "why_relevant": "Benchmark de formato; no prueba tendencia en Colombia",
+   "homecenter_idea": "Formato de 'match' entre producto y personalidad",
+   "trend_ids": [],
+   "examples": [
+    {
+     "url": "https://www.instagram.com/sodimacperu/reel/Dhd1ne9R4lM/",
+     "platform": "Instagram",
+     "author": "@sodimacperu",
+     "date": "2026-12-27",
+     "description": "Ideas de cocina con aliados Sodimac",
+     "engagement": "46 likes · 3 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "instagram-mercadolibre-co",
+   "name": "Mercado Libre Colombia",
+   "platform": "Instagram",
+   "relevance": "media",
+   "trend": "Colaboración de creador con 7.494 likes",
+   "why_relevant": "Benchmark de colaboraciones con creadores",
+   "homecenter_idea": "Alianza con creadores locales",
+   "trend_ids": [],
+   "examples": [
+    {
+     "url": "https://www.instagram.com/neidergarcia_/reel/DhTItP_Bmon/",
+     "platform": "Instagram",
+     "author": "@neidergarcia_",
+     "date": "2026-12-23",
+     "description": "Colaboración con Mercado Libre: sin filas ni demoras",
+     "engagement": "7.494 likes · 44 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "methodology": "No existió signals.json del día, por lo que no hay Google Trends, X, YouTube ni Mercado Libre. Se usaron chrome.json (19 publicaciones), accounts.json y tres búsquedas web. Las métricas son de la muestra; faltan vistas en la mayoría de Instagram y Facebook. Con TikTok y Facebook hubo poco material colombiano, y varios temas llevan menos de tres ejemplos."
+}
