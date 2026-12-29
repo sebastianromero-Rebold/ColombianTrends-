@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-29",
+   "headline": "IVA a compras internacionales y El Niño marcan el cierre de año; Homecenter puede conectar liquidación de pisos con ahorro en casa",
+   "counts": {
+    "national_trends": 5,
+    "homecenter_trends": 5,
+    "products": 3,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-28",
    "headline": "IVA a compras internacionales y calor por El Niño dominan; Homecenter puede pivotar de Navidad a Año Nuevo con liquidación de pisos",
    "counts": {
