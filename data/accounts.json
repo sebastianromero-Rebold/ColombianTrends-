@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "accounts": [
   {
    "id": "instagram-instagram",
@@ -29,22 +29,40 @@
     [
      "2026-12-29",
      684000000
+    ],
+    [
+     "2026-12-30",
+     684000000
     ]
    ],
    "posts": [
     {
      "platform": "Instagram",
+     "url": "https://www.instagram.com/instagram/reel/DhiqznWOt0j/",
+     "author": "@instagram",
+     "date": "2026-12-29",
+     "text": "Find your own route 🧗‍♀️ “What’s important for me is to be true to my creative style.” Video by @brodies.boulder.lounge",
+     "views": null,
+     "likes": 161000,
+     "comments": 5026,
+     "shares": null,
+     "first_seen": "2026-12-30",
+     "last_seen": "2026-12-30",
+     "vs_median": 0.6
+    },
+    {
+     "platform": "Instagram",
      "url": "https://www.instagram.com/instagram/reel/DhgAGfrB7ln/",
      "author": "@instagram",
      "date": "2026-12-28",
-     "text": "a little winter magic ❄️ #InTheMoment Video by @erinkragt",
+     "text": "a little winter magic ❄️ #InTheMoment Video by @erinkragt Music by alan.silvestri_music",
      "views": null,
-     "likes": 743000,
-     "comments": 7752,
+     "likes": 947000,
+     "comments": 9472,
      "shares": null,
      "first_seen": "2026-12-29",
-     "last_seen": "2026-12-29",
-     "vs_median": 2.1
+     "last_seen": "2026-12-30",
+     "vs_median": 3.4
     },
     {
      "platform": "Instagram",
@@ -53,12 +71,12 @@
      "date": "2026-12-23",
      "text": "Well, hello buddy 🥞 @old.time.hawkey has always loved cooking outdoors. Now, he’s putting a breakfast spin on a Christmas classic with gingerbread pancakes in the woods.",
      "views": null,
-     "likes": 472000,
-     "comments": 10000,
+     "likes": 480000,
+     "comments": 11000,
      "shares": null,
      "first_seen": "2026-12-24",
-     "last_seen": "2026-12-29",
-     "vs_median": 1.3
+     "last_seen": "2026-12-30",
+     "vs_median": 1.7
     },
     {
      "platform": "Instagram",
@@ -72,7 +90,7 @@
      "shares": null,
      "first_seen": "2026-12-23",
      "last_seen": "2026-12-29",
-     "vs_median": 1.2
+     "vs_median": 1.5
     },
     {
      "platform": "Instagram",
@@ -86,7 +104,7 @@
      "shares": null,
      "first_seen": "2026-12-23",
      "last_seen": "2026-12-28",
-     "vs_median": 0.4
+     "vs_median": 0.5
     },
     {
      "platform": "Instagram",
@@ -100,7 +118,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-23",
-     "vs_median": 0.6
+     "vs_median": 0.7
     },
     {
      "platform": "Instagram",
@@ -114,7 +132,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": 1.0
+     "vs_median": 1.3
     },
     {
      "platform": "Instagram",
@@ -128,7 +146,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": 0.6
+     "vs_median": 0.7
     }
    ]
   },
@@ -160,22 +178,40 @@
     [
      "2026-12-29",
      111000
+    ],
+    [
+     "2026-12-30",
+     111000
     ]
    ],
    "posts": [
     {
      "platform": "Instagram",
+     "url": "https://www.instagram.com/tapoutside/reel/DhiniAkBY0a/",
+     "author": "@tapoutside",
+     "date": "2026-12-29",
+     "text": "Déjame saber si quieres ver un tutorial detallado de cómo hago mis historias ✨💬",
+     "views": null,
+     "likes": 115,
+     "comments": 4,
+     "shares": null,
+     "first_seen": "2026-12-30",
+     "last_seen": "2026-12-30",
+     "vs_median": 0.6
+    },
+    {
+     "platform": "Instagram",
      "url": "https://www.instagram.com/tapoutside/p/Dhd565GFjNM/",
      "author": "@tapoutside",
      "date": "2026-12-27",
-     "text": "Comenta “CLUB” si quieres unirte a Creator Club, tener acceso a todas estas plantillas y recibir un plan de contenido completo todos los meses + clases de marketing",
+     "text": "Comenta “CLUB” si quieres unirte a Creator Club, tener acceso a todas estas plantillas y recibir un plan de contenido completo todos los meses + clases de marketing, motivación diaria, acompañamiento",
      "views": null,
-     "likes": 1245,
-     "comments": 510,
+     "likes": 1365,
+     "comments": 550,
      "shares": null,
      "first_seen": "2026-12-28",
-     "last_seen": "2026-12-29",
-     "vs_median": 6.4
+     "last_seen": "2026-12-30",
+     "vs_median": 7.5
     },
     {
      "platform": "Instagram",
@@ -184,12 +220,12 @@
      "date": "2026-12-26",
      "text": "Te ayudo a crear tu serie en los comentarios 👇🏼💬✨",
      "views": null,
-     "likes": 196,
-     "comments": 16,
+     "likes": 214,
+     "comments": 17,
      "shares": null,
      "first_seen": "2026-12-28",
-     "last_seen": "2026-12-29",
-     "vs_median": 1.0
+     "last_seen": "2026-12-30",
+     "vs_median": 1.2
     },
     {
      "platform": "Instagram",
@@ -203,7 +239,7 @@
      "shares": null,
      "first_seen": "2026-12-24",
      "last_seen": "2026-12-29",
-     "vs_median": 0.6
+     "vs_median": 0.7
     },
     {
      "platform": "Instagram",
@@ -231,7 +267,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-24",
-     "vs_median": 1.2
+     "vs_median": 1.3
     },
     {
      "platform": "Instagram",
@@ -245,7 +281,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-23",
-     "vs_median": 0.6
+     "vs_median": 0.7
     },
     {
      "platform": "Instagram",
@@ -259,7 +295,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": 3.4
+     "vs_median": 3.7
     }
    ]
   },
@@ -291,9 +327,27 @@
     [
      "2026-12-29",
      709000
+    ],
+    [
+     "2026-12-30",
+     710000
     ]
    ],
    "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhjV79aRw39/",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-29",
+     "text": "¡Líchigos, ojo con las compras en Amazon! 👀📦 Con el nuevo cobro del IVA y la Ley de Rescate, hay cambios que debemos tener en cuenta al comprar, pero eso no significa que Amazon haya dejado de tener",
+     "views": null,
+     "likes": 7820,
+     "comments": 520,
+     "shares": null,
+     "first_seen": "2026-12-30",
+     "last_seen": "2026-12-30",
+     "vs_median": 1.5
+    },
     {
      "platform": "Instagram",
      "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhgxKM2Bmdt/",
@@ -301,26 +355,26 @@
      "date": "2026-12-28",
      "text": "Líchigos, hoy quiero mostrarles una faceta mía que muy pocos conocen y que tenía guardadita hace bastante tiempo 👀 Me tomó 4 meses hacer este dibujo",
      "views": null,
-     "likes": 6430,
-     "comments": 258,
+     "likes": 8258,
+     "comments": 312,
      "shares": null,
      "first_seen": "2026-12-29",
-     "last_seen": "2026-12-29",
-     "vs_median": 1.7
+     "last_seen": "2026-12-30",
+     "vs_median": 1.6
     },
     {
      "platform": "Instagram",
      "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhTw2tJg73P/",
      "author": "@elmandelosdescuentos",
      "date": "2026-12-23",
-     "text": "¡NOS JODIERON LÍCHIGOS! 😭 Desde ya Amazon empezó a cobrar el IVA en las compras que enviamos a Colombia y no es como pensábamos que iba a ser 🥲",
+     "text": "¡NOS JODIERON LÍCHIGOS! 😭 Desde ya Amazon empezó a cobrar el IVA en las compras que enviamos a Colombia y no es como pensábamos que iba a ser 🥲 Me puse a revisar cuánto nos están cobrando",
      "views": null,
      "likes": 13000,
-     "comments": 995,
+     "comments": 1001,
      "shares": null,
      "first_seen": "2026-12-24",
-     "last_seen": "2026-12-29",
-     "vs_median": 3.4
+     "last_seen": "2026-12-30",
+     "vs_median": 2.5
     },
     {
      "platform": "Instagram",
@@ -334,7 +388,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-28",
-     "vs_median": 0.7
+     "vs_median": 0.5
     },
     {
      "platform": "Instagram",
@@ -348,7 +402,7 @@
      "shares": null,
      "first_seen": "2026-12-23",
      "last_seen": "2026-12-29",
-     "vs_median": 0.3
+     "vs_median": 0.2
     },
     {
      "platform": "Instagram",
@@ -362,7 +416,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-23",
-     "vs_median": 1.3
+     "vs_median": 1.0
     },
     {
      "platform": "Instagram",
@@ -376,7 +430,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": 0.2
+     "vs_median": 0.1
     }
    ]
   },
@@ -408,6 +462,10 @@
     [
      "2026-12-29",
      937300
+    ],
+    [
+     "2026-12-30",
+     937600
     ]
    ],
    "posts": [
@@ -416,13 +474,13 @@
      "url": "https://www.tiktok.com/@converzzo/video/7724493617317842196",
      "author": "@converzzo",
      "date": "2026-12-28",
-     "text": "",
+     "text": null,
      "views": null,
      "likes": null,
      "comments": null,
      "shares": null,
      "first_seen": "2026-12-29",
-     "last_seen": "2026-12-29",
+     "last_seen": "2026-12-30",
      "vs_median": null
     },
     {
@@ -430,13 +488,13 @@
      "url": "https://www.tiktok.com/@converzzo/video/7721902510981516565",
      "author": "@converzzo",
      "date": "2026-12-21",
-     "text": "",
+     "text": null,
      "views": null,
      "likes": null,
      "comments": null,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-29",
+     "last_seen": "2026-12-30",
      "vs_median": null
     },
     {
@@ -444,13 +502,13 @@
      "url": "https://www.tiktok.com/@converzzo/video/7720696479651728660",
      "author": "@converzzo",
      "date": "2026-12-18",
-     "text": "",
+     "text": null,
      "views": null,
      "likes": null,
      "comments": null,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-29",
+     "last_seen": "2026-12-30",
      "vs_median": null
     },
     {
@@ -497,6 +555,10 @@
     [
      "2026-12-29",
      746000
+    ],
+    [
+     "2026-12-30",
+     746000
     ]
    ],
    "posts": [
@@ -507,11 +569,11 @@
      "date": "2026-12-28",
      "text": "Estas son las tendencias en redes sociales para el 2027: 1️⃣ Tu número de seguidores importa cada vez menos: importan el alcance, las visualizaciones, la retención y, sobre todo, los compartidos.",
      "views": null,
-     "likes": 1483,
-     "comments": 38,
+     "likes": 1885,
+     "comments": 45,
      "shares": null,
      "first_seen": "2026-12-29",
-     "last_seen": "2026-12-29",
+     "last_seen": "2026-12-30",
      "vs_median": 1.0
     },
     {
@@ -519,14 +581,14 @@
      "url": "https://www.instagram.com/converzzo/reel/DhTGvXWS94K/",
      "author": "@converzzo",
      "date": "2026-12-23",
-     "text": "Sonidos que utilizaba en CapCut y ahora los tengo en Edits 🎶 Para transiciones, efectos dramáticos, momentos divertidos y más",
+     "text": "Sonidos que utilizaba en CapCut y ahora los tengo en Edits 🎶 Para transiciones, efectos dramáticos, momentos divertidos y más puedes buscar y guardar estos sonidos en Edits",
      "views": null,
-     "likes": 2474,
+     "likes": 2589,
      "comments": 41,
      "shares": null,
      "first_seen": "2026-12-24",
-     "last_seen": "2026-12-29",
-     "vs_median": 1.7
+     "last_seen": "2026-12-30",
+     "vs_median": 1.4
     },
     {
      "platform": "Instagram",
@@ -535,12 +597,12 @@
      "date": "2026-12-21",
      "text": "La diferencia entre que te ignoren y que se queden no es el tema. Es cómo empiezas a contarlo. 👀",
      "views": null,
-     "likes": 951,
+     "likes": 977,
      "comments": 13,
      "shares": null,
      "first_seen": "2026-12-22",
-     "last_seen": "2026-12-29",
-     "vs_median": 0.6
+     "last_seen": "2026-12-30",
+     "vs_median": 0.5
     },
     {
      "platform": "Instagram",
@@ -554,7 +616,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-28",
-     "vs_median": 0.7
+     "vs_median": 0.6
     },
     {
      "platform": "Instagram",
@@ -568,7 +630,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-23",
-     "vs_median": 2.3
+     "vs_median": 1.8
     }
    ]
   },
@@ -599,6 +661,10 @@
     ],
     [
      "2026-12-29",
+     965500
+    ],
+    [
+     "2026-12-30",
      965500
     ]
    ],
@@ -647,6 +713,10 @@
     ],
     [
      "2026-12-29",
+     2700000
+    ],
+    [
+     "2026-12-30",
      2700000
     ]
    ],
@@ -723,9 +793,41 @@
     [
      "2026-12-29",
      285000
+    ],
+    [
+     "2026-12-30",
+     286000
     ]
    ],
    "posts": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/sodimacperu/reel/Dhi3wOARpzv/",
+     "author": "@sodimacperu",
+     "date": "2026-12-29",
+     "text": "Una sala, tres opciones. ¿Con cuál te quedaste para alistar tu espacio para este nuevo año? 👀 #RevivamosLaCasa",
+     "views": null,
+     "likes": 36,
+     "comments": 1,
+     "shares": null,
+     "first_seen": "2026-12-30",
+     "last_seen": "2026-12-30",
+     "vs_median": 0.8
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/sodimacperu/p/DhiaoRBx7N0/",
+     "author": "@sodimacperu",
+     "date": "2026-12-29",
+     "text": "🎉 ¡Recibe el Año Nuevo como lo imaginas! ✨ Ya tenemos los 3 regalos TOP más votados por ustedes y queremos que uno de ellos llegue a tu casa. 🎁 ¿Cómo participar? Comenta esta publicación",
+     "views": null,
+     "likes": 2104,
+     "comments": 17000,
+     "shares": null,
+     "first_seen": "2026-12-30",
+     "last_seen": "2026-12-30",
+     "vs_median": 48.9
+    },
     {
      "platform": "Instagram",
      "url": "https://www.instagram.com/sodimacperu/reel/Dhf80TXopEk/",
@@ -739,6 +841,20 @@
      "first_seen": "2026-12-29",
      "last_seen": "2026-12-29",
      "vs_median": 0.6
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/danielacamaiora/reel/DhgvR1DzEtB/",
+     "author": "@danielacamaiora",
+     "date": "2026-12-28",
+     "text": "Amigas, ¿solo a mí me pasa? 🙃 Ricardito no abre un cajón ni de casualidad, pero eso sí… “Amor, ¿dónde está…?” 😂 Ahora que llegan las reus y las fiestas en casa, me di cuenta de que había varias",
+     "views": null,
+     "likes": 344,
+     "comments": 5,
+     "shares": null,
+     "first_seen": "2026-12-30",
+     "last_seen": "2026-12-30",
+     "vs_median": 8.0
     },
     {
      "platform": "Instagram",
@@ -766,7 +882,7 @@
      "shares": null,
      "first_seen": "2026-12-29",
      "last_seen": "2026-12-29",
-     "vs_median": 3.8
+     "vs_median": 3.5
     },
     {
      "platform": "Instagram",
@@ -780,7 +896,7 @@
      "shares": null,
      "first_seen": "2026-12-28",
      "last_seen": "2026-12-28",
-     "vs_median": 3.0
+     "vs_median": 2.7
     },
     {
      "platform": "Instagram",
@@ -808,7 +924,7 @@
      "shares": null,
      "first_seen": "2026-12-24",
      "last_seen": "2026-12-24",
-     "vs_median": 0.8
+     "vs_median": 0.7
     },
     {
      "platform": "Instagram",
@@ -822,7 +938,7 @@
      "shares": null,
      "first_seen": "2026-12-23",
      "last_seen": "2026-12-24",
-     "vs_median": 0.4
+     "vs_median": 0.3
     },
     {
      "platform": "Instagram",
@@ -836,7 +952,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-24",
-     "vs_median": 5.0
+     "vs_median": 4.7
     },
     {
      "platform": "Instagram",
@@ -850,7 +966,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": 1.0
+     "vs_median": 0.9
     },
     {
      "platform": "Instagram",
@@ -864,7 +980,7 @@
      "shares": null,
      "first_seen": "2026-12-23",
      "last_seen": "2026-12-23",
-     "vs_median": 3.8
+     "vs_median": 3.6
     },
     {
      "platform": "Instagram",
@@ -878,7 +994,7 @@
      "shares": null,
      "first_seen": "2026-12-22",
      "last_seen": "2026-12-22",
-     "vs_median": 1.0
+     "vs_median": 0.9
     }
    ]
   },
@@ -910,6 +1026,10 @@
     [
      "2026-12-29",
      637000
+    ],
+    [
+     "2026-12-30",
+     637000
     ]
    ],
    "posts": [
@@ -920,12 +1040,12 @@
      "date": "2026-12-23",
      "text": "Con @mercadolibre.co ni filas largas, ni pedidos demorados.",
      "views": null,
-     "likes": 7494,
-     "comments": 44,
+     "likes": 7688,
+     "comments": 46,
      "shares": null,
      "first_seen": "2026-12-24",
-     "last_seen": "2026-12-29",
-     "vs_median": 28.6
+     "last_seen": "2026-12-30",
+     "vs_median": 29.3
     },
     {
      "platform": "Instagram",
@@ -1013,6 +1133,10 @@
     ],
     [
      "2026-12-29",
+     292000
+    ],
+    [
+     "2026-12-30",
      292000
     ]
    ],

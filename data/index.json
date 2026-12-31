@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2026-12-31",
+   "headline": "Cierre de año: remodelar apartamentos y liquidación de pisos lideran lo útil para Homecenter; Cuba e Iván Márquez dominan lo nacional y se evitan.",
+   "counts": {
+    "national_trends": 6,
+    "homecenter_trends": 5,
+    "products": 6,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-29",
    "headline": "IVA a compras internacionales y El Niño marcan el cierre de año; Homecenter puede conectar liquidación de pisos con ahorro en casa",
    "counts": {
