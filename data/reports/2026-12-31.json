@@ -1,0 +1,1260 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T10:05:57-05:00",
+ "headline": "Cierre de año: remodelar apartamentos y liquidación de pisos lideran lo útil para Homecenter; Cuba e Iván Márquez dominan lo nacional y se evitan.",
+ "summary": [
+  "Lo más fuerte de hoy es política (Cuba, Iván Márquez) y no es para marcas.",
+  "Remodelar apartamentos con costos reales fue la tendencia de hogar con más publicaciones en la muestra.",
+  "Homecenter liquida pisos y paredes desde $23.900 el m².",
+  "Hay un retiro preventivo de hornos de aire Kalorik: evitar promover freidoras u hornos de aire sin verificar.",
+  "Los datos de hoy 31-dic no estaban disponibles; se usaron las señales del 30-dic."
+ ],
+ "national_trends": [
+  {
+   "id": "cuba-ee-uu-bombardeo",
+   "title": "Cuba y el ataque de EE. UU.",
+   "topic": "política",
+   "description": "'Cuba' fue la tendencia n.º 1 de X en Colombia durante las 6 horas medidas, con 3.102.945 tuits según la señal. Medios como BBC y El País reportan un bombardeo de EE. UU. a Cuba y su debate legal; también circulan Trump, Díaz-Canel y la postura de Colombia ante la ONU.",
+   "why_now": "Se discute el ataque y la posición del gobierno colombiano en la ONU.",
+   "brand_angle": "Tema político e internacional: no es para marcas ni para Homecenter.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 5,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": "2000+",
+    "visible_engagement": "X: 'Cuba' con 3.102.945 tuits, 6 de 6 horas en el top",
+    "source": "Google Trends ('miguel díaz-canel') y X, señales del 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo",
+     "platform": "Prensa",
+     "author": "BBC Mundo",
+     "date": "2026-12-30",
+     "description": "Por qué expertos concluyen que el ataque de EE. UU. a Cuba es ilegal bajo el derecho internacional",
+     "engagement": "Sin cifras de redes",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
+     "platform": "Prensa",
+     "author": "El País",
+     "date": "2026-12-30",
+     "description": "Miedo e incertidumbre en Casablanca tras el bombardeo de Trump",
+     "engagement": "Sin cifras de redes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "ivan-marquez-magnicidio-uribe",
+   "title": "Imputación a Iván Márquez por el magnicidio de Miguel Uribe",
+   "topic": "política",
+   "description": "Medios informan que Iván Márquez y otros cabecillas de la Segunda Marquetalia serán procesados por el crimen de Miguel Uribe. El nombre estuvo 6 horas en el top de X y aparece en Google Trends.",
+   "why_now": "Anuncio de la imputación.",
+   "brand_angle": "Orden público y política: no participar.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "Prensa"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": "1000+",
+    "visible_engagement": "X: 'Iván Márquez' n.º 4 y 'Segunda Marquetalia' n.º 15, 6 de 6 horas",
+    "source": "Google Trends y X, señales del 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.semana.com/nacion/regionales/articulo/ivan-marquez-y-el-zarco-aldinever-de-la-segunda-marquetalia-seran-imputados-por-magnicidio-de-miguel-uribe/202646/",
+     "platform": "Prensa",
+     "author": "Revista Semana",
+     "date": "2026-12-30",
+     "description": "Imputación a Iván Márquez y el Zarco Aldinever",
+     "engagement": "Sin cifras de redes",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.eltiempo.com/justicia/delitos/ivan-marquez-y-otros-cinco-cabecillas-de-la-segunda-marquetalia-seran-procesados-como-personas-ausentes-por-el-crimen-de-miguel-uribe-3612613",
+     "platform": "Prensa",
+     "author": "El Tiempo",
+     "date": "2026-12-30",
+     "description": "Procesados como personas ausentes",
+     "engagement": "Sin cifras de redes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "casas-decoradas-navidad",
+   "title": "Casas decoradas de Navidad",
+   "topic": "estilo de vida",
+   "description": "La decoración navideña de casas, desde la de los abuelos hasta barrios completos como Floralia en Cali, sigue circulando con humor y asombro en TikTok, Instagram y Facebook.",
+   "why_now": "Última semana de diciembre: la gente comparte lo que decoró y las casas que visita.",
+   "brand_angle": "Homecenter puede capitalizar el cierre de temporada con inspiración y el paso a decoración de Año Nuevo.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "pico",
+   "platforms": [
+    "TikTok",
+    "Instagram",
+    "Facebook"
+   ],
+   "hashtags": [
+    "#navidad",
+    "#decoracionnavideñacolombia"
+   ],
+   "metrics": {
+    "mentions": 5,
+    "authors": 5,
+    "potential_reach": 119608,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de humor navideño con 113.000 vistas y 5.180 likes en TikTok; casa en Cali con 2 mil likes en Facebook",
+    "source": "Publicaciones de TikTok, Instagram y Facebook de la recolección en Chrome del 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@itsjosuerodriguez/video/7722678179978087686",
+     "platform": "TikTok",
+     "author": "@itsjosuerodriguez",
+     "date": "2026-12-24",
+     "description": "Humor sobre decoración navideña en Bogotá",
+     "engagement": "5.180 likes · 38 comentarios · 60 compartidos",
+     "reach": 113000,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.facebook.com/RedMasNoticias/videos/colombia-qued%C3%A9-flipando-espa%C3%B1ol-se-sorprende-al-ver-casa-decorada-por-navidad-en/4419492268194570/",
+     "platform": "Facebook",
+     "author": "RED+ Noticias",
+     "date": null,
+     "description": "Español se sorprende con una casa decorada por Navidad en el barrio Floralia, Cali",
+     "engagement": "2 mil likes (redondeado) · 36 comentarios · 130 compartidos",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhVzD0rJDv-/",
+     "platform": "Instagram",
+     "author": "@lilianaborrerod",
+     "date": "2026-12-24",
+     "description": "Mesa navideña decorada con piezas de @artesaniasdelatlantico",
+     "engagement": "241 likes · 34 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.tiktok.com/@sofiaristizabal025/video/7723038542649199890",
+     "platform": "TikTok",
+     "author": "@sofiaristizabal025",
+     "date": "2026-12-25",
+     "description": "La decoración navideña de la casa de los abuelos",
+     "engagement": "341 likes · 4 comentarios · 1 compartidos",
+     "reach": 3600,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "iva-compras-internacionales",
+   "title": "IVA a compras internacionales (Amazon)",
+   "topic": "economía",
+   "description": "Creadores de ofertas explican que Amazon ya cobra IVA en envíos a Colombia por la Ley de Rescate. Dos publicaciones de @elmandelosdescuentos suman miles de likes.",
+   "why_now": "Entró el nuevo cobro en pleno cierre de compras navideñas.",
+   "brand_angle": "Argumento para comprar electrodomésticos y herramientas con compra local y garantía; sin tomar posición sobre la ley.",
+   "homecenter_fit": "medio",
+   "brand_safety": "precaución",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Reel con 13.000 likes y 1.001 comentarios; otro con 7.820 likes",
+    "source": "Cuenta en seguimiento @elmandelosdescuentos (muestra de 2 publicaciones)"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhTw2tJg73P/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-23",
+     "description": "Amazon ya cobra IVA en envíos a Colombia; el autor revisa cuánto cobran",
+     "engagement": "13.000 likes · 1.001 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/elmandelosdescuentos/reel/DhjV79aRw39/",
+     "platform": "Instagram",
+     "author": "@elmandelosdescuentos",
+     "date": "2026-12-29",
+     "description": "Cambios al comprar en Amazon con el nuevo cobro de IVA y la Ley de Rescate (según el autor)",
+     "engagement": "7.820 likes · 520 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "loterias-fin-de-ano",
+   "title": "Resultados de loterías de fin de año",
+   "topic": "otro",
+   "description": "'Resultados loterías último sorteo' lidera Google Trends con 2000+ búsquedas (Huila, Cruz Roja, MiLoto).",
+   "why_now": "Sorteos de cierre de año.",
+   "brand_angle": "Poco aplicable; solo una mención ligera de 'lo que sueñas comprar'.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "segura",
+   "strength": 3,
+   "momentum": "pico",
+   "platforms": [
+    "Google"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "fuente publicada",
+    "search_volume": "2000+",
+    "visible_engagement": "Top de Google Trends del día",
+    "source": "Google Trends, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://caracol.com.co/2026/12/30/resultados-de-las-loterias-de-cruz-roja-huila-y-miloto-hoy-29-de-diciembre/",
+     "platform": "Prensa",
+     "author": "Caracol Radio",
+     "date": "2026-12-30",
+     "description": "Resultados de Cruz Roja, Huila y MiLoto",
+     "engagement": "Sin cifras de redes",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.eltiempo.com/economia/finanzas-personales/loteria-del-huila-del-martes-29-de-diciembre-de-2026-conozca-los-resultados-numero-ganador-y-premios-del-sorteo-3612660",
+     "platform": "Prensa",
+     "author": "El Tiempo",
+     "date": "2026-12-30",
+     "description": "Lotería del Huila 29 de diciembre",
+     "engagement": "Sin cifras de redes",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "el-nino-calor-diciembre",
+   "title": "Ahorro de energía y calor",
+   "topic": "clima",
+   "description": "Un video de Latina Noticias que pide reducir el uso de electrodomésticos de 11 a. m. a 5 p. m. suma 57.222 vistas; el Fondo Fenoge promueve neveras eficientes.",
+   "why_now": "Calor de fin de año y preocupación por la factura.",
+   "brand_angle": "Contenido de consumo eficiente: neveras, ventiladores y aires con eficiencia.",
+   "homecenter_fit": "alto",
+   "brand_safety": "segura",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube",
+    "Instagram"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 57251,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de noticias con 57.222 vistas",
+    "source": "YouTube e Instagram, señales del 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=jRbzWwg3zus",
+     "platform": "YouTube",
+     "author": "Latina Noticias",
+     "date": null,
+     "description": "Piden reducir uso de electrodomésticos de 11 a. m. a 5 p. m. para evitar incrementos en la factura",
+     "engagement": "57.222 vistas",
+     "reach": 57222,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhiZ3LTgKG7/",
+     "platform": "Instagram",
+     "author": "@fondofenoge",
+     "date": "2026-12-29",
+     "description": "Elegir una nevera eficiente reduce el consumo eléctrico (programa Caribe Cambia, según el autor)",
+     "engagement": "29 likes · 2 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "remodelacion-apartamento-bajo-presupuesto",
+   "title": "Remodelar apartamentos: costos reales y sin obra",
+   "subcategory": "remodelación",
+   "conversation_type": "idea",
+   "description": "Constructores y creadores muestran cuánto cuesta pañetar un apartamento, visitas de obra y proyectos desde obra gris. En autocompletar crecen 'remodelar cocina sin obra' y 'remodelar baño con microcemento'.",
+   "why_now": "Quienes entregan año en obra buscan cifras claras; las búsquedas 'sin obra' y 'bajo presupuesto' siguen vivas.",
+   "opportunity": "Serie de cuentas reales por m² con materiales de Homecenter y calculadora de cotización.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "platforms": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hashtags": [
+    "#remodelacion",
+    "#obragris"
+   ],
+   "metrics": {
+    "mentions": 6,
+    "authors": 6,
+    "potential_reach": 45119,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video de costo de pañete con 14.000 vistas y 41 compartidos",
+    "source": "Publicaciones de TikTok e Instagram de la recolección en Chrome del 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@raiz.rem/video/7723022465995263240",
+     "platform": "TikTok",
+     "author": "@raiz.rem",
+     "date": "2026-12-24",
+     "description": "Cuánto cuesta pañetar un apartamento de 43 m² en Colombia, con cuenta por m²",
+     "engagement": "289 likes · 14 comentarios · 41 compartidos",
+     "reach": 14000,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@isabelaneumannb/video/7724488555715775796",
+     "platform": "TikTok",
+     "author": "@isabelaneumannb",
+     "date": "2026-12-28",
+     "description": "Visita semanal de la remodelación de un apartamento",
+     "engagement": "875 likes · 13 comentarios · 8 compartidos",
+     "reach": 13400,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@lif.arq/video/7722846807004351751",
+     "platform": "TikTok",
+     "author": "@lif.arq",
+     "date": "2026-12-24",
+     "description": "Proyectos de obra gris y apartamentos",
+     "engagement": "420 likes · 7 comentarios · 100 compartidos",
+     "reach": 11000,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@nodos.arq/video/7722977626414910728",
+     "platform": "TikTok",
+     "author": "@nodos.arq",
+     "date": "2026-12-24",
+     "description": "Apartamento en obra gris que se transforma (proyecto MORATTI 316)",
+     "engagement": "48 likes · 0 comentarios · 2 compartidos",
+     "reach": 5330,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhcBMkOSehF/",
+     "platform": "Instagram",
+     "author": "@elcentavoco",
+     "date": "2026-12-26",
+     "description": "Qué obras de remodelación piden licencia y cuáles no (Decreto 1077 de 2015, según el autor)",
+     "engagement": "0 likes · 0 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "liquidacion-pisos-y-paredes",
+   "title": "Liquidación de pisos y paredes de fin de año",
+   "subcategory": "remodelación",
+   "conversation_type": "experiencia de compra",
+   "description": "Homecenter anuncia pisos y paredes en liquidación desde $23.900 el m² en Instagram y Facebook; CONSTRUCTOR COLOMBIA publica sobre beneficios en pisos.",
+   "why_now": "Oferta de cierre de año ('antes de que se agoten').",
+   "opportunity": "Antes y después de un piso renovado con el precio por m² como gancho.",
+   "strength": 2,
+   "momentum": "pico",
+   "platforms": [
+    "Instagram",
+    "Facebook",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 4,
+    "authors": 3,
+    "potential_reach": 137,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Reel con 92 likes y publicación de Facebook con 33 likes (cuentas oficiales)",
+    "source": "Publicaciones de Homecenter y YouTube del 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhdJXo-ESfR/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-27",
+     "description": "Liquidación de pisos y paredes desde $23.900 el m²",
+     "engagement": "92 likes · 6 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/despide-el-a%C3%B1o-renovando-tus-espacios-encuentra-pisos-y-paredes-en-liquidaci%C3%B3n-c/1641983274636518/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Mismo mensaje de liquidación de pisos y paredes desde $23.900 el m²",
+     "engagement": "33 likes · 6 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=2IqJbfwIBf4",
+     "platform": "YouTube",
+     "author": "CONSTRUCTOR COLOMBIA",
+     "date": null,
+     "description": "Beneficios en pisos, Círculo de Especialistas",
+     "engagement": "83 vistas",
+     "reach": 83,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=NJBM1zohvEU",
+     "platform": "YouTube",
+     "author": "CONSTRUCTOR COLOMBIA",
+     "date": null,
+     "description": "Inscríbase y ahorre en pisos",
+     "engagement": "54 vistas",
+     "reach": 54,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "homecenter-campana-fin-de-ano",
+   "title": "Campaña de fin de año de Homecenter y percepción de marca",
+   "subcategory": "mejoramiento del hogar",
+   "conversation_type": "experiencia de compra",
+   "description": "Un análisis en Instagram cuenta que Homecenter basó su campaña en que el hogar refleja la evolución personal. Un recorrido de ELIFASHION TV por la decoración de lujo en Homecenter suma 12.761 vistas.",
+   "why_now": "Cierre de campaña y recorridos de tienda de creadores.",
+   "opportunity": "Invitar a creadores a recorridos de tienda con precios visibles.",
+   "strength": 2,
+   "momentum": "estable",
+   "platforms": [
+    "Instagram",
+    "YouTube",
+    "Facebook"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 12761,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Recorrido de 12.761 vistas; análisis de campaña con 401 likes",
+    "source": "Publicaciones del 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=UnWzbW9oq2U",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": null,
+     "description": "Recorrido por la decoración de lujo en Homecenter, con precios",
+     "engagement": "12.761 vistas",
+     "reach": 12761,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhgseFJyf_p/",
+     "platform": "Instagram",
+     "author": "@yuyo.says",
+     "date": "2026-12-28",
+     "description": "Análisis de la campaña de fin de año de Homecenter basada en el insight de que el hogar refleja la evolución personal",
+     "engagement": "401 likes · 12 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/combina-y-decora-tus-espacios-con-la-colecci%C3%B3n-de-artesanos-mawisa-descubre-todo/1641032111398301/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Colección de Artesanos Mawisa para vestir la mesa",
+     "engagement": "55 likes · 7 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "seguridad-hornos-de-aire",
+   "title": "Retiro preventivo de hornos de aire Kalorik",
+   "subcategory": "electrodomésticos",
+   "conversation_type": "experiencia de compra",
+   "description": "Homecenter publicó un comunicado en Facebook sobre el retiro preventivo de hornos de aire Kalorik MAXX por riesgo de quemaduras. El equipo de Chrome leyó los SKU en una captura pequeña: verificar antes de citarlos.",
+   "why_now": "Comunicado del 23-dic aún visible.",
+   "opportunity": "Atención posventa clara; no usar en promoción.",
+   "strength": 2,
+   "momentum": "bajando",
+   "platforms": [
+    "Facebook"
+   ],
+   "hashtags": [],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Sin cifras visibles en la publicación",
+    "source": "Comunicado de Homecenter en Facebook (30-dic)"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/comunicado-importante-compartimos-informaci%C3%B3n-relevante-para-nuestra-comunidad-r/1637891438379035/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": "2026-12-23",
+     "description": "Comunicado de Homecenter con retiro preventivo de hornos de aire Kalorik MAXX por riesgo de quemaduras (SKU leídos en captura pequeña: verificar)",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "herramientas-comparativos-y-hacks",
+   "title": "Herramientas: demostraciones y precios",
+   "subcategory": "herramientas",
+   "conversation_type": "recomendación",
+   "description": "Cuentas de herramientas muestran fresadoras y acabados de pintura y yeso. En autocompletar aparecen búsquedas nuevas de precio de taladro Makita y pulidora Dewalt.",
+   "why_now": "Compra de herramientas de inicio de año; señales solo de nicho.",
+   "opportunity": "Comparativos de precio y uso de taladros y pulidoras con asesor.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "TikTok"
+   ],
+   "hashtags": [
+    "#herramientas"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 2,
+    "potential_reach": 2593,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos con 1.539 y 538 vistas",
+    "source": "TikTok de la recolección en Chrome y autocompletar del 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@barontools.co/video/7724721008220867858",
+     "platform": "TikTok",
+     "author": "@barontools.co",
+     "date": "2026-12-29",
+     "description": "Cómo está cambiando el futuro de las herramientas",
+     "engagement": "17 likes · 0 comentarios · 0 compartidos",
+     "reach": 1539,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@barontools.co/video/7724554715467484424",
+     "platform": "TikTok",
+     "author": "@barontools.co",
+     "date": "2026-12-29",
+     "description": "Todo lo que se puede hacer con una fresadora",
+     "engagement": "16 likes · 0 comentarios · 0 compartidos",
+     "reach": 538,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@elmandelasherramientas/video/7722958646832827700",
+     "platform": "TikTok",
+     "author": "@elmandelasherramientas",
+     "date": "2026-12-24",
+     "description": "Herramientas ATLAS para pintura y yeso: espátulas y rodillos",
+     "engagement": "18 likes · 0 comentarios · 0 compartidos",
+     "reach": 516,
+     "reach_basis": "vistas"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "pisos-y-paredes-liquidacion",
+   "name": "Pisos y revestimientos de pared en liquidación",
+   "subcategory": "remodelación",
+   "signal": "estacional",
+   "why_trending": "Oferta de Homecenter desde $23.900 el m² en Instagram y Facebook.",
+   "strength": 3,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Oferta con precio visible en las cuentas oficiales; en autocompletar aparece 'piso para patio exterior' como búsqueda nueva."
+   },
+   "price_range": "Desde $23.900 el m² (precio de la publicación de Homecenter)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Reel de transformación de un espacio con el costo por m².",
+   "platforms": [
+    "Instagram",
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 3,
+    "potential_reach": 137,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "92 likes y 33 likes",
+    "source": "Publicaciones de Homecenter y YouTube, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhdJXo-ESfR/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-27",
+     "description": "Liquidación de pisos y paredes desde $23.900 el m²",
+     "engagement": "92 likes · 6 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/despide-el-a%C3%B1o-renovando-tus-espacios-encuentra-pisos-y-paredes-en-liquidaci%C3%B3n-c/1641983274636518/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Mismo mensaje de liquidación de pisos y paredes desde $23.900 el m²",
+     "engagement": "33 likes · 6 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=2IqJbfwIBf4",
+     "platform": "YouTube",
+     "author": "CONSTRUCTOR COLOMBIA",
+     "date": null,
+     "description": "Beneficios en pisos, Círculo de Especialistas",
+     "engagement": "83 vistas",
+     "reach": 83,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=NJBM1zohvEU",
+     "platform": "YouTube",
+     "author": "CONSTRUCTOR COLOMBIA",
+     "date": null,
+     "description": "Inscríbase y ahorre en pisos",
+     "engagement": "54 vistas",
+     "reach": 54,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "freidoras-de-aire",
+   "name": "Freidoras de aire",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Se regalan en Navidad y aparece 'freidora de aire exito' como búsqueda nueva; a la vez circula el retiro de hornos de aire Kalorik.",
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'mejor freidora de aire profeco 2026' y 'freidora de aire exito' en autocompletar nuevo."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Guía de elección con checklist de seguridad.",
+   "platforms": [
+    "TikTok",
+    "Facebook"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 17500,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "TikTok con 17.500 vistas",
+    "source": "TikTok y Facebook, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@mariacahh/video/7722953239255059764",
+     "platform": "TikTok",
+     "author": "@mariacahh",
+     "date": "2026-12-24",
+     "description": "Freidora de aire como regalo de Navidad comprada en Éxito",
+     "engagement": "127 likes · 9 comentarios · 5 compartidos",
+     "reach": 17500,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/comunicado-importante-compartimos-informaci%C3%B3n-relevante-para-nuestra-comunidad-r/1637891438379035/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": "2026-12-23",
+     "description": "Comunicado de Homecenter con retiro preventivo de hornos de aire Kalorik MAXX por riesgo de quemaduras (SKU leídos en captura pequeña: verificar)",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "herramientas-electricas",
+   "name": "Taladros y pulidoras",
+   "subcategory": "herramientas",
+   "signal": "en crecimiento",
+   "why_trending": "Búsquedas nuevas de 'precio taladro makita' y 'precio pulidora dewalt pequeña'.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Dos búsquedas de precio nuevas en autocompletar."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Comparativo corto taladro vs. pulidora para primera obra.",
+   "platforms": [
+    "TikTok"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 2,
+    "potential_reach": 2593,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "1.539 y 538 vistas",
+    "source": "TikTok, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@barontools.co/video/7724721008220867858",
+     "platform": "TikTok",
+     "author": "@barontools.co",
+     "date": "2026-12-29",
+     "description": "Cómo está cambiando el futuro de las herramientas",
+     "engagement": "17 likes · 0 comentarios · 0 compartidos",
+     "reach": 1539,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@barontools.co/video/7724554715467484424",
+     "platform": "TikTok",
+     "author": "@barontools.co",
+     "date": "2026-12-29",
+     "description": "Todo lo que se puede hacer con una fresadora",
+     "engagement": "16 likes · 0 comentarios · 0 compartidos",
+     "reach": 538,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.tiktok.com/@elmandelasherramientas/video/7722958646832827700",
+     "platform": "TikTok",
+     "author": "@elmandelasherramientas",
+     "date": "2026-12-24",
+     "description": "Herramientas ATLAS para pintura y yeso: espátulas y rodillos",
+     "engagement": "18 likes · 0 comentarios · 0 compartidos",
+     "reach": 516,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "decoracion-de-mesa-artesanal",
+   "name": "Decoración de mesa y piezas artesanales",
+   "subcategory": "decoración",
+   "signal": "estacional",
+   "why_trending": "Homecenter promueve la colección Artesanos Mawisa y una creadora decora mesa navideña con artesanías.",
+   "strength": 2,
+   "momentum": "pico",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Interés editorial; sin cifras de compra vistas."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Tutorial para vestir la mesa de Año Nuevo.",
+   "platforms": [
+    "Facebook",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "55 y 241 likes",
+    "source": "Facebook e Instagram, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/homecentercolombia/posts/combina-y-decora-tus-espacios-con-la-colecci%C3%B3n-de-artesanos-mawisa-descubre-todo/1641032111398301/",
+     "platform": "Facebook",
+     "author": "Homecenter",
+     "date": null,
+     "description": "Colección de Artesanos Mawisa para vestir la mesa",
+     "engagement": "55 likes · 7 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhVzD0rJDv-/",
+     "platform": "Instagram",
+     "author": "@lilianaborrerod",
+     "date": "2026-12-24",
+     "description": "Mesa navideña decorada con piezas de @artesaniasdelatlantico",
+     "engagement": "241 likes · 34 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  },
+  {
+   "id": "organizadores-hogar",
+   "name": "Organizadores para el hogar",
+   "subcategory": "mejoramiento del hogar",
+   "signal": "en crecimiento",
+   "why_trending": "Video de organizadores y decoración de D1 con 6.245 vistas.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Video de hallazgos de tienda; sin búsqueda directa."
+   },
+   "price_range": null,
+   "homecenter_availability": "alternativa similar",
+   "content_idea": "Tour de organizadores para inicio de año.",
+   "platforms": [
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 6245,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "6.245 vistas",
+    "source": "YouTube, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=rGa8mu0CNGI",
+     "platform": "YouTube",
+     "author": "YULY JIMENEZ",
+     "date": null,
+     "description": "Organizadores y decoración que llegaron a tiendas D1",
+     "engagement": "6.245 vistas",
+     "reach": 6245,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "decoracion-de-lujo-homecenter",
+   "name": "Decoración y muebles de tienda Homecenter",
+   "subcategory": "decoración",
+   "signal": "en crecimiento",
+   "why_trending": "Recorrido por la decoración de lujo en Homecenter con precios: 12.761 vistas.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Recorrido con precios; en autocompletar nuevo 'mueble para tv homecenter'."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Recorrido de tienda con precios por rincón.",
+   "platforms": [
+    "YouTube",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 12761,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "12.761 vistas",
+    "source": "YouTube e Instagram, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=UnWzbW9oq2U",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": null,
+     "description": "Recorrido por la decoración de lujo en Homecenter, con precios",
+     "engagement": "12.761 vistas",
+     "reach": 12761,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhgseFJyf_p/",
+     "platform": "Instagram",
+     "author": "@yuyo.says",
+     "date": "2026-12-28",
+     "description": "Análisis de la campaña de fin de año de Homecenter basada en el insight de que el hogar refleja la evolución personal",
+     "engagement": "401 likes · 12 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "neveras",
+   "name": "Neveras (Haceb y Samsung) de bajo consumo",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Homecenter muestra neveras Haceb de 448 a 621 L; Fenoge promueve neveras eficientes y una reseña del Nevecón Samsung AutoView suma 1.417 vistas.",
+   "strength": 3,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'precios de neveras nuevas', 'mejor congelador pequeño' y 'precio de congelador' en autocompletar nuevo."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Comparativo litros, consumo y precio.",
+   "platforms": [
+    "Instagram",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 4,
+    "authors": 4,
+    "potential_reach": 1622,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "1.417 vistas en la reseña",
+    "source": "Instagram y YouTube, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhTG3mCEcat/",
+     "platform": "Instagram",
+     "author": "@homecenter_co",
+     "date": "2026-12-23",
+     "description": "Neveras Haceb de 448 a 621 litros",
+     "engagement": "62 likes · 8 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/p/DhiZ3LTgKG7/",
+     "platform": "Instagram",
+     "author": "@fondofenoge",
+     "date": "2026-12-29",
+     "description": "Elegir una nevera eficiente reduce el consumo eléctrico (programa Caribe Cambia, según el autor)",
+     "engagement": "29 likes · 2 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6-xge9cdlFI",
+     "platform": "YouTube",
+     "author": "Superbites Studios",
+     "date": "2026-12-24",
+     "description": "Reseña del Nevecón Samsung AutoView",
+     "engagement": "1.417 vistas",
+     "reach": 1417,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=JKbCLwzzJ7U",
+     "platform": "YouTube",
+     "author": "EL ÚLTIMO LOCAL",
+     "date": null,
+     "description": "Historia de Haceb en cocinas colombianas desde 1940",
+     "engagement": "205 vistas",
+     "reach": 205,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "lavadoras",
+   "name": "Lavadoras",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Jumbo publica la Haceb 19 kg a $1.439.668; Induham promueve la de 7 kg; Blu Radio pregunta qué buscan los colombianos.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'precio lavadora secadora samsung' y 'lavadora pequeña' en autocompletar nuevo."
+   },
+   "price_range": "$1.439.668 a $1.639.900 (Jumbo, Haceb 19 kg)",
+   "homecenter_availability": "lo vende",
+   "content_idea": "Guía de capacidad por tamaño de hogar.",
+   "platforms": [
+    "Facebook",
+    "Instagram",
+    "YouTube"
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 1031,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "1.031 vistas en Blu Radio",
+    "source": "Facebook, Instagram y YouTube, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.facebook.com/JumboColombia/posts/lavadora-haceb-19-kg-a-1439668-tarjeta-cencosud-o-1639900-otros-medios/1265103436200975/",
+     "platform": "Facebook",
+     "author": "Tiendas Jumbo Colombia",
+     "date": "2026-12-23",
+     "description": "Lavadora Haceb 19 kg a $1.439.668 con tarjeta Cencosud o $1.639.900 con otros medios (precio de Jumbo)",
+     "engagement": "Sin cifras visibles",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.instagram.com/reel/DherFleun8_/",
+     "platform": "Instagram",
+     "author": "@induham",
+     "date": "2026-12-27",
+     "description": "Lavadora Induham de 7 kg",
+     "engagement": "0 likes · 0 comentarios",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=q-wEcHAyCwk",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": null,
+     "description": "¿Qué buscan hoy los colombianos al comprar electrodomésticos?",
+     "engagement": "1.031 vistas",
+     "reach": 1031,
+     "reach_basis": "vistas"
+    }
+   ]
+  },
+  {
+   "id": "aire-acondicionado-y-ventilacion",
+   "name": "Aires acondicionados e inverter",
+   "subcategory": "electrodomésticos",
+   "signal": "estacional",
+   "why_trending": "Calor y alerta por consumo; búsquedas de aire de 12000 BTU e inverter.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'mejor aire acondicionado de 12000 btu', 'precio aire acondicionado inverter' y 'precio aire acondicionado 9000 btu' en autocompletar nuevo."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Cuál BTU por habitación y consumo.",
+   "platforms": [
+    "YouTube",
+    "Instagram"
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 57222,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "57.222 vistas en noticia de ahorro",
+    "source": "YouTube e Instagram, 30-dic"
+   },
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=jRbzWwg3zus",
+     "platform": "YouTube",
+     "author": "Latina Noticias",
+     "date": null,
+     "description": "Piden reducir uso de electrodomésticos de 11 a. m. a 5 p. m. para evitar incrementos en la factura",
+     "engagement": "57.222 vistas",
+     "reach": 57222,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhiZ3LTgKG7/",
+     "platform": "Instagram",
+     "author": "@fondofenoge",
+     "date": "2026-12-29",
+     "description": "Elegir una nevera eficiente reduce el consumo eléctrico (programa Caribe Cambia, según el autor)",
+     "engagement": "29 likes · 2 comentarios",
+     "reach": null,
+     "reach_basis": null
+    }
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Cuentas reales de remodelación por m²",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hook": "¿Cuánto cuesta REALMENTE remodelar tu apartamento?",
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Revelar el total de la cuenta con un corte sorpresa",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   },
+   "description": "Mostrar costos por m² de pañete, piso y pintura con productos de Homecenter.",
+   "products_to_feature": [
+    "Pisos y revestimientos",
+    "Pintura"
+   ],
+   "timing": "Esta semana, antes de las remodelaciones de enero",
+   "why": "Videos de costos reales lideran la muestra de remodelación.",
+   "trend_ids": [
+    "remodelacion-apartamento-bajo-presupuesto"
+   ],
+   "product_ids": [
+    "pisos-y-paredes-liquidacion"
+   ]
+  },
+  {
+   "title": "Cierre de liquidación de pisos con antes y después",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "Desde $23.900 el m² hasta que se agoten",
+   "description": "Transformación de un espacio con precio por m².",
+   "products_to_feature": [
+    "Pisos",
+    "Paredes"
+   ],
+   "timing": "Hoy y mañana",
+   "why": "La liquidación vence con el año.",
+   "trend_ids": [
+    "liquidacion-pisos-y-paredes"
+   ],
+   "product_ids": [
+    "pisos-y-paredes-liquidacion"
+   ]
+  },
+  {
+   "title": "De Navidad a Año Nuevo: transforma tu decoración",
+   "priority": "media",
+   "format": "carrusel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Guarda la Navidad, estrena el 2027",
+   "description": "Cómo pasar de decoración navideña a un look de Año Nuevo.",
+   "products_to_feature": [
+    "Decoración de mesa"
+   ],
+   "timing": "31-dic a 2-ene",
+   "why": "Las casas decoradas siguen circulando.",
+   "trend_ids": [
+    "casas-decoradas-navidad"
+   ],
+   "product_ids": [
+    "decoracion-de-mesa-artesanal"
+   ]
+  },
+  {
+   "title": "Neveras y aires: elige por consumo",
+   "priority": "media",
+   "format": "blog/SEO",
+   "channels": [
+    "Instagram",
+    "blog/SEO"
+   ],
+   "hook": "Tu nevera trabaja 24/7: ¿cuánto te cuesta?",
+   "description": "Guía de eficiencia con litros, BTU y consumo.",
+   "products_to_feature": [
+    "Neveras",
+    "Aires inverter"
+   ],
+   "timing": "Primera semana de enero",
+   "why": "Hay búsquedas de aires y neveras y se pide ahorrar energía.",
+   "trend_ids": [
+    "el-nino-calor-diciembre"
+   ],
+   "product_ids": [
+    "neveras",
+    "aire-acondicionado-y-ventilacion"
+   ]
+  },
+  {
+   "title": "Compra local vs. compra internacional con IVA",
+   "priority": "baja",
+   "format": "TikTok",
+   "channels": [
+    "TikTok",
+    "Instagram"
+   ],
+   "hook": "Ese precio de afuera ya no es el mismo",
+   "description": "Comparar precio final local de un electrodoméstico o herramienta; sin opinar de la ley.",
+   "products_to_feature": [
+    "Herramientas eléctricas"
+   ],
+   "timing": "Esta semana",
+   "why": "El IVA a Amazon genera miles de interacciones.",
+   "trend_ids": [
+    "iva-compras-internacionales"
+   ],
+   "product_ids": [
+    "herramientas-electricas"
+   ]
+  }
+ ],
+ "methodology": "No existía data/raw/2026-12-31; se usaron las señales del 2026-12-30 (signals.json, chrome.json y accounts.json) de las últimas 72 horas. No se hicieron búsquedas web adicionales. Mercado Libre vino vacío, AnswerThePublic se omitió y varias cifras de Instagram y Facebook son parciales o redondeadas. Menciones, autores y alcance se cuentan solo sobre la muestra de publicaciones vistas."
+}
