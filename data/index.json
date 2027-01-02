@@ -1,6 +1,17 @@
 {
  "reports": [
   {
+   "date": "2027-01-02",
+   "headline": "Arranque de año: Año Nuevo y alza de combustibles dominan lo nacional; remodelar sin obra y comparativos de lavadoras lideran lo útil para Homecenter.",
+   "counts": {
+    "national_trends": 5,
+    "homecenter_trends": 4,
+    "products": 4,
+    "white_goods": 3,
+    "recommendations": 5
+   }
+  },
+  {
    "date": "2026-12-31",
    "headline": "Cierre de año: remodelar apartamentos y liquidación de pisos lideran lo útil para Homecenter; Cuba e Iván Márquez dominan lo nacional y se evitan.",
    "counts": {
