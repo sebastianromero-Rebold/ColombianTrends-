@@ -1,0 +1,896 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T10:10:00-05:00",
+ "headline": "Arranque de año: Año Nuevo y alza de combustibles dominan lo nacional; remodelar sin obra y comparativos de lavadoras lideran lo útil para Homecenter.",
+ "summary": [
+  "Hoy no hubo señales del 2027-01-02 ni recolección en Chrome: el radar usa las señales del 2027-01-01 y WebSearch, sin publicaciones de TikTok, Instagram ni Facebook.",
+  "Atentado en Pamplona: tema sensible que se evita.",
+  "Alza de gasolina y ACPM desde el 1 de enero: contexto de bolsillo, sin postura política.",
+  "Autocompletar: comparativos de lavadoras, secadoras y lavavajillas con intención de compra alta.",
+  "Remodelar sin obra y con poco dinero sigue siendo búsqueda constante."
+ ],
+ "national_trends": [
+  {
+   "id": "feliz-2027-cierre-de-ano",
+   "title": "Feliz Año Nuevo 2027 y balance del 2026",
+   "topic": "cultura",
+   "description": "Mensajes de Año Nuevo, 'Gracias 2026' y 'Adiós 2026' dominan X y YouTube en Colombia. Es un momento de propósitos y arranque de año.",
+   "why_now": "Primer día del año; 'Feliz Año Nuevo' tuvo 535.532 tuits y 'Feliz 2027' 241.402 en X (señal del 2027-01-01).",
+   "brand_angle": "Mensajes de propósitos para el hogar ('casa nueva, año nuevo') que conecten con renovar espacios.",
+   "homecenter_fit": "medio",
+   "brand_safety": "segura",
+   "strength": 5,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [
+    "#Feliz2027",
+    "#Gracias2026"
+   ],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=9xF6YP29gMc",
+     "platform": "YouTube",
+     "author": "Universo de Amor",
+     "date": "hace 1 día",
+     "description": "Mensaje de Año Nuevo 2027",
+     "engagement": "413.861 vistas",
+     "reach": 413861,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=4z8aTV5QKtk",
+     "platform": "YouTube",
+     "author": "Feliz Cumpleaños",
+     "date": "hace 1 día",
+     "description": "Canción de Año Nuevo 2027",
+     "engagement": "372.218 vistas",
+     "reach": 372218,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hsfb5ig2wvM",
+     "platform": "YouTube",
+     "author": "SOLDADOS EN ORACION",
+     "date": "hace 2 días",
+     "description": "Cierre de año y gratitud",
+     "engagement": "135.440 vistas",
+     "reach": 135440,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 921519,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Tendencias de X con cientos de miles de tuits; videos de YouTube con más de 400 mil vistas",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "gasolina-acpm-alza-2027",
+   "title": "Alza de gasolina y ACPM desde el 1 de enero",
+   "topic": "economía",
+   "description": "Desde el 1 de enero de 2027 el galón de gasolina sube $1.770 y el ACPM $329, según la prensa, ligado a la Ley de Rescate. Genera debate político y preocupación por el costo de vida.",
+   "why_now": "Entró en vigor el 1 de enero y es tema de videos de prensa y de opinión.",
+   "brand_angle": "Útil solo como contexto de bolsillo para contenidos de ahorro; evitar tomar postura política.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "precaución",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [
+    "#ACPM"
+   ],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=N1dWGYxypzw",
+     "platform": "YouTube",
+     "author": "EL TIEMPO",
+     "date": "hace 19 h (al 2027-01-01)",
+     "description": "Gobierno anuncia aumento del precio de la gasolina y el ACPM",
+     "engagement": "7.946 vistas",
+     "reach": 7946,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=QiL6z6bnusw",
+     "platform": "YouTube",
+     "author": "La Norma en Palitos",
+     "date": "hace 1 h (al 2027-01-01)",
+     "description": "Gasolina y ACPM 2027: ¿los subió Petro o Abelardo?",
+     "engagement": "1.720 vistas",
+     "reach": 1720,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.noticiasrcn.com/economia/galon-de-gasolina-y-acpm-aumentan-de-precio-en-colombia-desde-el-1-de-enero-de-2027-1096570",
+     "platform": "Prensa",
+     "author": "Noticias RCN",
+     "date": "2026-12-31/2027-01-01",
+     "description": "Alza de gasolina y ACPM desde el 1 de enero de 2027",
+     "engagement": "sin cifras",
+     "reach": null,
+     "reach_basis": null
+    },
+    {
+     "url": "https://www.larepublica.co/economia/gasolina-subira-1-770-y-acpm-329-por-galon-desde-el-1-de-enero-de-2027-4557474",
+     "platform": "Prensa",
+     "author": "La República",
+     "date": "2026-12-31/2027-01-01",
+     "description": "Gasolina sube $1.770 y ACPM $329 por galón",
+     "engagement": "sin cifras",
+     "reach": null,
+     "reach_basis": null
+    }
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 9666,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "ACPM estuvo 6 horas en el top de X Colombia (señal del 2027-01-01); video de El Tiempo con 7.946 vistas",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "atentado-pamplona",
+   "title": "Atentado contra batallón en Pamplona",
+   "topic": "política",
+   "description": "Atentado con carro bomba contra una unidad del Ejército en Pamplona, Norte de Santander, reportado el 1 de enero por medios.",
+   "why_now": "Ocurrió el 1 de enero; Pamplona fue número 1 en X durante 6 horas.",
+   "brand_angle": "Tema sensible de orden público: no se recomienda ningún uso de marca.",
+   "homecenter_fit": "ninguno",
+   "brand_safety": "evitar",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "X",
+    "YouTube"
+   ],
+   "hashtags": [],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=6DWjpH-vDz4",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": "hace 4 h (al 2027-01-01)",
+     "description": "Relato del alcalde de Pamplona tras el atentado",
+     "engagement": "128.014 vistas",
+     "reach": 128014,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xXwYM7wUdGQ",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": "hace 4 h (al 2027-01-01)",
+     "description": "Atentado contra el Ejército en Pamplona",
+     "engagement": "23.970 vistas",
+     "reach": 23970,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7rDu7s-cPgw",
+     "platform": "YouTube",
+     "author": "Canal TRO",
+     "date": "hace 2 h (al 2027-01-01)",
+     "description": "Situación tras la explosión en Pamplona",
+     "engagement": "1.754 vistas",
+     "reach": 1754,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 2,
+    "potential_reach": 153738,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Video con 128 mil vistas en Blu Radio",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "al-nassr-al-hilal-ronaldo",
+   "title": "Al Nassr vs Al Hilal y Cristiano Ronaldo",
+   "topic": "deportes",
+   "description": "El clásico saudí con doblete de Cristiano Ronaldo generó mucha búsqueda y videos en español.",
+   "why_now": "Partido del 1 de enero; 'al-nassr - al hilal' con 20000+ búsquedas en Google Trends Colombia.",
+   "brand_angle": "Tema de fútbol masivo pero ajeno a la categoría; solo para humor de reacción, sin riesgo de marca.",
+   "homecenter_fit": "bajo",
+   "brand_safety": "segura",
+   "strength": 4,
+   "momentum": "pico",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=_QUspwJthfY",
+     "platform": "YouTube",
+     "author": "AlfonsoR10",
+     "date": "hace 1 día",
+     "description": "Ronaldo silenció el estadio del Al Hilal con un doblete",
+     "engagement": "3.892.772 vistas",
+     "reach": 3892772,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=t6_PCnRJdX0",
+     "platform": "YouTube",
+     "author": "Cábala Futbolera",
+     "date": "transmisión (al 2027-01-01)",
+     "description": "Transmisión Al Nassr vs Al Hilal",
+     "engagement": "255.724 vistas",
+     "reach": 255724,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 4148496,
+    "basis": "muestra",
+    "search_volume": "20000+",
+    "visible_engagement": "Resumen con 3,9 M de vistas",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "salario-minimo-2027",
+   "title": "Salario mínimo 2027",
+   "topic": "economía",
+   "description": "La búsqueda 'salario mínimo 2027' aparece en Google Trends Colombia; el tema define presupuesto de hogares y compras del año.",
+   "why_now": "Inicio de año: los hogares revisan cuánto sube su ingreso.",
+   "brand_angle": "Mensajes de ahorro y cuotas para compras del hogar, sin mencionar cifras no verificadas.",
+   "homecenter_fit": "medio",
+   "brand_safety": "precaución",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "Web"
+   ],
+   "hashtags": [],
+   "examples": [
+    {
+     "url": "https://www.elheraldo.co/economia/2026/12/27/prepare-su-bolsillo-que-sube-con-la-inflacion-el-salario-minimo-y-ley-de-rescate/",
+     "platform": "Prensa",
+     "author": "El Heraldo",
+     "date": "2026-12-31/2027-01-01",
+     "description": "Qué sube en 2027: inflación, salario mínimo y ley de rescate",
+     "engagement": "sin cifras",
+     "reach": null,
+     "reach_basis": null
+    }
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": "500+",
+    "visible_engagement": "Sin publicaciones de redes vistas",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  }
+ ],
+ "homecenter_trends": [
+  {
+   "id": "decoracion-lujo-homecenter",
+   "title": "Recorridos de decoración en Homecenter",
+   "subcategory": "decoración",
+   "conversation_type": "experiencia de compra",
+   "description": "Creadores recorren tiendas Homecenter y D1 mostrando decoración y precios; el recorrido de decoración de lujo suma 13.957 vistas.",
+   "why_now": "Temporada de renovar el hogar tras las fiestas.",
+   "opportunity": "Alianzas con creadoras que hacen 'recorridos con precios'.",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=UnWzbW9oq2U",
+     "platform": "YouTube",
+     "author": "ELIFASHION TV",
+     "date": "hace 5 días",
+     "description": "Decoración de lujo en Homecenter, recorrido completo",
+     "engagement": "13.957 vistas",
+     "reach": 13957,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=gzbnYcqAxMI",
+     "platform": "YouTube",
+     "author": "Hilda Gonzalez",
+     "date": "hace 3 días",
+     "description": "Compras en D1, Homecenter, Dollarcity y Ara",
+     "engagement": "3.040 vistas",
+     "reach": 3040,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=rGa8mu0CNGI",
+     "platform": "YouTube",
+     "author": "YULY JIMENEZ",
+     "date": "hace 2 días",
+     "description": "Lo que llegó a D1: organizadores y hogar",
+     "engagement": "12.001 vistas",
+     "reach": 12001,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 28998,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "remodelar-apartamento-bajo-presupuesto",
+   "title": "Remodelar apartamento sin obra y con poco dinero",
+   "subcategory": "remodelación",
+   "conversation_type": "tutorial",
+   "description": "Las búsquedas de autocompletar ('remodelar cocina sin obra', 'remodelar baño con pvc', 'remodelar apartamento vis') muestran demanda sostenida de remodelación barata.",
+   "why_now": "Inicio de año con presupuestos ajustados.",
+   "opportunity": "Serie 'antes y después' con pisos vinílicos, pintura y PVC en baños y cocinas.",
+   "strength": 3,
+   "momentum": "estable",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "hashtags": [],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=dwHlDju7UfE",
+     "platform": "YouTube",
+     "author": "Mundo Decorativo",
+     "date": "hace 3 días",
+     "description": "Proyecto de apartamento con acabado completo en Bogotá",
+     "engagement": "237 vistas",
+     "reach": 237,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=dwwF18IJ0iM",
+     "platform": "YouTube",
+     "author": "Hazzchanelle",
+     "date": "hace 5 días",
+     "description": "Decorando mi nuevo apartamento, home vlog",
+     "engagement": "379 vistas",
+     "reach": 379,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1uPi7trBhWE",
+     "platform": "YouTube",
+     "author": "Casas en Venta",
+     "date": "hace 3 h",
+     "description": "37 tesoros de IKEA para que la casa se vea más cara",
+     "engagement": "349 vistas",
+     "reach": 349,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 3,
+    "authors": 3,
+    "potential_reach": 965,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Videos pequeños (menos de 400 vistas); la señal fuerte es de búsqueda",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "casas-pequenas-patio-interno",
+   "title": "Casas pequeñas con patio interno en L y U",
+   "subcategory": "construcción",
+   "conversation_type": "idea",
+   "description": "Un video sobre por qué se construyen casas pequeñas con patio interno alcanzó 60.012 vistas en YouTube esta semana.",
+   "why_now": "Interés por aprovechar el espacio y la luz en vivienda compacta.",
+   "opportunity": "Guía de patios y jardín interior: pisos exteriores, plantas, muebles de terraza.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=alGQjprWqFc",
+     "platform": "YouTube",
+     "author": "Espacio Vivo",
+     "date": "hace 2 días",
+     "description": "¿Por qué están construyendo casas pequeñas con patio interno en L y U?",
+     "engagement": "60.012 vistas",
+     "reach": 60012,
+     "reach_basis": "vistas"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=rULfeq70wSg",
+     "platform": "YouTube",
+     "author": "Aventura Paisajística",
+     "date": "hace 2 días",
+     "description": "Casa con jardín interior",
+     "engagement": "44.119 vistas",
+     "reach": 44119,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 2,
+    "authors": 2,
+    "potential_reach": 104131,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "herramientas-comparativos",
+   "title": "Comparativos de herramientas: marca cara vs barata",
+   "subcategory": "herramientas",
+   "conversation_type": "recomendación",
+   "description": "Un video compara un rotomartillo Bosch con otro económico; en autocompletar aparece 'taladro percutor inalámbrico'.",
+   "why_now": "Búsquedas nuevas de herramientas inalámbricas.",
+   "opportunity": "Comparativos honestos de herramientas Homecenter.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "platforms": [
+    "YouTube"
+   ],
+   "hashtags": [],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=OsIBLh51gpY",
+     "platform": "YouTube",
+     "author": "Sin Marca",
+     "date": "hace 2 días",
+     "description": "Rotomartillo Bosch cuesta más del doble y el barato usa su encastre",
+     "engagement": "547 vistas",
+     "reach": 547,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 547,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  }
+ ],
+ "products": [
+  {
+   "id": "mini-calentador-de-agua-electrico",
+   "name": "Calentador de agua eléctrico compacto",
+   "subcategory": "electrodomésticos",
+   "signal": "viral",
+   "why_trending": "Video 'Dile adiós al gas' sobre un mini calentador de agua llegó a 164.610 vistas en 5 días; en Colombia el tema se cruza con el alza de combustibles.",
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Video con 164.610 vistas en YouTube; no aparece en Mercado Libre ni en autocompletar hoy, por eso nivel medio."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Explicar eléctrico vs gas con cifras de consumo y mostrar alternativas de la tienda.",
+   "platforms": [
+    "YouTube"
+   ],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=vsA2FR8URb8",
+     "platform": "YouTube",
+     "author": "Andresito",
+     "date": "hace 5 días",
+     "description": "China presenta su mini calentador de agua",
+     "engagement": "164.610 vistas",
+     "reach": 164610,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 164610,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Ver ejemplo",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "organizadores-hogar-d1",
+   "name": "Organizadores para el hogar",
+   "subcategory": "mejoramiento del hogar",
+   "signal": "en crecimiento",
+   "why_trending": "Videos de 'lo que llegó a D1' con organizadores (12.001 vistas) y 'organizador de cartón' como búsqueda nueva.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "'organizador de cartón' y 'cortinas en macramé' son búsquedas nuevas de autocompletar (2027-01-01); video de compra con 12.001 vistas."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Reel de organización de closet y cocina con productos de la tienda.",
+   "platforms": [
+    "YouTube"
+   ],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=rGa8mu0CNGI",
+     "platform": "YouTube",
+     "author": "YULY JIMENEZ",
+     "date": "hace 2 días",
+     "description": "Lo que llegó a D1: organizadores y hogar",
+     "engagement": "12.001 vistas",
+     "reach": 12001,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 12001,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Ver ejemplo",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "rotomartillo-economico",
+   "name": "Rotomartillo / taladro percutor inalámbrico",
+   "subcategory": "herramientas",
+   "signal": "recomendado",
+   "why_trending": "Comparativo de rotomartillos de marca y económicos; 'taladro percutor inalámbrico' es búsqueda nueva.",
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsqueda nueva 'taladro percutor inalámbrico' en autocompletar; comparativo con 547 vistas."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Comparativo de herramientas para obra pequeña.",
+   "platforms": [
+    "YouTube"
+   ],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=OsIBLh51gpY",
+     "platform": "YouTube",
+     "author": "Sin Marca",
+     "date": "hace 2 días",
+     "description": "Rotomartillo Bosch vs uno barato",
+     "engagement": "547 vistas",
+     "reach": 547,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 547,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Ver ejemplo",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  },
+  {
+   "id": "productos-virales-tiktok-hogar",
+   "name": "Gadgets virales de hogar y cocina económicos",
+   "subcategory": "mejoramiento del hogar",
+   "signal": "viral",
+   "why_trending": "Video de 'productos virales de TikTok desde $15' (pesos del canal) con 25.973 vistas.",
+   "strength": 2,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Video de compras con 25.973 vistas; sin datos de Mercado Libre hoy."
+   },
+   "price_range": null,
+   "homecenter_availability": "alternativa similar",
+   "content_idea": "Gadgets útiles de la tienda en formato 'probamos lo viral'.",
+   "platforms": [
+    "YouTube"
+   ],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=moaHPsjnMLY",
+     "platform": "YouTube",
+     "author": "Novedades Lupita",
+     "date": "hace 4 días",
+     "description": "Productos virales de TikTok, hogar y cocina",
+     "engagement": "25.973 vistas",
+     "reach": 25973,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": 1,
+    "authors": 1,
+    "potential_reach": 25973,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Ver ejemplo",
+    "source": "Videos de YouTube de las señales del 2027-01-01 (no hay señales del 2027-01-02)"
+   }
+  }
+ ],
+ "white_goods": [
+  {
+   "id": "lavadoras-secadoras",
+   "name": "Lavadoras, lavadoras-secadoras y secadoras",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Autocompletar trae búsquedas de comparación y fallas: 'mejor lavadora samsung o lg', 'lavadora secadora lg', 'secadora samsung no calienta', 'secadoras de ropa a gas', 'mejor secadora calidad precio 2026'.",
+   "drivers": [
+    "Comparativos Samsung vs LG",
+    "Fallas frecuentes (no calienta)",
+    "Secadoras a gas y ahorro de energía"
+   ],
+   "strength": 3,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "Búsquedas de 'precio de lavadora y secadora' y 'mejor secadora calidad precio 2026' en autocompletar del 2027-01-01."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Guía 'lavadora o lavasecadora' con comparativo por tamaño de apartamento.",
+   "platforms": [
+    "YouTube",
+    "Google"
+   ],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=q-wEcHAyCwk",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": "hace 4 días",
+     "description": "¿Qué buscan hoy los colombianos al comprar electrodomésticos?",
+     "engagement": "1.061 vistas",
+     "reach": 1061,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Ver ejemplo",
+    "source": "Autocompletar del 2027-01-01; sin muestra de publicaciones propia"
+   }
+  },
+  {
+   "id": "lavavajillas-calidad-precio",
+   "name": "Lavavajillas",
+   "subcategory": "electrodomésticos",
+   "signal": "en crecimiento",
+   "why_trending": "Tres búsquedas de 'mejor lavavajillas calidad-precio' aparecen en autocompletar nuevo.",
+   "drivers": [
+    "Comparativos calidad-precio",
+    "Apartamentos con cocina integral"
+   ],
+   "strength": 2,
+   "momentum": "subiendo",
+   "purchase_intent": {
+    "level": "alta",
+    "evidence": "'mejor lavavajillas calidad-precio 2026' e 'integrable' en autocompletar nuevo."
+   },
+   "price_range": null,
+   "homecenter_availability": "lo vende",
+   "content_idea": "Mito vs realidad del lavavajillas en Colombia.",
+   "platforms": [
+    "Google"
+   ],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=q-wEcHAyCwk",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": "hace 4 días",
+     "description": "¿Qué buscan hoy los colombianos al comprar electrodomésticos?",
+     "engagement": "1.061 vistas",
+     "reach": 1061,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Ver ejemplo",
+    "source": "Autocompletar del 2027-01-01; sin muestra de publicaciones propia"
+   }
+  },
+  {
+   "id": "congeladores-y-estufas",
+   "name": "Congeladores y estufas",
+   "subcategory": "electrodomésticos",
+   "signal": "recomendado",
+   "why_trending": "Autocompletar nuevo: 'mejor congelador', 'como regular congelador metalfrio', 'precio de estufa mabe', 'mejor estufa de pellets calidad precio'.",
+   "drivers": [
+    "Uso y regulación",
+    "Precio por marca"
+   ],
+   "strength": 1,
+   "momentum": "estable",
+   "purchase_intent": {
+    "level": "media",
+    "evidence": "Búsquedas de 'precio de estufa mabe' y 'mejor congelador' en autocompletar nuevo."
+   },
+   "price_range": null,
+   "homecenter_availability": "verificar disponibilidad",
+   "content_idea": "Tutorial de uso y mantenimiento.",
+   "platforms": [
+    "Google"
+   ],
+   "examples": [
+    {
+     "url": "https://www.youtube.com/watch?v=q-wEcHAyCwk",
+     "platform": "YouTube",
+     "author": "Blu Radio",
+     "date": "hace 4 días",
+     "description": "¿Qué buscan hoy los colombianos al comprar electrodomésticos?",
+     "engagement": "1.061 vistas",
+     "reach": 1061,
+     "reach_basis": "vistas"
+    }
+   ],
+   "metrics": {
+    "mentions": null,
+    "authors": null,
+    "potential_reach": null,
+    "basis": "muestra",
+    "search_volume": null,
+    "visible_engagement": "Ver ejemplo",
+    "source": "Autocompletar del 2027-01-01; sin muestra de publicaciones propia"
+   }
+  }
+ ],
+ "recommendations": [
+  {
+   "title": "Reel: remodelar sin obra en un fin de semana",
+   "priority": "alta",
+   "format": "Reel",
+   "channels": [
+    "Instagram",
+    "TikTok"
+   ],
+   "hook": "Remodela tu apartamento sin romper una pared",
+   "description": "Antes y después con pintura, piso vinílico y PVC en baño o cocina, con lista de productos y presupuesto.",
+   "products_to_feature": [
+    "Pisos vinílicos",
+    "Pintura"
+   ],
+   "timing": "Esta semana",
+   "why": "Demanda sostenida de 'remodelar sin obra' en autocompletar.",
+   "trend_ids": [
+    "remodelar-apartamento-bajo-presupuesto"
+   ],
+   "product_ids": [],
+   "visual_hook": {
+    "category": "Surprise",
+    "idea": "Transición sorpresa del espacio viejo al nuevo",
+    "url": "https://transitionalhooks.com/social-media-video-hook-library/"
+   }
+  },
+  {
+   "title": "Guía: lavadora o lavasecadora",
+   "priority": "alta",
+   "format": "carrusel",
+   "channels": [
+    "Instagram",
+    "Facebook"
+   ],
+   "hook": "¿Samsung o LG? Lo que nadie te dice",
+   "description": "Comparativo por tamaño de hogar, ahorro de energía y fallas comunes.",
+   "products_to_feature": [
+    "Lavadoras",
+    "Secadoras"
+   ],
+   "timing": "Esta semana",
+   "why": "Búsquedas de comparativos y precio en autocompletar.",
+   "trend_ids": [
+    "feliz-2027-cierre-de-ano"
+   ],
+   "product_ids": [
+    "lavadoras-secadoras"
+   ]
+  },
+  {
+   "title": "Casa nueva, año nuevo: propósitos para el hogar",
+   "priority": "media",
+   "format": "historia",
+   "channels": [
+    "Instagram"
+   ],
+   "hook": "Tu propósito 2027: una casa organizada",
+   "description": "Serie de propósitos con organizadores y decoración.",
+   "products_to_feature": [
+    "Organizadores"
+   ],
+   "timing": "Primera semana de enero",
+   "why": "El Año Nuevo domina la conversación.",
+   "trend_ids": [
+    "feliz-2027-cierre-de-ano"
+   ],
+   "product_ids": [
+    "organizadores-hogar-d1"
+   ]
+  },
+  {
+   "title": "Recorrido de tienda con creadora",
+   "priority": "media",
+   "format": "UGC con creador",
+   "channels": [
+    "TikTok",
+    "YouTube"
+   ],
+   "hook": "Recorrimos Homecenter con presupuesto de $200.000",
+   "description": "Creadora recorre secciones y compara precios.",
+   "products_to_feature": [
+    "Decoración"
+   ],
+   "timing": "Próximas dos semanas",
+   "why": "Los recorridos de Homecenter y D1 tienen miles de vistas.",
+   "trend_ids": [
+    "decoracion-lujo-homecenter"
+   ],
+   "product_ids": []
+  },
+  {
+   "title": "Eléctrico vs gas: calentador de agua",
+   "priority": "media",
+   "format": "TikTok",
+   "channels": [
+    "TikTok"
+   ],
+   "hook": "¿Vale la pena dejar el gas?",
+   "description": "Explicar ventajas y costos de calentadores, sin afirmar ahorros no verificados.",
+   "products_to_feature": [
+    "Calentadores de agua"
+   ],
+   "timing": "Esta semana",
+   "why": "Video viral del calentador y alza de combustibles.",
+   "trend_ids": [
+    "gasolina-acpm-alza-2027"
+   ],
+   "product_ids": [
+    "mini-calentador-de-agua-electrico"
+   ]
+  }
+ ],
+ "methodology": "Fuentes: signals.json del 2027-01-01 (no existe carpeta de hoy; se usó la más reciente, con 1 día de antigüedad), sin chrome.json ni accounts.json. WebSearch complementó con prensa, pero las búsquedas site:tiktok/instagram no devolvieron publicaciones. Los ejemplos de redes son solo de YouTube; las métricas son de la muestra de videos vistos en las señales. Algunas listas quedan por debajo de lo pedido por falta de evidencia y los ejemplos de TikTok, Instagram y Facebook no se pudieron verificar. El sitio de La República y El Heraldo no abrió en WebFetch; esas notas salen de resultados de búsqueda."
+}
